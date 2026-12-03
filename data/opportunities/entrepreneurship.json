@@ -1,309 +1,226 @@
 [
   {
-    "company": "Epinoma (YC)",
-    "companyType": "Early-stage biotech startup (Y Combinator-backed)",
-    "mission": "Engineer proteins that control the “operating system” of biology — starting with tools that improve blood-test performance, with longer-term aims in safer, more effective epigenetic medicines.",
-    "listingsUrl": "https://www.ycombinator.com/jobs/role/science",
+    "company": "Absci",
+    "companyType": "Generative AI De Novo Antibody Design Biotech (NYC / WA)",
+    "mission": "Combines generative AI with high-throughput wet-lab screening to design de novo therapeutic antibodies at the click of a button.",
+    "location": "New York City",
+    "listingsUrl": "https://jobs.ashbyhq.com/absci",
     "featured": {
-      "position": "Therapeutic Research Associate",
-      "description": "Full-time wet-lab Research Associate role in San Carlos, CA ($70k–$95k + equity) supporting cell engineering, molecular biology, and assay work for Epinoma’s therapeutic/protein-engineering programs.",
-      "responsibilities": "Maintain cell lines/primary cells; perform transfection, transduction, and nucleofection; run basic imaging and flow cytometry; manage cell-line, plasmid, and bacterial stocks; clone genes/regulatory elements/vector components with QC; keep detailed experimental records and ELN entries; analyze technical data and improve routine methods; operate/maintain equipment and supplies; assist with SOP refinement. Senior RA track may independently design experiments and coordinate RA I tasks.",
-      "qualifications": "BS or MS in cellular biology or related field; new graduates with ≥6 months relevant lab experience welcome. Required skills: tissue culture; PCR, DNA binding, Western blot, ELISA, ChIP, immunostaining, multiplexed protein assays; cloning experience desirable; flow cytometry/imaging a plus; comfort with lab safety and biohazards. US citizen/visa only per posting. Senior RA: additional industry experience or project-design experience.",
-      "applyUrl": "https://www.ycombinator.com/companies/epinoma/jobs/GRT7VJ4-therapeutic-research-associate"
+      "position": "Associate Dir, Protein Sciences",
+      "description": "Absci is a clinical-stage biotechnology company advancing novel therapeutics using generative AI. Our Integrated Drug Creation™ platform combines cutting-edge AI models with a synthetic biology data engine, enabling the rapid design of innovative therapeutics that address challenging therapeutic targets. Absci is a global company headquartered in…",
+      "responsibilities": "Scientific Leadership and Collaboration; Lead a multidisciplinary team focused on antibody engineering, structural biology, and binding characterization to support multiple internal and external drug-creation…; Mentor scientists and research associates, supporting technical development, scientific excellence, and career growth.",
+      "qualifications": "Relevant graduate (PhD/MS) or postdoctoral training, or equivalent hands-on experience in life sciences, computation, or biopharma.; See full job description for specific technical requirements, seniority level, and preferred background.",
+      "applyUrl": "https://jobs.ashbyhq.com/absci/b6d7f800-4459-4d77-8a71-b772f82410bf"
     },
     "postedBy": null
   },
   {
-    "company": "Origin Bio (YC)",
-    "companyType": "Early-stage biotech / data company (Y Combinator-backed)",
-    "mission": "Produce matched spatial transcriptomics, histopathology, and clinical datasets from real patient tumors for cancer therapeutics R&D and AI — so findings translate better in the clinic.",
-    "listingsUrl": "https://www.ycombinator.com/jobs/role/science",
+    "company": "Absci",
+    "companyType": "Generative AI De Novo Antibody Design Biotech (NYC / WA)",
+    "mission": "Combines generative AI with high-throughput wet-lab screening to design de novo therapeutic antibodies at the click of a button.",
+    "location": "New York City",
+    "listingsUrl": "https://jobs.ashbyhq.com/absci",
     "featured": {
-      "position": "Computational Biologist, Spatial Transcriptomics",
-      "description": "Full-time computational biology role ($140k–$170k + equity; SF preferred / remote possible) owning Xenium post-run QC and secondary analysis of Origin’s spatial cancer datasets.",
-      "responsibilities": "Develop reproducible QC workflows for transcript detection, background, cell segmentation, transcript assignment, tissue/imaging artefacts, and run-to-run variation; align post-run H&E whole-slide images to Xenium DAPI and assess registration; work with pathologists to bring histological annotations into spatial data; analyze cell states, spatial neighbourhoods, tumour–immune interactions, and differential expression; use single-cell references where helpful.",
-      "qualifications": "PhD or postdoctoral research in spatial biology, or equivalent hands-on industry experience; Xenium or CosMx experience especially valuable (other spatial platforms welcome); oncology tissue / H&E WSI / multi-modality imaging experience preferred; strong Python or R and reproducible workflow skills. Prefer in-person San Francisco; remote possible for the right candidate.",
-      "applyUrl": "https://www.ycombinator.com/companies/origin-bio/jobs/a7q1q8R-computational-biologist-spatial-transcriptomics"
+      "position": "Senior/Staff AI Scientist, Antibody Design",
+      "description": "Absci is a clinical-stage biotechnology company advancing novel therapeutics using generative AI. Our Integrated Drug Creation™ platform combines cutting-edge AI models with a synthetic biology data engine, enabling the rapid design of innovative therapeutics that address challenging therapeutic targets. Absci is a global company headquartered in…",
+      "responsibilities": "Partner with team members across AI Research, AI Engineering, Computational Biology, and Protein Engineering to achieve success along the following axes:; Novel test-time compute strategies that maximize the quality and efficiency of our design pipelines.; Multi-objective optimization of therapeutic design goals",
+      "qualifications": "PhD or equivalent experience in Machine Learning, Computer Science, Computational Biology, Computational Chemistry, Biophysics, or a related field; 3+ years of research experience at the intersection of machine learning and protein design, molecular modeling, or a related field, ideally including industry experience.; Fluency in Python and PyTorch",
+      "applyUrl": "https://jobs.ashbyhq.com/absci/753cbb4f-f019-459b-b06e-659e30094d86"
     },
     "postedBy": null
   },
   {
-    "company": "Y Combinator",
-    "companyType": "Startup accelerator / early-stage investor",
-    "mission": "Help founders start companies through funding, intense advising, and a powerful alumni network — including bio/health startups ready to build full-time.",
-    "listingsUrl": "https://www.ycombinator.com/companies",
+    "company": "Absci",
+    "companyType": "Generative AI De Novo Antibody Design Biotech (NYC / WA)",
+    "mission": "Combines generative AI with high-throughput wet-lab screening to design de novo therapeutic antibodies at the click of a button.",
+    "location": "New York City",
+    "listingsUrl": "https://jobs.ashbyhq.com/absci",
     "featured": {
-      "position": "YC Batch Application (founder program)",
-      "description": "Apply to a YC batch as a founder/co-founder. This is the specific batch application — not a job board listing at a portfolio company.",
-      "responsibilities": "If accepted: build and iterate the startup during the batch, talk to users, ship product, and present at Demo Day with your co-founders while working with YC partners.",
-      "qualifications": "A founding team (or strong solo case), a clear problem/solution thesis, and commitment to work on the company full-time if accepted. Bio/health startups are welcome when ready. Apply at the YC Apply page for the current batch cycle.",
-      "applyUrl": "https://www.ycombinator.com/apply"
+      "position": "Staff/Principal AI Scientist - Virtual Tissue",
+      "description": "Absci is a clinical-stage biotechnology company advancing novel therapeutics using generative AI. Our Integrated Drug Creation™ platform combines cutting-edge AI models with a synthetic biology data engine, enabling the rapid design of innovative therapeutics that address challenging therapeutic targets. Absci is a global company headquartered in…",
+      "responsibilities": "Develop, adapt, and deploy deep learning models that predict the intra- and intercellular signaling effects of potential therapeutic interventions; Develop data sourcing strategies to train and validate virtual tissue models; Collaborate closely with cross-functional teams comprising Disease Biologists, Structural Biologists, Computational Biologists, and Wet Lab scientists to define and address…",
+      "qualifications": "Lead author on one or more publications in the areas of virtual cells, virtual tissues, perturbation modeling, or transcriptomic foundation models; PhD or equivalent experience in Machine Learning, Computer Science, Computational Biology, Computational Chemistry, Biophysics, or a related field; Seasoned deep learning expert with a strong background in several of the following areas: biological world models, mathematical biology, systems biology, disease biology…",
+      "applyUrl": "https://jobs.ashbyhq.com/absci/e976ca86-4a93-449f-8f9c-882679988473"
     },
     "postedBy": null
   },
   {
-    "company": "SOSV (IndieBio → SOSV NY / SOSV SF)",
-    "companyType": "Deep-tech / biotech pre-seed accelerator and VC",
-    "mission": "Fund and develop scientist-founders building deep-tech and biology-driven companies — with hands-on company-building support historically associated with IndieBio, now under SOSV NY and SOSV SF programs.",
-    "listingsUrl": "https://sosv.com/apply/",
+    "company": "Biograph",
+    "companyType": "Preventive Medicine & Biomarker Diagnostics Startup (NYC / SF)",
+    "mission": "Combines comprehensive imaging, genomics, and blood biomarkers to detect disease early and personalize preventive health.",
+    "location": "New York, NY",
+    "listingsUrl": "https://jobs.ashbyhq.com/biograph",
     "featured": {
-      "position": "SOSV Startup Development Program application (rolling)",
-      "description": "Rolling application to SOSV startup development programs (including SOSV SF / SOSV NY biotech pathways formerly branded IndieBio). Selected teams enter diligence via screening calls and a short pitch.",
-      "responsibilities": "If accepted: execute a technical development plan during the program, iterate product/science with SOSV partners, and progress toward seed milestones with customized founder support.",
-      "qualifications": "A well-developed idea with technology worked out at least in principle and a strong team (typically ≥2 co-founders for funding; solo founders may apply but need a co-founder before funding). Programs may require in-person participation (clarify in interview). Apply via the SOSV application portal.",
-      "applyUrl": "https://sosv.com/apply/sosv/"
+      "position": "Business Development Lead",
+      "description": "As a Business Development Lead, you will be the driving force behind our B2B growth strategy, including identifying, nurturing, and converting major enterprise partners, elite executive teams, and high-impact companies to integrate Biograph into their corporate wellness and benefit ecosystems. This is a hybrid role based in New York City. Team members…",
+      "responsibilities": "Identify, target, and close enterprise-level B2B deals with Fortune 500 companies, tech startups, and major organizations looking to elevate executive health and employee…; Lead the entire business development lifecycle from cold outreach and initial pitch to complex contract negotiations and successful handoff to operations.; Articulate the deep scientific and economic value of our advanced diagnostic platform to C-suite executives, HR leaders, and benefits stakeholders.",
+      "qualifications": "Already possess an active network of C-suite executives, institutional partners, and enterprise HR leaders that you can leverage on day one.; A track record of closing a major corporate pilot or high-impact partnership within your first 90 days in a new role.; Past B2B deals you successfully originated and closed that resulted in measurable ARR growth or multi-year institutional alignment.",
+      "applyUrl": "https://jobs.ashbyhq.com/biograph/559bf656-fab9-4f19-84bd-e2b32fb155b2"
     },
     "postedBy": null
   },
   {
-    "company": "NSF I-Corps",
-    "companyType": "Federal entrepreneurship training program (NSF)",
-    "mission": "Train researchers to test the commercial potential of deep science and engineering ideas through structured customer discovery — a pathway from lab research toward ventures and broader impact.",
-    "listingsUrl": "https://www.nsf.gov/funding/opportunities",
+    "company": "Benchling",
+    "companyType": "Biotech R&D Cloud & Scientific Data Platform",
+    "mission": "Powers modern biotechnology R&D with cloud software, molecular biology tools, and AI-ready scientific data infrastructure.",
+    "location": "New York, NY / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/benchling",
     "featured": {
-      "position": "I-Corps Teams / Hub participant (customer-discovery training)",
-      "description": "NSF I-Corps pathway for academic teams to run intensive customer-discovery interviews and test value propositions for a research-based idea under an open Hub/Teams call.",
-      "responsibilities": "Complete customer-discovery interviews; test value propositions for a deep-tech or life-science concept; report learning with your I-Corps team (PI / entrepreneurial lead / mentor structure as defined by the call).",
-      "qualifications": "Typically an academic team with a deep-tech or life-science concept; eligibility depends on the specific Hub/Teams solicitation. Review current NSF I-Corps initiative guidance before applying.",
-      "applyUrl": "https://www.nsf.gov/funding/initiatives/i-corps"
+      "position": "Solution Consultant - R&D",
+      "description": "When a breakthrough is delayed, the world waits. Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. AI has the potential to change this, compressing decades of R&D work into years. But that only happens when clean, structured scientific data and AI are built into how science…",
+      "responsibilities": "Effectively partner with account executives, SC peers, and leadership to create account and deal strategies that lead to selection, planning out customer engagements that…; Manage organized discoveries to uncover customer needs and requirements that relate to decision criteria and key business issues.; Craft solutions based on Benchling capabilities, industry best practices and standard R&D functions, with data models and processes that map to the customer or prospects'…",
+      "qualifications": "PhD in Biology, Molecular Biology, Genetics, Biotechnology, Bioengineering or similar Life Science field, with a minimum of 2 years of work experience, ideally customer…; Experience with scientific/informatics software such as LIMS, ELN, or others preferred. Experience in demonstrating scientific software in a pre-sales setting highly desired.; Demonstrated capacity to effectively model scientific data, and craft solutions, based on product knowledge and industry best practices. Prior experience in demonstrating…",
+      "applyUrl": "https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d"
     },
     "postedBy": null
   },
   {
-    "company": "NIH SEED (SBIR/STTR)",
-    "companyType": "Federal small-business research funding program (NIH)",
-    "mission": "Help small businesses turn promising health technologies into products through SBIR/STTR research funding and commercialization support.",
-    "listingsUrl": "https://seed.nih.gov/",
+    "company": "LatchBio",
+    "companyType": "Cloud Bioinformatics & Spatial/Multiomics Data Platform",
+    "mission": "Provides scalable cloud infrastructure and bioinformatics workflows for biopharma teams working on spatial, single-cell, and sequencing data.",
+    "location": "San Francisco (preferred) / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/latchbio",
     "featured": {
-      "position": "SBIR/STTR funding opportunity applicant",
-      "description": "Apply to current NIH SBIR/STTR funding opportunities via the SEED Find Funding page — this is a specific funding mechanism for qualifying small businesses, not a company careers board.",
-      "responsibilities": "Prepare and submit an NIH small-business research proposal under the open Omnibus or targeted solicitation; if awarded, execute the funded R&D plan and report progress under NIH terms.",
-      "qualifications": "A qualifying small business with a health-related innovation; PI and company eligibility rules are defined in the current Omnibus/solicitation. Review SEED’s SBIR/STTR funding opportunities page for open announcements and requirements.",
-      "applyUrl": "https://seed.nih.gov/small-business-funding/find-funding/sbir-sttr-funding-opportunities"
+      "position": "AI Biologist - Neuroscience",
+      "description": "Latch builds rigorous scientific benchmarks (benchmarks.bio http://benchmarks.bio) for AI agents across biology. We work with frontier labs and pharma to measure whether agents can handle real biological workflows: the messy, multi-layer reasoning that matters in the field. We’re seeking an AI Neuroscientist to join our Neuroscience team, pushing what AI…",
+      "responsibilities": "Contribute directly to LatchBio's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "PhD or MD/PhD in neuroscience or a closely related field; Hands-on neuroscience research experience with first-hand data analysis and a publication record; Direct experience analyzing raw data in at least two modalities: electrophysiology (patch-clamp, MEA, Neuropixels), optical imaging, EEG/sEEG, neuroimaging, single-cell or…",
+      "applyUrl": "https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c"
     },
     "postedBy": null
   },
   {
-    "company": "Breakthrough Energy Fellows",
-    "companyType": "Climate / deep-tech fellowship",
-    "mission": "Support scientists and entrepreneurs building companies that cut greenhouse gas emissions, including bio-based approaches.",
-    "listingsUrl": "https://www.breakthroughenergy.org/",
+    "company": "LatchBio",
+    "companyType": "Cloud Bioinformatics & Spatial/Multiomics Data Platform",
+    "mission": "Provides scalable cloud infrastructure and bioinformatics workflows for biopharma teams working on spatial, single-cell, and sequencing data.",
+    "location": "San Francisco (preferred) / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/latchbio",
     "featured": {
-      "position": "Breakthrough Energy Fellows — Explorer / Innovator applicant",
-      "description": "Fellowship pathway for scientist-founders developing climate-critical technologies, including biological and industrial biotech solutions.",
-      "responsibilities": "Develop a venture thesis; engage technical and commercial milestones with program support; participate in cohort programming and mentorship.",
-      "qualifications": "Scientist or engineer founder (or founding team) with a climate-relevant technology; readiness for company formation. Confirm current track, deadlines, and eligibility on the Fellows page before applying.",
-      "applyUrl": "https://www.breakthroughenergy.org/fellows"
+      "position": "AI Biologist - Aging & Longevity",
+      "description": "Latch builds rigorous scientific benchmarks (benchmarks.bio http://benchmarks.bio) for AI agents across biology. We work with frontier labs and pharma to measure whether agents can handle real biological workflows: the messy, multi-layer reasoning that matters in the field. We’re seeking an AI Biologist to join our Aging & Longevity team to help accelerate…",
+      "responsibilities": "Contribute directly to LatchBio's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Advanced degree (MS/PhD) in biology, bioinformatics, computational biology, or a related field; Contribution to published research in aging biology or an adjacent field (cancer, epigenetics, immunology, etc.), such as a first-author paper, thesis, or independent project.; Deep familiarity with AI coding tools",
+      "applyUrl": "https://jobs.ashbyhq.com/LatchBio/ed615702-246d-4738-aa0c-36fc8e3375d1"
     },
     "postedBy": null
   },
   {
-    "company": "Activate Fellowship",
-    "companyType": "Hard-tech entrepreneurship fellowship",
-    "mission": "Help scientists and engineers turn research into startups through a funded fellowship with mentorship and community.",
-    "listingsUrl": "https://www.activate.org/",
+    "company": "Benchling",
+    "companyType": "Biotech R&D Cloud & Scientific Data Platform",
+    "mission": "Powers modern biotechnology R&D with cloud software, molecular biology tools, and AI-ready scientific data infrastructure.",
+    "location": "San Francisco, CA / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/benchling",
     "featured": {
-      "position": "Activate Fellowship applicant (scientist-founder)",
-      "description": "Two-year fellowship supporting technical founders leaving academia/industry labs to build startups (including life-science hardware/biotech tools).",
-      "responsibilities": "Pursue full-time venture building; engage Activate programming, mentors, and milestones; develop customer discovery and fundraising readiness.",
-      "qualifications": "Technical founder background (PhD/postdoc/engineer common); commitment to building a company. Confirm cohort locations, stipend, and deadlines on Activate’s site.",
-      "applyUrl": "https://www.activate.org/apply"
+      "position": "Product Manager, Platform",
+      "description": "When a breakthrough is delayed, the world waits. Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. AI has the potential to change this, compressing decades of R&D work into years. But that only happens when clean, structured scientific data and AI are built into how science…",
+      "responsibilities": "Set product direction for Schemas and ship toward it incrementally, balancing fast prototyping with the platform stability admins and developers depend on.; Relentlessly track how customers use Schemas — where it delights, where it fails — and build sharp personas and job-to-be-done context for each user type (admins…; Bring customer \"why,\" not just feature requests, back to Engineering and Design; partner with them closely to ship new capabilities.",
+      "qualifications": "Energized by platform work and systems thinking; comfortable building the right abstraction ahead of need.; Has designed, owned, or significantly evolved a data-modeling, schema, or configuration system used by external developers or technical admins — not just consumed one as a…; Becomes the go-to person for customers, field, and engineers — not a router to engineering.",
+      "applyUrl": "https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2"
     },
     "postedBy": null
   },
   {
-    "company": "Cartography Biosciences",
-    "companyType": "Early clinical oncology biotech (T-cell engagers)",
-    "mission": "Advance precision antibody therapies for solid tumors using atlas-scale single-cell data and logic-gated targeting (lead program CBI-1214 in Phase 1).",
-    "listingsUrl": "https://jobs.a16z.com/",
+    "company": "Benchling",
+    "companyType": "Biotech R&D Cloud & Scientific Data Platform",
+    "mission": "Powers modern biotechnology R&D with cloud software, molecular biology tools, and AI-ready scientific data infrastructure.",
+    "location": "Boston, MA / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/benchling",
     "featured": {
-      "position": "Associate Scientist, Pharmacology",
-      "description": "Lab-focused associate scientist role screening and characterizing T-cell engagers in vitro at Cartography Biosciences (SSF; ~$115k–$125k).",
-      "responsibilities": "High-throughput cytotoxicity and flow-based characterization; primary T cell / cancer cell culture; independent assay design and troubleshooting; ELN documentation and data presentation.",
-      "qualifications": "T cell biology and in vitro MoA assay experience preferred; strong culture/flow skills. Confirm full posting details on the a16z jobs board.",
-      "applyUrl": "https://jobs.a16z.com/jobs/cartography-biosciences/7a9f381c-443a-4d51-9d47-cb5d46a9036d--associate-scientist-pharmacology"
+      "position": "Product Manager, Study Lifecycle",
+      "description": "When a breakthrough is delayed, the world waits. Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. AI has the potential to change this, compressing decades of R&D work into years. But that only happens when clean, structured scientific data and AI are built into how science…",
+      "responsibilities": "You are responsible for Studies, Sample Testing, Process Development, and how experiment run data connects to analysis. That means you and your team decide what gets built…; To inform what you build, you will spend time with customers and GTM teams to understand how scientists actually work, and how to turn what they ask for into what they need.…; You'll work alongside design, engineering, GTM, and our customers to build and ship products. That means guiding product decisions with design and engineering, validating…",
+      "qualifications": "5-7+ years of product management or equivalent experience; A diverse career history. You've worked across 2-3+ meaningfully different domains or product types. This is the single strongest signal we're looking for. It tells us…; Product taste. You have a track record of building and improving products. You can translate a user requirement into a feature worth building, and you can look at any…",
+      "applyUrl": "https://jobs.ashbyhq.com/benchling/33c6c504-9ca4-4cae-8ebc-cfc55127b2bf"
     },
     "postedBy": null
   },
   {
-    "company": "Strand Therapeutics",
-    "companyType": "Clinical-stage mRNA therapeutics startup",
-    "mission": "Unlock genetic medicines with programmable RNA circuits and targeted delivery that improve specificity, durability, and safety.",
-    "listingsUrl": "https://www.strandtx.com/careers",
+    "company": "LatchBio",
+    "companyType": "Cloud Bioinformatics & Spatial/Multiomics Data Platform",
+    "mission": "Provides scalable cloud infrastructure and bioinformatics workflows for biopharma teams working on spatial, single-cell, and sequencing data.",
+    "location": "San Francisco (preferred) / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/latchbio",
     "featured": {
-      "position": "Associate Scientist II, Analytical Development & Operations",
-      "description": "Hands-on analytical associate role supporting mRNA/LNP process development at a clinical-stage startup (Greenhouse 6226643004; Boston).",
-      "responsibilities": "Run analytical panels (cell-based, ELISA, RT-PCR, LC-MS); help develop characterization methods; analyze data independently; support screening and scale-up with Process Development.",
-      "qualifications": "BS+ with 2+ years relevant experience; LNP/nucleic acid analytical experience required. Salary listed ~$81,000–$89,000 plus bonus/equity.",
-      "applyUrl": "https://job-boards.greenhouse.io/strandtherapeutics/jobs/6226643004"
+      "position": "AI Biologist - Medical Countermeasures",
+      "description": "Latch builds rigorous scientific benchmarks (benchmarks.bio http://benchmarks.bio) for AI agents across biology. We work with frontier labs and pharma to measure whether agents can handle real biological workflows: the messy, multi-layer reasoning that matters in the field. We’re seeking an AI Biologist to join our Medical Countermeasures team, pushing…",
+      "responsibilities": "Contribute directly to LatchBio's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "3+ years of hands-on experience in either vaccine/antibody development or antiviral development, ideally in respiratory viruses (influenza, RSV, or coronaviruses); Deep expertise in at least one of the areas below, in priority order within each track: Vaccines and antibodies; Vaccine antigen design, immunogen engineering, or therapeutic antibody discovery",
+      "applyUrl": "https://jobs.ashbyhq.com/LatchBio/b7a5fe69-ee66-4748-bf35-06a85438434e"
     },
     "postedBy": null
   },
   {
-    "company": "Flagship Pioneering (Protocos)",
-    "companyType": "Venture-created platform biotech within Flagship",
-    "mission": "Build protein discovery and engineering capabilities that underpin new Flagship platform companies.",
-    "listingsUrl": "https://www.flagshippioneering.com/careers/",
+    "company": "Chai Discovery",
+    "companyType": "Frontier AI Molecular Structure & Drug Design Biotech",
+    "mission": "Builds frontier foundation models to predict and reprogram biomolecular interactions and design novel therapeutics.",
+    "location": "San Francisco office",
+    "listingsUrl": "https://jobs.ashbyhq.com/chaidiscovery",
     "featured": {
-      "position": "Research Associate II, Protein Sciences",
-      "description": "Early-company Protein Sciences RA II role focused on cloning, expression, and functional protein screening (Greenhouse 8882558002; Cambridge, MA).",
-      "responsibilities": "Molecular biology and protein expression/characterization; functional screening; clear data communication in a fast-paced startup team.",
-      "qualifications": "Practical microbiology, cloning, and protein analysis experience; startup flexibility. Salary range listed ~$74,000–$93,500.",
-      "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8882558002?gh_jid=8882558002"
+      "position": "Research Scientist, Applied Research",
+      "description": "Chai Discovery builds the computer-aided design suite for molecules. Eli Lilly https://endpoints.news/eli-lilly-chai-discovery-sign-ai-software-deal/, GSK https://endpoints.news/chai-discovery-signs-gsk-deal-to-make-biologics-with-ai/, Pfizer…",
+      "responsibilities": "Contribute directly to Chai Discovery's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "We look for technical depth paired with interest in the underlying biology. Biological background is not required. All of the following are positive signals:; Published research in machine learning for protein, antibody, or small-molecule modelling.; Fluency in the technical details of protein language, structure prediction, and design models (AlphaFold, RFDiffusion, ProteinMPNN, ESM, etc).",
+      "applyUrl": "https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9"
     },
     "postedBy": null
   },
   {
-    "company": "Biohub",
-    "companyType": "Research institute / translational science organization",
-    "mission": "Create spatial and immune-engineering technologies that can translate into therapeutic strategies.",
-    "listingsUrl": "https://job-boards.greenhouse.io/biohub",
+    "company": "NewLimit",
+    "companyType": "Epigenetic Reprogramming & Genomics Startup",
+    "mission": "Develops epigenetic reprogramming medicines using pooled single-cell genomics and machine learning to extend human healthspan.",
+    "location": "South San Francisco",
+    "listingsUrl": "https://job-boards.greenhouse.io/newlimit",
     "featured": {
-      "position": "Postdoctoral Fellow / Scientist I, T Cell Biology and Tissue Immunology",
-      "description": "Parsa Lab postdoc/Scientist I on tissue-context T cell biology (Greenhouse 8351080).",
-      "responsibilities": "Mechanistic T cell–microenvironment studies; collaborate on immune reprogramming concepts.",
-      "qualifications": "Immunology PhD-level training; NYC onsite. Pay listed Postdoc $93,000 or Scientist I $120,000–$150,000.",
-      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8351080"
+      "position": "Scientist, mRNA Downstream Purification",
+      "description": "NewLimit is a biotechnology company working to radically extend human healthspan. We’re developing medicines to treat age-related diseases by reprogramming the epigenome, a new therapeutic mechanism to restore regenerative potential in aged and diseased cells. We leverage functional genomics, pooled perturbation screening, and machine learning models to…",
+      "responsibilities": "As a member of our team, you will:; Develop downstream purification processes; Design, execute, and analyze process development studies for mRNA purification",
+      "qualifications": "Ph.D. in analytical chemistry, biochemistry, molecular biology, chemical engineering, or a related field with 0–3 years of relevant industry experience, or an M.S. with 5+…; Hands-on experience developing downstream purification processes for nucleic acids or other biologics; Hands-on experience with tangential flow filtration (TFF)",
+      "applyUrl": "https://job-boards.greenhouse.io/newlimit/jobs/6230305004"
     },
     "postedBy": null
   },
   {
-    "company": "Schrödinger",
-    "companyType": "Science-driven therapeutics and software company",
-    "mission": "Ship structure-enabled drug discovery capabilities used by biopharma and internal programs.",
-    "listingsUrl": "https://www.schrodinger.com/careers",
+    "company": "NewLimit",
+    "companyType": "Epigenetic Reprogramming & Genomics Startup",
+    "mission": "Develops epigenetic reprogramming medicines using pooled single-cell genomics and machine learning to extend human healthspan.",
+    "location": "South San Francisco",
+    "listingsUrl": "https://job-boards.greenhouse.io/newlimit",
     "featured": {
-      "position": "Senior / Principal Scientist, Structural Biology — Target Druggability & SBDD",
-      "description": "Structural biology scientist role spanning computation and experiment (Greenhouse 7822246003).",
-      "responsibilities": "Cryptic-site hypothesis generation; experimental structure strategy; stakeholder communication.",
-      "qualifications": "PhD structural biology/biophysics; SBDD experience. Base salary listed ~$120,000–$190,000.",
-      "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/7822246003"
+      "position": "Principal/Senior Scientist, mRNA Engineering",
+      "description": "NewLimit is a biotechnology company working to radically extend human healthspan. We’re developing medicines to treat age-related diseases by reprogramming the epigenome, a new therapeutic mechanism to restore regenerative potential in aged and diseased cells. We leverage functional genomics, pooled perturbation screening, and machine learning models to…",
+      "responsibilities": "As a member of our team, you will:; Establish and lead the mRNA process development capabilities at NewLimit, focused on optimizing IVT yield and downstream purification recovery for our preclinical programs.; Manage the tech transfer and scale up activities at external CDMOs for GLP and GMP mRNA production.",
+      "qualifications": "PhD in molecular biology, biochemistry, cell biology, or a related field, or equivalent industry experience (5+ years).; Hands-on experience optimizing IVT reactions and familiarity with the specific challenges of scaling mRNA production (>10 mL scale).; Hands-on experience optimizing column chromatography purification steps (i.e., oligo-dT) on AKTA systems.",
+      "applyUrl": "https://job-boards.greenhouse.io/newlimit/jobs/5979490004"
     },
     "postedBy": null
   },
   {
-    "company": "Flagship Pioneering (FL111)",
-    "companyType": "Flagship-founded platform company",
-    "mission": "Build biochemistry and biophysical assay platforms that inform hit-to-lead optimization for novel modalities.",
-    "listingsUrl": "https://www.flagshippioneering.com/careers/",
+    "company": "NewLimit",
+    "companyType": "Epigenetic Reprogramming & Genomics Startup",
+    "mission": "Develops epigenetic reprogramming medicines using pooled single-cell genomics and machine learning to extend human healthspan.",
+    "location": "South San Francisco",
+    "listingsUrl": "https://job-boards.greenhouse.io/newlimit",
     "featured": {
-      "position": "Scientist I, Biochemistry & Lead Discovery",
-      "description": "Cambridge, MA lab scientist leading assay development, target engagement, and binding characterization (Greenhouse 8924618002).",
-      "responsibilities": "Develop biochemical/biophysical assays; run target engagement and binding studies for small molecules and heterobifunctionals; partner with chemistry and biology on hit-to-lead and MoA questions.",
-      "qualifications": "PhD + 0–2 years or MS + 8+ years in biochemistry/biophysics assay development. Confirm compensation on the Flagship Greenhouse posting.",
-      "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8924618002?gh_jid=8924618002"
+      "position": "Senior/Research Associate, mRNA Engineering",
+      "description": "NewLimit is a biotechnology company working to radically extend human healthspan. We’re developing medicines to treat age-related diseases by reprogramming the epigenome, a new therapeutic mechanism to restore regenerative potential in aged and diseased cells. We leverage functional genomics, pooled perturbation screening, and machine learning models to…",
+      "responsibilities": "As a member of our team, you will:; Execute established protocols for DNA template preparation, in vitro transcription, and downstream purification to generate research-grade mRNA; Run routine analytical assays to assess mRNA integrity and purity",
+      "qualifications": "B.S. in Life Sciences, Chemistry, Engineering, or a related field with 1-2 years of relevant full-time industry or academic research experience, or M.S. in Life Sciences; Hands-on experience with molecular biology techniques such as cloning, nucleic acid purification, PCR, and gel electrophoresis; Strong attention to detail and good documentation practices",
+      "applyUrl": "https://job-boards.greenhouse.io/newlimit/jobs/6230282004"
     },
     "postedBy": null
   },
   {
-    "company": "Flagship Pioneering (FL132)",
-    "companyType": "Flagship-founded amyloid research platform company",
-    "mission": "Build an amyloid research platform spanning protein biophysics, chemical biology, and structural biology for amyloidogenic diseases.",
-    "listingsUrl": "https://www.flagshippioneering.com/careers/",
+    "company": "Chai Discovery",
+    "companyType": "Frontier AI Molecular Structure & Drug Design Biotech",
+    "mission": "Builds frontier foundation models to predict and reprogram biomolecular interactions and design novel therapeutics.",
+    "location": "San Francisco office",
+    "listingsUrl": "https://jobs.ashbyhq.com/chaidiscovery",
     "featured": {
-      "position": "Principal Scientist, Structural Biology / Protein Biophysics",
-      "description": "Hands-on Principal Scientist producing assay-grade amyloid proteins and developing aggregation/structural assays (Greenhouse 8928133002).",
-      "responsibilities": "Produce amyloid proteins; develop and qualify aggregation and structural assays; characterize aggregates; set technical direction for the platform.",
-      "qualifications": "Strong protein biophysics/structural biology track record. Salary listed ~$163,000–$214,500.",
-      "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8928133002?gh_jid=8928133002"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Generate:Biomedicines",
-    "companyType": "Flagship-founded generative biology company",
-    "mission": "Create breakthrough therapeutics with generative biology spanning protein design and production technologies.",
-    "listingsUrl": "https://generatebiomedicines.com/open-positions",
-    "featured": {
-      "position": "Senior Scientist I, Biotherapeutic Production Technologies",
-      "description": "Andover, MA Senior Scientist I leading protein production and characterization for discovery/platform work (gh_jid 4710188006).",
-      "responsibilities": "Lead upstream expression strategy, mammalian/cell-free production, purification, and analytical characterization across modalities.",
-      "qualifications": "Experienced protein production scientist suited to independent IC leadership. Salary listed ~$125,000–$175,000.",
-      "applyUrl": "https://generatebiomedicines.com/open-positions?gh_jid=4710188006"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Sail Biomedicines (Flagship)",
-    "companyType": "Flagship-founded programmable RNA medicines company",
-    "mission": "Build programmable RNA therapeutics at the interface of AI, delivery, and immunotherapy.",
-    "listingsUrl": "https://job-boards.greenhouse.io/sendabiosciences",
-    "featured": {
-      "position": "Senior Scientist I, Computational Biology",
-      "description": "Computational biology senior scientist supporting platform and in vivo CAR-T / eRNA programs at Sail Biomedicines.",
-      "responsibilities": "Lead preclinical data analysis; develop methods where standard workflows fall short; partner with experimental scientists; ship reproducible code and clear scientific communication.",
-      "qualifications": "Ph.D. plus relevant experience in computational biology; multi-omics and statistical modeling strength; collaborative builder mindset. Confirm details on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/sendabiosciences/jobs/8924054002"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Strand Therapeutics",
-    "companyType": "Programmable mRNA therapeutics startup",
-    "mission": "Pioneer programmable mRNA with genetic circuits for precise therapeutic control.",
-    "listingsUrl": "https://www.strandtx.com/careers",
-    "featured": {
-      "position": "Senior Scientist, Protein Sciences",
-      "description": "Founding-style protein sciences role integrating computational protein design with experimental binder discovery for Strand’s RNA medicines.",
-      "responsibilities": "Build antibody/nanobody discovery capabilities; partner with computational biology on AI-enabled design; validate expression, folding, stability, and activity; establish protein science workflows.",
-      "qualifications": "Deep protein engineering experience; computational design familiarity; ability to build a function while staying hands-on. Confirm requirements on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/strandtherapeutics/jobs/6220335004"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Generate:Biomedicines",
-    "companyType": "Generative biology company",
-    "mission": "Generate novel proteins programmed for therapeutic function using machine learning.",
-    "listingsUrl": "https://generatebiomedicines.com/open-positions",
-    "featured": {
-      "position": "Scientist I, Computational Protein Design",
-      "description": "Computational protein design scientist contributing to Generate’s generative biology platform.",
-      "responsibilities": "Design and evaluate protein candidates computationally; close the loop with experimental data; improve design methods; collaborate across ML and wet-lab teams.",
-      "qualifications": "PhD or equivalent experience in computational protein design/biophysics/related field. Confirm details on the posting.",
-      "applyUrl": "https://generatebiomedicines.com/open-positions?gh_jid=4723323006"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Recursion",
-    "companyType": "TechBio company industrializing drug discovery",
-    "mission": "Decode biology to industrialize drug discovery — a company-building environment spanning wet lab automation and ML.",
-    "listingsUrl": "https://www.recursion.com/careers",
-    "featured": {
-      "position": "Senior Computational Biologist — Early Discovery Oncology",
-      "description": "Senior computational biologist role in Recursion’s early oncology discovery organization.",
-      "responsibilities": "Drive computational analyses for oncology programs; integrate multimodal experimental data; collaborate with discovery teams; communicate clear scientific recommendations.",
-      "qualifications": "PhD or equivalent; oncology computational biology experience preferred. Confirm requirements on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8054131"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Flagship Pioneering",
-    "companyType": "Bio platform venture creation firm",
-    "mission": "Create and grow transformative bio companies — including ML and biomolecular reasoning platforms.",
-    "listingsUrl": "https://www.flagshippioneering.com/careers/",
-    "featured": {
-      "position": "Principal Scientist, Machine Learning — Multimodal Biological Reasoning",
-      "description": "Principal ML scientist role focused on multimodal biological reasoning within Flagship’s ecosystem.",
-      "responsibilities": "Lead ML research for multimodal biological data; partner with company founders and scientists; translate models into scientific workflows; mentor ML talent.",
-      "qualifications": "Deep ML research experience applied to biology; strong publication/product track record preferred. Confirm details on the posting.",
-      "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8597814002?gh_jid=8597814002"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Biohub",
-    "companyType": "Nonprofit research institute (CZ Biohub Network)",
-    "mission": "Accelerate science by building technologies and collaborative research programs across Biohub sites.",
-    "listingsUrl": "https://www.biohub.org/careers/",
-    "featured": {
-      "position": "Research Scientist, AI",
-      "description": "AI research scientist role at Biohub advancing machine learning for biological discovery.",
-      "responsibilities": "Develop and apply AI/ML methods for biological data; collaborate with experimental groups; publish and share methods; contribute to Biohub’s open science mission.",
-      "qualifications": "Strong ML research background with biological applications preferred. Confirm requirements on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/7747518"
+      "position": "Scientist, Protein Design",
+      "description": "Chai Discovery builds the computer-aided design suite for molecules. Eli Lilly https://endpoints.news/eli-lilly-chai-discovery-sign-ai-software-deal/, GSK https://endpoints.news/chai-discovery-signs-gsk-deal-to-make-biologics-with-ai/, Pfizer…",
+      "responsibilities": "Contribute directly to Chai Discovery's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "We index on ravenous curiosity, outlier aptitude and collaboration smarts. You operate with urgency, have well-honed communication skills, and probably can't sleep if…; We value academic research and drug discovery industry experience in antibody engineering, protein design, and computational methods. We are more than willing to bet on…; The opportunity to work at the vanguard of AI research and frontier biology, with world-class people, on a mission that matters. We protect and promote a culture of high…",
+      "applyUrl": "https://jobs.ashbyhq.com/chaidiscovery/9cc94a28-cac9-48a4-a44c-685a870b6288"
     },
     "postedBy": null
   }

@@ -1,402 +1,242 @@
 [
   {
-    "company": "Origin Bio (YC)",
-    "companyType": "Early-stage biotech / spatial-omics data company (industry)",
-    "mission": "Produce matched spatial transcriptomics, histopathology (H&E), and clinical datasets from real patient tumors so cancer therapeutics and AI findings translate better in the clinic.",
-    "location": "Remote (SF preferred / remote OK)",
-    "spatialFocus": "Spatial transcriptomics (Xenium), H&E whole-slide imaging, spatial multiomics alignment",
-    "listingsUrl": "https://www.ycombinator.com/jobs/role/science",
-    "featured": {
-      "position": "Computational Biologist, Spatial Transcriptomics",
-      "description": "Full-time industry role ($140k–$170k + equity) owning Xenium post-run QC and secondary analysis of Origin’s matched spatial + H&E cancer datasets.",
-      "responsibilities": "Build reproducible QC for transcript detection, background, cell segmentation, transcript assignment, tissue/imaging artefacts, and run variation; align post-run H&E whole-slide images to Xenium DAPI and assess registration; work with pathologists on histological annotations; analyze cell states, spatial neighbourhoods, tumour–immune interactions, and differential expression using single-cell references where helpful.",
-      "qualifications": "PhD/postdoc in spatial biology or equivalent industry experience; Xenium or CosMx especially valuable (other spatial platforms welcome); oncology tissue / H&E WSI experience preferred; strong Python or R and reproducible workflows. Prefer San Francisco in-person; remote possible for the right candidate.",
-      "applyUrl": "https://www.ycombinator.com/companies/origin-bio/jobs/a7q1q8R-computational-biologist-spatial-transcriptomics"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Memorial Sloan Kettering Cancer Center",
-    "companyType": "Academic cancer center (NYC) — industry-collaborative research role",
-    "mission": "End cancer for life; this posting sits at the intersection of biostatistics, single-cell/spatial omics, and translational surgical oncology in the Adusumilli Lab.",
-    "location": "New York, NY (onsite)",
-    "spatialFocus": "Spatial transcriptomics / multiplexed spatial profiling (Xenium, CosMx, Visium, IMC)",
-    "listingsUrl": "https://careers.mskcc.org/",
-    "featured": {
-      "position": "Post Doctoral Research Fellow — Computational Scientist, Biostatistics & Spatial Transcriptomics (101549)",
-      "description": "NYC postdoc/computational scientist role developing statistical and ML methods for high-plex spatial and single-cell data in translational cancer research (Workday req 101549).",
-      "responsibilities": "Develop/scale statistical and ML frameworks for high-dimensional spatial omics and single-cell landscapes; build pipelines for multiplexed spatial imaging and paired single-cell multi-omics; perform spatial point-pattern analysis, cell–cell interaction modeling, and niche identification in the tumor microenvironment; design analyses linking spatial immune phenotypes to clinical outcomes; support study design/power for translational protocols.",
-      "qualifications": "PhD-level computational scientist with proven analysis of single-cell and high-plex spatial data; direct experience with IMC, 10x Xenium, NanoString CosMx, and/or 10x Visium; advanced Python and/or R; expert familiarity with Seurat, Giotto, and Bioconductor spatial/single-cell tools; strong spatial statistics (autocorrelation, deconvolution, neighborhood modeling). Pay range listed ~$72,000–$87,564.",
-      "applyUrl": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Post-Doctoral-Research-Fellow-Computational-Scientist--Biostatistics---Spatial-Transcriptomics--Biostatistics---Surgery-Memorial-Sloan-Kettering-Cancer-Center_101549"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "PathAI",
-    "companyType": "AI-powered digital pathology company (industry)",
-    "mission": "Improve patient outcomes with AI for histopathology — deploying algorithms that analyze H&E and related pathology imagery for translational research, labs, and clinical trials.",
-    "location": "New York (onsite preferred) or Remote; Boston also available",
-    "spatialFocus": "H&E / digital pathology imaging (computer vision on whole-slide images)",
-    "listingsUrl": "https://www.pathai.com/careers",
-    "featured": {
-      "position": "Machine Learning Engineer II (Applied Research & Model Development)",
-      "description": "Industry ML engineer role building and deploying models for PathAI’s histopathology AI products — NYC, Boston, or remote (Greenhouse 8696752002).",
-      "responsibilities": "Design, develop, and deploy ML models for research and product projects; collaborate with biomedical data science, product, translational research, MLOps, and platform teams; contribute to experimental design, documentation, and reporting; improve ML pipelines/infrastructure; support abstracts, manuscripts, and conference contributions.",
-      "qualifications": "Master’s in ML/CS/data science/statistics/applied math (or related) with relevant experience, or equivalent PhD-focused background as listed on the posting; experience developing/deploying modern ML and computer-vision models; strong Python and deep-learning frameworks (PyTorch/TensorFlow); familiarity with full ML lifecycle (data pipelines, training, evaluation, deployment). Confirm level-specific years-of-experience on the live posting.",
-      "applyUrl": "https://www.pathai.com/careers/8696752002?gh_jid=8696752002"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Tempus",
-    "companyType": "Precision medicine / multimodal clinical+molecular AI company (industry)",
-    "mission": "Redefine precision medicine by connecting real-world clinical and molecular evidence — including pathology slides, genomics, and spatial omics — into AI products for care and drug development.",
-    "location": "Remote — USA (NYC pay band also listed on posting)",
-    "spatialFocus": "Spatial omics + pathology WSI multimodal modeling",
-    "listingsUrl": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers",
-    "featured": {
-      "position": "Staff AI Scientist — AI Products / Life Sciences (JR202600267)",
-      "description": "Senior industry AI scientist role designing multimodal models over pathology WSI, genomic profiles, spatial omics, and longitudinal records for Tempus AI Products (remote USA).",
-      "responsibilities": "Architect AI-intensive projects from research to production-ready design; train state-of-the-art multimodal models using WSI, DNA/RNA, spatial omics, and longitudinal patient data; build solutions for biomarker discovery, therapy-outcome prediction, and CDx with life-sciences partners; ensure regulatory/quality alignment; publish and engage the AI research community.",
-      "qualifications": "Demonstrated expertise in large-scale deep learning and production-grade model training; computer vision and multimodal modeling (pathology, multi-omics) preferred; medical/healthcare AI experience valued. Remote USA compensation band listed ~$200k–$240k (NYC band higher on posting). Confirm full requirements on the Workday requisition.",
-      "applyUrl": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Chicago/Staff-AI-Scientist---AI-Products---Life-Sciences_JR202600267"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "MSK Single-cell Analytics Innovation Lab (SAIL)",
-    "companyType": "Academic computational biology lab at Memorial Sloan Kettering (NYC)",
-    "mission": "Accelerate biomedical discovery by applying statistical and AI methods to novel spatial transcriptomics and single-cell genomics datasets from patients, models, and developmental systems.",
-    "location": "New York, NY (MSK / Sloan Kettering Institute)",
-    "spatialFocus": "Spatial transcriptomics + single-cell genomics method development",
-    "listingsUrl": "https://sail.mskcc.org/join-us/",
-    "featured": {
-      "position": "Computational Biologist (Single-cell Genomics / ML)",
-      "description": "NYC computational biologist role in Dana Pe’er’s SAIL group developing/implementing ML methods for high-throughput single-cell and spatial transcriptomics data in cancer and immunology.",
-      "responsibilities": "Develop, implement, and evaluate ML methods to process, normalize, organize, and visualize single-cell sequencing and spatial transcriptomics data; extract biological insights on tumor heterogeneity, drug resistance, immunotherapy, metastasis, and tumor–immune environments; enable data scientists, biologists, and clinicians to interact with and interpret large datasets.",
-      "qualifications": "Background in statistics, machine learning, or computer science; prior deep-learning methods research preferred but not required; genomics exposure a plus; excitement to learn sophisticated algorithms on large biological datasets at MSK. Apply via the SAIL job page / join-us instructions.",
-      "applyUrl": "https://sail.mskcc.org/jobs/computational-biologist-single-cell-genomics-ml/"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Icahn School of Medicine at Mount Sinai",
-    "companyType": "Academic medical school / research institute (NYC)",
-    "mission": "Develop quantitative ML/AI tools that integrate spatial multi-omics to investigate cancer and neurodegenerative disease mechanisms (Yuan Lab, Genetics and Genomic Sciences).",
-    "location": "New York City, NY",
-    "spatialFocus": "Spatial biology / spatial multi-omics ML across molecular–cellular–tissue scales",
-    "listingsUrl": "https://careers.mountsinai.org/",
-    "featured": {
-      "position": "Postdoctoral Fellow in Spatial Biology (Yuan Lab)",
-      "description": "NYC postdoc ($70k–$85k advertised) building scalable ML/AI tools that integrate spatial multi-omics data for cancer and neurodegeneration; closing date listed Dec 11, 2026 on the public posting.",
-      "responsibilities": "Build computational tools combining spatial multi-omics with mechanistic models across molecular, cellular, and tissue scales; collaborate on disease-mechanism projects; develop quantitative, flexible, scalable methods for integrating spatial multi-omics datasets.",
-      "qualifications": "PhD in a quantitative field; strong analytical, ML, and programming skills; prior genomic data analysis; first-author publication record. Spatial biology knowledge preferred but not required; experimentally trained candidates with strong stats/programming also welcome. Apply by emailing cover letter, CV, and two references to guo-cheng.yuan@mssm.edu (per public posting).",
-      "applyUrl": "https://www.fundedscience.com/jobs/postdoctoral-fellow-in-spatial-biology-icahn-school-of-028abe"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "PathAI",
-    "companyType": "AI-powered digital pathology company (industry)",
-    "mission": "Pioneer better patient care by providing innovative AI tools for histopathology to biotech, pathologists, clinicians, and healthcare organizations.",
-    "location": "New York (onsite preferred) or Remote; Boston also available",
-    "spatialFocus": "H&E / digital pathology computer vision for translational and clinical AI products",
-    "listingsUrl": "https://www.pathai.com/careers",
-    "featured": {
-      "position": "Machine Learning Engineer III (Applied Research & Model Development)",
-      "description": "More senior PathAI ML engineer track for histopathology model research and product deployment — NYC/Boston/remote (Greenhouse 8786343002).",
-      "responsibilities": "Lead design/development/deployment of ML models for research and product; translate biological/clinical requirements into scalable ML solutions with cross-functional partners; drive experimental design and reporting; strengthen ML pipelines with MLOps/platform teams; publish and present scientific work.",
-      "qualifications": "Master’s (or PhD-equivalent experience) in ML/CS/data science/statistics/applied math with additional professional experience as specified for the III level on the posting; strong deep-learning and computer-vision track record in products/platforms; excellent Python and PyTorch/TensorFlow proficiency. Confirm exact years-of-experience on the live JD.",
-      "applyUrl": "https://www.pathai.com/careers/8786343002?gh_jid=8786343002"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Biohub",
-    "companyType": "Nonprofit biomedical research institute (NYC hybrid)",
-    "mission": "Advance AI-powered biology including spatial and multi-omic analysis of immune microenvironments.",
-    "location": "New York, NY (Hybrid)",
-    "spatialFocus": "Spatial transcriptomics / multi-omics of immune microenvironments",
-    "listingsUrl": "https://job-boards.greenhouse.io/biohub",
-    "featured": {
-      "position": "Computational Biologist, Immune Cell Repolarization (spatial / multi-omics)",
-      "description": "NYC hybrid computational role analyzing transcriptional, TCR-seq, and spatial data to map immunotherapy resistance and prioritize immune-reprogramming targets.",
-      "responsibilities": "Develop and apply ML/stats methods on spatial and multi-omic immune datasets; collaborate on clinical and pre-clinical studies; publish methods and biological insights; partner across Biohub engineering and biology teams.",
-      "qualifications": "Computational biology experience with transcriptomics and preferably spatial or TCR-seq analyses; strong ML/statistics; hybrid NYC (~3 days onsite). Pay listed ~$153,000–$191,000. Confirm full requirements on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8140482"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "New York Genome Center",
-    "companyType": "Nonprofit genomic research institute (NYC)",
-    "mission": "Advance spatial and functional genomics — the Vicković Lab develops and applies spatial genomics technologies to map tissue architecture and disease.",
-    "location": "New York, NY (onsite)",
-    "spatialFocus": "Spatial genomics / functional genomics experiment design and scientific communication",
-    "listingsUrl": "https://www.nygenome.org/careers/open-positions-training-opportunities/",
-    "featured": {
-      "position": "Grant Writer / Staff Scientist, Vickovic Lab",
-      "description": "NYC staff scientist role preparing grants and scientific communications for spatial/functional genomics research in the Vicković Lab (SilkRoad job 807).",
-      "responsibilities": "Lead preparation/project management of individual and multi-PI proposals; advise on grantsmanship; coordinate writing timelines; edit manuscripts and progress reports; help design/plan functional genomics experiments; assist with analysis and figure prep for sequencing, microscopy, and related data.",
-      "qualifications": "PhD in genetics, genomics, cancer biology, neuroscience, or related field; 5+ years research experience including grant writing; exceptional scientific writing; applied statistics for power/metrics; strong project management. Salary listed ~$62,000–$78,000; visa sponsorship eligible.",
-      "applyUrl": "https://jobs.silkroad.com/NYGenome/Careers/Jobs/807"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Eli Lilly and Company",
-    "companyType": "Global pharmaceutical company (Discovery Technologies)",
-    "mission": "Build next-generation spatial biology and long-read genomics platforms that turn tissue molecular maps into oncology discovery decisions.",
-    "location": "New York, NY",
-    "spatialFocus": "Visium HD, CosMx, Xenium; spatial proteomics integration; tissue processing for FFPE/fresh-frozen oncology samples",
-    "listingsUrl": "https://careers.lilly.com/",
-    "featured": {
-      "position": "Scientific Lead, Molecular Characterization (Spatial Transcriptomics)",
-      "description": "NYC scientific lead developing, optimizing, and scaling spatial transcriptomics and multimodal spatial workflows for Lilly Oncology discovery.",
-      "responsibilities": "Lead Visium HD / CosMx / Xenium workflow development; integrate spatial transcriptomics with spatial proteomics and single-cell data; set tissue-processing standards; partner on image analysis (QuPath/HALO); evaluate emerging spatial platforms for internalization.",
-      "qualifications": "Deep hands-on spatial transcriptomics expertise; NGS workflow automation experience; entrepreneurial approach to emerging tools; collaboration with oncology, histology, automation, and informatics teams. Confirm full requirements on the Lilly posting.",
-      "applyUrl": "https://jobsearch.lilly.com/new-york-ny/scientific-lead-molecular-characterization/B79B829E48EA41C6BBFEBB528EADCE4E/job/"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "New York Genome Center",
-    "companyType": "Nonprofit genomic research institute (NYC)",
-    "mission": "Advance genome technologies — including single-cell and spatial assays (Visium HD, Xenium, snRNA-Seq, multiome) — that power biomedical discovery.",
-    "location": "New York, NY (onsite)",
-    "spatialFocus": "Visium HD, Xenium, snRNA-Seq / multiome assay development and execution",
-    "listingsUrl": "https://www.nygenome.org/careers/open-positions-training-opportunities/",
-    "featured": {
-      "position": "Associate Scientist I, Technology Development",
-      "description": "NYC wet-lab Associate Scientist I supporting technology development for single-cell and spatial genomics assays including Visium HD and Xenium (SilkRoad job 808).",
-      "responsibilities": "Perform RNA-seq sample QC, library prep, and quantification; run single-cell and spatial assays on tissue and cell/nuclei suspensions (snRNA-Seq, snMultiome, ASAP-Seq, DLP+, Visium HD, Xenium, and related methods); support protocol development and troubleshooting; maintain rigorous experimental records.",
-      "qualifications": "Hands-on molecular biology / NGS library-prep experience; interest in single-cell and spatial genomics technology development; ability to work carefully in a core technology setting. Confirm full requirements and compensation on the SilkRoad posting.",
-      "applyUrl": "https://jobs.silkroad.com/NYGenome/Careers/jobs/808"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Memorial Sloan Kettering Cancer Center",
-    "companyType": "Academic cancer center (NYC)",
-    "mission": "Study tumor cell plasticity with single-cell and spatial genomics, cfDNA, and machine learning in the Chan Lab.",
-    "location": "New York, NY",
-    "spatialFocus": "Single-cell and spatial genomics of lineage plasticity",
-    "listingsUrl": "https://careers.mskcc.org/",
-    "featured": {
-      "position": "Postdoctoral Fellow, Computational Biology in Cancer — Chan Lab",
-      "description": "Computational postdoc integrating single-cell/spatial genomics and ML for lineage plasticity under therapeutic pressure (Workday 97543).",
-      "responsibilities": "Analyze longitudinal patient cohorts and preclinical models; map immune/treatment pressures on cell fate; develop computational methods; publish first-author work.",
-      "qualifications": "PhD in computational biology/bioinformatics/CS/statistics; Python and R; prior computational biology experience; ≥1 first-author paper. Salary listed ~$72,000–$87,000.",
-      "applyUrl": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Postdoctoral-Fellow--Computational-Biology-in-Cancer---Chan-Lab-at-Memorial-Sloan-Kettering-Cancer-Center_97543"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Biohub",
-    "companyType": "Nonprofit biomedical research institute (NYC onsite)",
-    "mission": "Map how T cells interact with tissue microenvironments using single-cell genomics, spatial transcriptomics, and genetic perturbations.",
-    "location": "New York, NY (onsite)",
-    "spatialFocus": "Spatial transcriptomics + single-cell genomics of tissue–immune interactions",
-    "listingsUrl": "https://job-boards.greenhouse.io/biohub",
-    "featured": {
-      "position": "Postdoctoral Fellow / Scientist I, T Cell Biology and Tissue Immunology",
-      "description": "Parsa Lab NYC role combining experimental immunology with spatial transcriptomics and single-cell genomics (Greenhouse 8351080).",
-      "responsibilities": "Develop projects on tissue–immune networks; apply molecular biology, single-cell sequencing, spatial transcriptomics, and genetic perturbation; collaborate across immunology and technology teams.",
-      "qualifications": "PhD-level immunology training. NYC pay listed Postdoc $93,000 or Scientist I $120,000–$150,000.",
-      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8351080"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Noetik",
-    "companyType": "AI + spatial biology biotech",
-    "mission": "Generate high-quality spatial biology datasets that fuel next-generation AI models on human tissue.",
-    "location": "South San Francisco, CA (industry; remote collaboration common across spatial teams)",
-    "spatialFocus": "CosMx / Xenium / MERFISH spatial transcriptomics and spatial proteomics",
-    "listingsUrl": "https://job-boards.greenhouse.io/noetik",
-    "featured": {
-      "position": "Sr. Scientist, Spatial Biology",
-      "description": "Hands-on Senior Scientist for protocol development and QC of spatial biology experiments (Greenhouse 4407815009).",
-      "responsibilities": "Execute/troubleshoot spatial transcriptomics and proteomics assays; set QC standards; mentor colleagues; analyze spatial QC metrics.",
-      "qualifications": "PhD + 2–5 years industry spatial transcriptomics (CosMx preferred); spatial proteomics a plus; computational fluency.",
-      "applyUrl": "https://job-boards.greenhouse.io/noetik/jobs/4407815009"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Arc Institute",
-    "companyType": "Nonprofit research organization",
-    "mission": "Develop imaging-based spatial omics technologies for large-scale disease studies.",
-    "location": "Palo Alto, CA",
-    "spatialFocus": "Imaging-based spatial omics / MERFISH-like chemistries on organoids",
-    "listingsUrl": "https://job-boards.greenhouse.io/arcinstitute",
-    "featured": {
-      "position": "Scientist / Sr. Scientist, Spatial Omics Technology Development (Fixed-Term)",
-      "description": "18-month contract stabilizing custom imaging platforms and advancing spatial perturb-seq (Greenhouse 6205644004).",
-      "responsibilities": "Stabilize imaging platforms; adapt homebrew chemistry to organoids; move spatial perturb-seq toward screen-ready scale.",
-      "qualifications": "Hands-on tissue/organoid prep and in situ imaging assays (HCR, MERFISH, seqFISH, RCA, ISS).",
-      "applyUrl": "https://job-boards.greenhouse.io/arcinstitute/jobs/6205644004"
-    },
-    "postedBy": null
-  },
-  {
     "company": "Owkin",
-    "companyType": "Agentic AI / multimodal biology company",
-    "mission": "Deploy production AI solutions for pharma using multimodal patient data including spatial and single-cell omics.",
-    "location": "Boston, MA — Remote (US)",
-    "spatialFocus": "Spatial / single-cell multimodal omics for pharma AI deployments",
+    "companyType": "AI Precision Medicine & Spatial/Pathology Biotech (NYC / Paris)",
+    "mission": "Uses multimodal AI, digital pathology, and spatial biology to discover biomarkers, design clinical trials, and develop precision therapeutics.",
+    "location": "Paris  / Remote",
     "listingsUrl": "https://jobs.ashbyhq.com/owkin",
     "featured": {
-      "position": "Forward Deployed Computational Biologist",
-      "description": "Remote US computational biologist embedding with pharma partners on Owkin’s K Pro platform (Ashby; salary listed ~$128k–$150k).",
-      "responsibilities": "Design and deploy production AI solutions for scientific problems; analyze multimodal omics including spatial/single-cell; partner with customers.",
-      "qualifications": "MSc/PhD in comp bio or related; impact analyzing clinical and multimodal omics; strong biology in at least one therapeutic area. CV in English; ideal start Jan/Feb 2027.",
-      "applyUrl": "https://jobs.ashbyhq.com/owkin/f588cde0-efa9-4dc1-9501-a24525110450"
+      "position": "Research Scientist – Foundation Models and Multimodal AI",
+      "description": "Research Scientist – Foundation Models and Multimodal AI at Owkin. See the full posting link below for complete role details, team context, and application instructions.",
+      "responsibilities": "Contribute directly to Owkin's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Required qualifications / experience:; Education: Ph.D. or Master’s degree in Computer Science, Machine Learning, Mathematics or a related quantitative field.; Experience: 2-4 years of post-degree experience applying deep learning and foundation models to complex datasets.",
+      "applyUrl": "https://jobs.ashbyhq.com/owkin/9de3763d-8987-47dc-988d-1fa6a82d52a2"
     },
     "postedBy": null
   },
   {
     "company": "insitro",
-    "companyType": "ML-driven drug discovery company",
-    "mission": "Use computational biology across omics and imaging to identify therapeutic targets and biomarkers.",
-    "location": "South San Francisco, CA (hybrid ~3 days/week)",
-    "spatialFocus": "Spatial proteomics / transcriptomics and imaging among multimodal CompBio analyses",
+    "companyType": "Machine Learning & Functional Genomics Drug Discovery Biotech",
+    "mission": "Integrates machine learning, human cellular disease models, and high-content imaging to discover and develop transformative medicines.",
+    "location": "South San Francisco, CA",
     "listingsUrl": "https://jobs.ashbyhq.com/insitro",
     "featured": {
-      "position": "Senior Data Scientist, CompBio",
-      "description": "Senior CompBio data scientist synthesizing multimodal insights including spatial omics and imaging (Ashby).",
-      "responsibilities": "Analyze multimodal datasets; identify targets and biomarkers; partner across life science and ML teams; uphold statistical rigor.",
-      "qualifications": "PhD + 3 years postgrad; depth in scRNA-seq, microscopy, or spatial proteomics/transcriptomics; strong statistics.",
-      "applyUrl": "https://jobs.ashbyhq.com/insitro/ec4a278a-dd78-4e9c-a203-87e3e2f59e60"
+      "position": "Senior/ Staff Software Engineer, Imaging",
+      "description": "insitro is a physical AI company dedicated to unlocking causal human biology and accelerating the delivery of better medicines to patients. Our unique Virtual Human™ platform identifies novel, high-impact genetic intervention points, which our TherML™ platform translates into therapeutics—whether small molecules, biologics, or oligos. With multiple…",
+      "responsibilities": "Platform Enablement: Partner with lab and ML scientists to design, develop, and scale the platform capabilities needed to run and interpret ML-powered high-content imaging…; User Tooling: Build and evolve robust tools and interactive interfaces for data exploration, quality assessment, and visualization so scientists can iterate quickly on…; Architectural Ownership: Own complex, end-to-end projects, making thoughtful architectural trade-offs, and delivering incrementally with long-term maintainability in mind.",
+      "qualifications": "Senior/ Staff experience: 6+ years of professional experience building and operating production-grade software and high-throughput data pipelines, primarily in Python.; ML Platform Depth (highly valued): You have designed, built, and maintained scientific computing pipelines, visualizations, and QC processes for large-scale biological…; Core Stack: Hands-on experience with a Python-first ML stack (PyTorch/Lightning), distributed compute (Ray, Dask, Kubernetes, etc.), and workflow orchestration (Argo…",
+      "applyUrl": "https://jobs.ashbyhq.com/insitro/ff6605ae-4961-4a06-b656-6d7dc665d990"
     },
     "postedBy": null
   },
   {
-    "company": "Flatiron Institute (Simons Foundation)",
-    "companyType": "Nonprofit computational science institute (NYC)",
-    "mission": "Develop AI/ML methods for genome interpretation and multi-omic/spatial data integration with phenotypic and clinical data.",
-    "location": "New York, NY (onsite at Flatiron Institute)",
-    "spatialFocus": "Multi-omic and spatial data analysis/integration methods",
-    "listingsUrl": "https://www.simonsfoundation.org/flatiron/computational-biology/job-openings/",
+    "company": "Calico Life Sciences",
+    "companyType": "Aging Biology & Therapeutics R&D Company",
+    "mission": "Harnessing advanced biology, genomics, and computation to understand the mechanisms of aging and develop interventions for age-related disease.",
+    "location": "South San Francisco, CA",
+    "listingsUrl": "https://job-boards.greenhouse.io/calicolabs",
     "featured": {
-      "position": "Flatiron Research Fellow — Genomics, Center for Computational Biology",
-      "description": "NYC postdoctoral Flatiron Research Fellow in the Genomics group (Troyanskaya) developing methods for multi-omic and spatial data integration (apply via Simons portal).",
-      "responsibilities": "Carry out independent or collaborative research in CCB; develop methods for genome interpretation and spatial/multi-omic integration; participate in seminars and publish/share software.",
-      "qualifications": "PhD in computational biology, CS, biophysics, applied math, statistics, or related; strong ML/scientific computing. Compensation listed around $91k–$95k depending on posting year; NYC-based.",
-      "applyUrl": "https://apptrkr.com/6618044"
+      "position": "Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)",
+      "description": "Calico (Calico Life Sciences LLC) is an Alphabet-founded research and development company whose mission is to harness advanced technologies and model systems to increase our understanding of the biology that controls human aging. Calico will use that knowledge to devise interventions that enable people to lead longer and healthier lives. Calico’s highly…",
+      "responsibilities": "Work within an interdisciplinary team to design and implement state-of-the-art representation learning frameworks (self-, semi-, and unsupervised learning) for multimodal…; Explore new research directions across the model development lifecycle, from multimodal integration of imaging, clinical time series and electronic health records to…; Identify high-impact scientific questions where machine learning can reveal new biology, and connect findings to ongoing research programs across Calico, supported by…",
+      "qualifications": "Relevant graduate (PhD/MS) or postdoctoral training, or equivalent hands-on experience in life sciences, computation, or biopharma.; See full job description for specific technical requirements, seniority level, and preferred background.",
+      "applyUrl": "https://www.calicolabs.com/careers/?gh_jid=8967959002"
     },
     "postedBy": null
   },
   {
-    "company": "Columbia University",
-    "companyType": "Academic research university (NYC)",
-    "mission": "Analyze high-dimensional multimodal biological data including imaging, spatial omics, and mass spectrometry with modern ML/comp bio workflows.",
-    "location": "New York, NY",
-    "spatialFocus": "Spatial transcriptomics / spatial proteomics / imaging integration and cell–cell interaction analytics",
-    "listingsUrl": "https://opportunities.columbia.edu/jobs/search",
+    "company": "LatchBio",
+    "companyType": "Cloud Bioinformatics & Spatial/Multiomics Data Platform",
+    "mission": "Provides scalable cloud infrastructure and bioinformatics workflows for biopharma teams working on spatial, single-cell, and sequencing data.",
+    "location": "San Francisco (preferred) / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/latchbio",
     "featured": {
-      "position": "Staff Associate I — Biological Sciences (spatial omics / imaging analytics)",
-      "description": "NYC Staff Associate I developing ML/comp bio workflows for imaging, spatial transcriptomics, and spatial proteomics (ASHG/Columbia posting; internal #183792).",
-      "responsibilities": "Build image integration, segmentation, and cell–cell interaction workflows; analyze multimodal spatial and MS imaging data; maintain reproducible pipelines; communicate findings.",
-      "qualifications": "Bachelor’s required (Master’s preferred) in bioinformatics/CS/biostats/data science; 2–4 years experience; Python/R for single-cell and spatial transcriptomics.",
-      "applyUrl": "https://careers.ashg.org/jobs/22156635/staff-associate-i"
+      "position": "AI Biologist - Microscopy",
+      "description": "Latch builds rigorous scientific benchmarks (benchmarks.bio http://benchmarks.bio) for AI agents across biology. We work with frontier labs and pharma to measure whether agents can handle real biological workflows: the messy, multi-layer reasoning that matters in the field. We’re seeking an AI Biologist to join our Microscopy team, pushing what AI can…",
+      "responsibilities": "Contribute directly to LatchBio's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "PhD in cell biology, bioimage analysis, pathology, or a related field; or an MD with pathology training; Senior, hands-on imaging experience: you have looked at thousands of samples and know what normal and abnormal look like; Direct experience with image segmentation tools such as CellProfiler, Cellpose, StarDist, QuPath, ilastik, napari, or Fiji",
+      "applyUrl": "https://jobs.ashbyhq.com/LatchBio/d8c04604-21db-4715-a476-14d9fb581e0f"
     },
     "postedBy": null
-  },
-  {
-    "company": "Memorial Sloan Kettering Cancer Center",
-    "companyType": "Academic cancer center / research hospital (NYC)",
-    "mission": "Advance computational oncology and spatial biology methods that connect tissue architecture to cancer phenotypes.",
-    "listingsUrl": "https://careers.mskcc.org/",
-    "featured": {
-      "position": "Computational Biologist",
-      "description": "MSK computational biologist opening in New York — strong fit for candidates interested in cancer genomics and spatially resolved analyses.",
-      "responsibilities": "Analyze genomic and imaging/spatial datasets; build reproducible pipelines; collaborate with wet-lab and clinical investigators; communicate results clearly.",
-      "qualifications": "Computational biology / bioinformatics training; Python/R proficiency; interest in spatial or single-cell methods preferred. Confirm details on the posting.",
-      "applyUrl": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Computational-Biologist_103643"
-    },
-    "postedBy": null,
-    "location": "New York, NY",
-    "spatialFocus": "Cancer genomics with relevance to tissue/microenvironment analyses"
-  },
-  {
-    "company": "Tempus",
-    "companyType": "AI-enabled precision medicine company",
-    "mission": "Use multimodal molecular and clinical data — including spatially informed discovery contexts — to improve care and accelerate research.",
-    "listingsUrl": "https://www.tempus.com/careers/",
-    "featured": {
-      "position": "Computational Biologist II, Tempus Discover (NYC)",
-      "description": "NYC-listed computational biologist role on Tempus Discover working with large multimodal datasets.",
-      "responsibilities": "Analyze multimodal molecular datasets; develop computational methods; partner with product and research teams; deliver reproducible insights.",
-      "qualifications": "MS/PhD or equivalent computational biology experience; genomics preferred. Confirm details on the posting.",
-      "applyUrl": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/New-York-City/Computational-Biologist-II--Tempus-Discover_JR202601216"
-    },
-    "postedBy": null,
-    "location": "New York City (and other listed Tempus locations)",
-    "spatialFocus": "Multimodal molecular analysis for discovery (including tissue-context programs)"
   },
   {
     "company": "PathAI",
-    "companyType": "AI pathology / digital pathology company",
-    "mission": "Improve patient outcomes with AI-powered pathology — including machine learning on whole-slide tissue images.",
-    "listingsUrl": "https://www.pathai.com/careers",
+    "companyType": "AI-Powered Digital Pathology & Spatial Biomarker Biotech",
+    "mission": "Applies deep learning to digital histopathology and tissue microenvironment imaging to accelerate drug development and precision diagnostics.",
+    "location": "1325 Boylston Street, Suite 10000, Boston, MA 02215",
+    "listingsUrl": "https://job-boards.greenhouse.io/pathai",
     "featured": {
-      "position": "Staff Machine Learning Engineer",
-      "description": "Staff ML engineer role building models and systems for AI pathology on tissue images.",
-      "responsibilities": "Design and ship ML systems for digital pathology; improve model quality and reliability; partner with pathologists and product teams; mentor engineers.",
-      "qualifications": "Extensive ML engineering experience; computer vision experience preferred. Confirm details on the posting.",
-      "applyUrl": "https://www.pathai.com/careers/8935019002?gh_jid=8935019002"
+      "position": "Staff Biomedical Data Manager",
+      "description": "Employer : &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PathAI, Inc. Title :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Staff Biomedical Data Manager Duties : &nbsp;Partner with leadership in machine learning, biomedical data science, and program management to define how clinical and translational…",
+      "responsibilities": "Contribute directly to PathAI's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Relevant graduate (PhD/MS) or postdoctoral training, or equivalent hands-on experience in life sciences, computation, or biopharma.; See full job description for specific technical requirements, seniority level, and preferred background.",
+      "applyUrl": "https://www.pathai.com/careers/8909308002?gh_jid=8909308002"
     },
-    "postedBy": null,
-    "location": "Remote / PathAI locations (confirm on posting)",
-    "spatialFocus": "Whole-slide tissue image ML / spatial pathology"
+    "postedBy": null
   },
   {
-    "company": "Natera",
-    "companyType": "Cell-free DNA / genetic testing company",
-    "mission": "Advance cancer genomics with bioinformatics and ML — complementary to tissue and liquid-biopsy workflows.",
-    "listingsUrl": "https://www.natera.com/company/careers/",
+    "company": "LatchBio",
+    "companyType": "Cloud Bioinformatics & Spatial/Multiomics Data Platform",
+    "mission": "Provides scalable cloud infrastructure and bioinformatics workflows for biopharma teams working on spatial, single-cell, and sequencing data.",
+    "location": "San Francisco (preferred) / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/latchbio",
     "featured": {
-      "position": "Machine Learning Scientist, Multimodal AI",
-      "description": "ML scientist role focused on multimodal AI for Natera’s genomic products.",
-      "responsibilities": "Develop multimodal ML models; analyze large genomic datasets; collaborate with bioinformatics and product teams; validate models rigorously.",
-      "qualifications": "Strong ML background with genomics or multimodal data experience preferred. Confirm requirements on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6004385004"
+      "position": "AI Biologist - Human Physiology",
+      "description": "Latch builds rigorous scientific benchmarks (benchmarks.bio http://benchmarks.bio) for AI agents across biology. We work with frontier labs and pharma to measure whether agents can handle real biological workflows: the messy, multi-layer reasoning that matters in the field. We're seeking an AI Biologist with deep expertise in human physiology to join our…",
+      "responsibilities": "Design scientific evaluations: Develop challenging, biologically meaningful research problems that test AI agents' scientific reasoning and problem-solving abilities.; Work with real biological data: Identify, evaluate, and analyze datasets from published research, clinical studies, and physiological experiments to establish reliable…; Apply scientific judgment: Critically assess experimental designs, biological mechanisms, data quality, and alternative explanations to ensure evaluations are scientifically…",
+      "qualifications": "PhD, MD, or equivalent research experience in Human Physiology, Integrative Physiology, Translational Medicine, Endocrinology, Cardiovascular Physiology, or a closely…; Deep understanding of human physiology, including interactions between organ systems and mechanisms regulating human health and disease.; Strong track record of independent scientific research, experimental design, and interpretation of complex biological findings.",
+      "applyUrl": "https://jobs.ashbyhq.com/LatchBio/c5acb583-8dc6-4010-9b08-23e8f14b24fd"
     },
-    "postedBy": null,
-    "location": "Confirm on posting",
-    "spatialFocus": "Multimodal genomic AI with oncology applications"
+    "postedBy": null
   },
   {
-    "company": "Freenome",
-    "companyType": "Early cancer detection biotech",
-    "mission": "Detect cancer earlier with multiomics — including computational biology roles relevant to tissue and blood-based signals.",
-    "listingsUrl": "https://www.freenome.com/careers",
+    "company": "Chan Zuckerberg Biohub",
+    "companyType": "Nonprofit Biomedical Research Institute",
+    "mission": "Advances fundamental biomedical science and open research technologies across NYC, San Francisco, and Chicago to cure, prevent, or manage all disease.",
+    "location": "Chicago, IL (Onsite)",
+    "listingsUrl": "https://job-boards.greenhouse.io/biohub",
     "featured": {
-      "position": "Staff Computational Biologist",
-      "description": "Staff computational biologist advancing Freenome’s multiomic early detection methods.",
-      "responsibilities": "Lead computational biology strategy for complex multiomic problems; mentor scientists; partner across research; deliver high-quality analyses.",
-      "qualifications": "Senior computational biology experience; multiomics preferred. Confirm details on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/freenome/jobs/8638413002"
+      "position": "Post-Doctoral Fellow, High-Throughput Functional Genomics",
+      "description": "Biohub is the first large-scale initiative bringing frontier AI models, massive compute, and frontier experimental capabilities under one roof. We're building a general-purpose system to accelerate scientific discovery, integrating frontier AI models, biological foundation models, and lab capabilities, with the ultimate goal of curing disease. Our…",
+      "responsibilities": "Design and execute quantitative, high-throughput experiments linking perturbations to the function of immune and inflammatory systems.; Develop, optimize, and apply perturbation readout workflows—including sequencing-based, imaging-based, or multimodal approaches—with rigorous method development…; Collaborate closely with interdisciplinary teams spanning immunology, genomics, computation, and bioengineering to address open questions in inflammation biology.",
+      "qualifications": "PhD in genomics, bioengineering, quantitative biology, systems immunology, computational biology, or a related quantitative life-science field.; Hands-on experience with core wet-lab molecular and cellular biology techniques, as well as high-throughput profiling methods.; Demonstrated experience in quantitative molecular and cellular biology techniques and high-throughput profiling approaches.",
+      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8393790"
     },
-    "postedBy": null,
-    "location": "Confirm on posting",
-    "spatialFocus": "Multiomics computational biology for oncology"
+    "postedBy": null
   },
   {
-    "company": "Schrödinger",
-    "companyType": "Computational chemistry / drug discovery software and research company",
-    "mission": "Transform drug discovery with physics-based computational chemistry and related scientific software.",
-    "listingsUrl": "https://www.schrodinger.com/careers/",
+    "company": "Calico Life Sciences",
+    "companyType": "Aging Biology & Therapeutics R&D Company",
+    "mission": "Harnessing advanced biology, genomics, and computation to understand the mechanisms of aging and develop interventions for age-related disease.",
+    "location": "South San Francisco, CA",
+    "listingsUrl": "https://job-boards.greenhouse.io/calicolabs",
     "featured": {
-      "position": "Computational Chemist, Senior Scientist",
-      "description": "Senior computational chemist role at Schrödinger applying structure-based methods to discovery problems.",
-      "responsibilities": "Apply computational chemistry methods to discovery projects; collaborate with experimental partners; improve modeling workflows; communicate scientific results.",
-      "qualifications": "PhD in computational chemistry or related field with relevant experience. Confirm requirements on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/7637372003"
+      "position": "Senior/Principal Associate Scientist, Mammalian Physiology",
+      "description": "Calico (Calico Life Sciences LLC) is an Alphabet-founded research and development company whose mission is to harness advanced technologies and model systems to increase our understanding of the biology that controls human aging. Calico will use that knowledge to devise interventions that enable people to lead longer and healthier lives. Calico’s highly…",
+      "responsibilities": "Manage and coordinate in vivo studies, in collaboration with the Research Physiology team; Independently conduct smaller in vivo studies&nbsp;; Sample preparation and management and execution of downstream assays",
+      "qualifications": "Relevant graduate (PhD/MS) or postdoctoral training, or equivalent hands-on experience in life sciences, computation, or biopharma.; See full job description for specific technical requirements, seniority level, and preferred background.",
+      "applyUrl": "https://www.calicolabs.com/careers/?gh_jid=8904255002"
     },
-    "postedBy": null,
-    "location": "Confirm on posting",
-    "spatialFocus": "Structure-based molecular modeling (atomic-scale spatial chemistry)"
+    "postedBy": null
+  },
+  {
+    "company": "Chan Zuckerberg Biohub",
+    "companyType": "Nonprofit Biomedical Research Institute",
+    "mission": "Advances fundamental biomedical science and open research technologies across NYC, San Francisco, and Chicago to cure, prevent, or manage all disease.",
+    "location": "Chicago, IL (Onsite)",
+    "listingsUrl": "https://job-boards.greenhouse.io/biohub",
+    "featured": {
+      "position": "Postdoctoral Fellow, Multimodal Modeling",
+      "description": "Biohub is the first large-scale initiative bringing frontier AI models, massive compute, and frontier experimental capabilities under one roof. We're building a general-purpose system to accelerate scientific discovery, integrating frontier AI models, biological foundation models, and lab capabilities, with the ultimate goal of curing disease. Our…",
+      "responsibilities": "Design and train self-supervised multimodal models that fuse confocal protein imaging, single-cell protein proximity networks, and mass spectrometry-based phosphoproteomics…; Work with graph-structured proximity-network data, collaborating on graph- and topology-aware modeling approaches, and&nbsp;; Leverage existing high-performing imaging models for feature extraction and inference, adapting them for co-embedding and building new image models where needed",
+      "qualifications": "PhD in machine learning, computational biology, bioengineering, biophysics, or a related field; Experience applying deep learning to images, including use of pretrained vision models; Demonstrated experience building both supervised and unsupervised models",
+      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8056433"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "insitro",
+    "companyType": "Machine Learning & Functional Genomics Drug Discovery Biotech",
+    "mission": "Integrates machine learning, human cellular disease models, and high-content imaging to discover and develop transformative medicines.",
+    "location": "South San Francisco, CA",
+    "listingsUrl": "https://jobs.ashbyhq.com/insitro",
+    "featured": {
+      "position": "Associate Scientist III, Cardiac Modeling",
+      "description": "insitro is a physical AI company dedicated to unlocking causal human biology and accelerating the delivery of better medicines to patients. Our unique Virtual Human™ platform identifies novel, high-impact genetic intervention points, which our TherML™ platform translates into therapeutics—whether small molecules, biologics, or oligos. With multiple…",
+      "responsibilities": "iPSC-CM Platform & Model Development; Differentiation & QC: Support the generation and maintenance of iPSC lines and their differentiation into cardiomyocytes in 2D format (monolayers), implementing rigorous…; Genetic Disease Models: Assist in building isogenic iPSC-CM disease models — including patient and CRISPR-edited lines carrying disease-associated variants — and…",
+      "qualifications": "Qualifications and previous experience: A bachelor’s or master’s degree in biology, biochemistry, or related discipline with at least 2 years of relevant experience in the…; Cell culture and iPSC-CM Expertise: Deep hands-on experience in iPSC culture, cardiac directed differentiation and iPSC-CM model characterization in 2D (monolayer) format.…; Genetic Disease Modeling: Previous experience developing genetic iPSC-CM disease models — patient-derived lines, CRISPR-edited isogenic pairs — to study cardiovascular…",
+      "applyUrl": "https://jobs.ashbyhq.com/insitro/f036efe2-1edf-4452-bad0-113eb584184c"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Arc Institute",
+    "companyType": "Nonprofit Biomedical Research Institute",
+    "mission": "Accelerates scientific progress on complex human diseases through long-term, curiosity-driven biology, genomics, and foundation models.",
+    "location": "Palo Alto, CA",
+    "listingsUrl": "https://job-boards.greenhouse.io/arcinstitute",
+    "featured": {
+      "position": "Senior Research Associate, Cell Line Screening (Fixed-Term Contract)",
+      "description": "Arc Institute is an independent nonprofit research organization at the interface of artificial intelligence and biology, working to accelerate scientific progress and understand the root causes of complex diseases. Founded in 2021 and based in Palo Alto, Arc partners with Stanford University, UC Berkeley, and UC San Francisco. Unlike academia, our…",
+      "responsibilities": "Contribute directly to Arc Institute's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "You are passionate about working at the intersection of high-throughput biology and AI/ML to advance human health.; You take pride in running established workflows reliably and at scale.; You work efficiently, keep projects on schedule, and enjoy collaborating closely with a team.",
+      "applyUrl": "https://job-boards.greenhouse.io/arcinstitute/jobs/6276544004"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Calico Life Sciences",
+    "companyType": "Aging Biology & Therapeutics R&D Company",
+    "mission": "Harnessing advanced biology, genomics, and computation to understand the mechanisms of aging and develop interventions for age-related disease.",
+    "location": "South San Francisco, CA",
+    "listingsUrl": "https://job-boards.greenhouse.io/calicolabs",
+    "featured": {
+      "position": "Intern, Vascular Cell Biology (BS)",
+      "description": "Calico (Calico Life Sciences LLC) is an Alphabet-founded research and development company whose mission is to harness advanced technologies and model systems to increase our understanding of the biology that controls human aging. Calico will use that knowledge to devise interventions that enable people to lead longer and healthier lives. Calico’s highly…",
+      "responsibilities": "Maintain primary aortic cell cultures and perform siRNA knockdown of candidate genes; Measure ECM gene expression by qPCR; Quantify ECM production and deposition using colorimetric and immunofluorescence based assays",
+      "qualifications": "Knowledge of basic molecular biology techniques, including RNA extraction and qPCR; Comfort analyzing and plotting quantitative data in Excel, Prism, or similar; Detail-oriented and organized",
+      "applyUrl": "https://www.calicolabs.com/careers/?gh_jid=8967933002"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Noetik",
+    "companyType": "Spatial Biology & Multimodal Foundation Models Biotech",
+    "mission": "Trains self-supervised foundation models on massive human spatial transcriptomics and multiplex proteomics tumor datasets for precision oncology.",
+    "location": "South San Francisco",
+    "listingsUrl": "https://job-boards.greenhouse.io/noetik",
+    "featured": {
+      "position": "Histology Manager",
+      "description": "NOETIK is a frontier therapeutics company harnessing AI to deeply understand human biology and redefine clinical outcomes in oncology. Leveraging the largest proprietary multimodal oncology dataset of its kind, uniquely integrating deep spatial profiling with routine clinical assays, NOETIK’s foundation AI models precisely match therapeutic targets to…",
+      "responsibilities": "Histology operations and technical leadership; Lead day-to-day histology operations, including FFPE reembedding, sectioning, H&amp;E staining, and related tissue processing workflows; Serve as technical resource for difficult or complex histology issues",
+      "qualifications": "Strong track record in exceeding expectations, with a drive for efficiency; Demonstrated ability to work effectively in a fast paced, highly collaborative and dynamic environment; Strong written and verbal communication skills",
+      "applyUrl": "https://job-boards.greenhouse.io/noetik/jobs/4409241009"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Calico Life Sciences",
+    "companyType": "Aging Biology & Therapeutics R&D Company",
+    "mission": "Harnessing advanced biology, genomics, and computation to understand the mechanisms of aging and develop interventions for age-related disease.",
+    "location": "South San Francisco, CA",
+    "listingsUrl": "https://job-boards.greenhouse.io/calicolabs",
+    "featured": {
+      "position": "Intern, Parkinson's Disease Research (PhD Only)",
+      "description": "Calico (Calico Life Sciences LLC) is an Alphabet-founded research and development company whose mission is to harness advanced technologies and model systems to increase our understanding of the biology that controls human aging. Calico will use that knowledge to devise interventions that enable people to lead longer and healthier lives. Calico’s highly…",
+      "responsibilities": "Optimize and validate robust procedures to produce alpha-synuclein oligomers in vitro and in cells; Characterize alpha-synuclein species biochemically using detergent extraction, limited proteolysis, mass spectrometry and structural biology approaches; Characterize intracellular alpha-synuclein oligomers biophysically using approaches such as fluorescence polarization/anisotropy, single-particle tracking and proximity…",
+      "qualifications": "Relevant graduate (PhD/MS) or postdoctoral training, or equivalent hands-on experience in life sciences, computation, or biopharma.; See full job description for specific technical requirements, seniority level, and preferred background.",
+      "applyUrl": "https://www.calicolabs.com/careers/?gh_jid=8967963002"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Arc Institute",
+    "companyType": "Nonprofit Biomedical Research Institute",
+    "mission": "Accelerates scientific progress on complex human diseases through long-term, curiosity-driven biology, genomics, and foundation models.",
+    "location": "Palo Alto, CA",
+    "listingsUrl": "https://job-boards.greenhouse.io/arcinstitute",
+    "featured": {
+      "position": "Director, Machine Learning, Virtual Cell Initiative",
+      "description": "Arc Institute is an independent nonprofit research organization at the interface of artificial intelligence and biology, working to accelerate scientific progress and understand the root causes of complex diseases. Founded in 2021 and based in Palo Alto, Arc partners with Stanford University, UC Berkeley, and UC San Francisco. Unlike academia, our…",
+      "responsibilities": "Contribute directly to Arc Institute's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "You are passionate about machine learning, ideally with experience or strong interest in biology and single-cell genomics.; You want to develop highly innovative and accurate biology-inspired multimodal machine learning models.; You are excited about collaborating with a multidisciplinary team of computational and experimental biologists at Arc.",
+      "applyUrl": "https://job-boards.greenhouse.io/arcinstitute/jobs/5982590004"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "insitro",
+    "companyType": "Machine Learning & Functional Genomics Drug Discovery Biotech",
+    "mission": "Integrates machine learning, human cellular disease models, and high-content imaging to discover and develop transformative medicines.",
+    "location": "South San Francisco, CA",
+    "listingsUrl": "https://jobs.ashbyhq.com/insitro",
+    "featured": {
+      "position": "Senior Manager / Director, Statistical Genetics",
+      "description": "insitro's mission is to bring better drugs faster to the patients who can benefit most, through machine learning and data at scale. Our strategy combines causal evidence from human genetics with in vitro cellular data from our automated wet-lab platforms to find causal genetic intervention points and carry them into therapeutic programs. In this role…",
+      "responsibilities": "Team & Technical Leadership; Lead the Team: Lead, mentor, and grow a team of four statistical geneticists developing methods to extract insight from human genetics; Set the Direction: Define the roadmap and priorities for statistical genetics at insitro, and hold the bar for rigor",
+      "qualifications": "Proven Tenure: PhD in statistical genetics, human genetics, computational biology, biostatistics, or a related field, plus 5+ years of experience; Statistical Genetics Depth: Deep knowledge of statistical genetics as applied to target discovery in an industry setting; People Leadership: Direct people management experience, with a track record of mentoring and growing technical talent",
+      "applyUrl": "https://jobs.ashbyhq.com/insitro/1253d6c7-f9ce-4bda-ab08-2abe1a9fbfd0"
+    },
+    "postedBy": null
   }
 ]

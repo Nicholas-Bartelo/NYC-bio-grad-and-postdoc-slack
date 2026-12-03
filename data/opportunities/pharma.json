@@ -1,211 +1,226 @@
 [
   {
-    "company": "Novartis",
-    "companyType": "Global pharmaceutical / biomedical research company",
-    "mission": "Reimagine medicine through Biomedical Research (BR) — drug discovery and related life-science research aimed at serious unmet medical need.",
-    "listingsUrl": "https://www.novartis.com/careers/career-search",
+    "company": "Eikon Therapeutics",
+    "companyType": "Clinical-Stage Super-Resolution Microscopy Biopharma (NYC / CA)",
+    "mission": "Pairs live-cell single-molecule tracking microscopy with medicinal chemistry and engineering to discover novel medicines.",
+    "location": "Jersey City, NJ; Millbrae, CA",
+    "listingsUrl": "https://job-boards.greenhouse.io/eikontherapeutics",
     "featured": {
-      "position": "US Biomedical Research — Summer of Science undergraduate internship (program)",
-      "description": "Paid ~10-week undergraduate research internship in Novartis Biomedical Research (US), with scientific mentoring; applications for the cycle described on the program page are due December 7, 2026 for a late-May/early-June 2027 start.",
-      "responsibilities": "Perform mentored research in a Biomedical Research lab/group over the summer term; contribute to experimental or computational project work defined with your mentor; participate in the program’s professional development and present outcomes as required by the hosting group.",
-      "qualifications": "Undergraduate student pursuing biomedical/life-science training suitable for a BR research internship; strong motivation for drug-discovery research. Confirm eligibility, site (Cambridge MA / West Coast options vary by program), and materials on the Novartis US Biomedical Research internship programs page before applying. Deadline listed: December 7, 2026.",
-      "applyUrl": "https://www.novartis.com/careers/early-careers/us-biomedical-research-internship-programs"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Regeneron",
-    "companyType": "Biotechnology / pharmaceutical company (Tarrytown, NY)",
-    "mission": "Discover next-generation therapeutic antibodies through high-throughput screening and data-driven candidate selection.",
-    "listingsUrl": "https://careers.regeneron.com/",
-    "featured": {
-      "position": "Senior Scientist – Protein Expression Sciences (Antibody Discovery)",
-      "description": "Onsite Tarrytown Senior Scientist driving antibody discovery screening campaigns and complex dataset analysis within Protein Expression Sciences (Workday R48393).",
-      "responsibilities": "Manage multiple cross-functional antibody discovery projects; analyze primary screening data and select antibodies with desired properties; capture experimental data in internal databases; present campaign results to teams and leadership; stay current with field advances and contribute to process improvements.",
-      "qualifications": "PhD in molecular/cellular biology, biochemistry, immunology, or related field with ~2–4 years relevant experience; strong analytical/project-management skills; familiarity with Excel/Prism/Spotfire/Power BI (scripting a plus). Salary range listed ~$109,900–$179,300.",
-      "applyUrl": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Senior-Scientist---Protein-Expression-Sciences--Antibody-Discovery-_R48393-1"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Eli Lilly and Company",
-    "companyType": "Global pharmaceutical company (Discovery Technologies / Oncology)",
-    "mission": "Unite caring with discovery to make life better — including building next-generation spatial biology and long-read genomics platforms for oncology drug discovery.",
-    "listingsUrl": "https://careers.lilly.com/",
-    "featured": {
-      "position": "Scientific Lead, Molecular Characterization (Spatial Biology) — New York, NY",
-      "description": "NYC hands-on scientific lead architecting spatial transcriptomics and related molecular characterization platforms (Visium HD, CosMx, Xenium) for Lilly Oncology discovery.",
-      "responsibilities": "Design and lead spatial transcriptomics / multimodal spatial workflows; integrate spatial transcriptomics with spatial proteomics and single-cell data; establish tissue-processing standards for oncology samples; collaborate on image analysis pipelines; evaluate and internalize emerging spatial technologies.",
-      "qualifications": "Deep applied expertise in spatial transcriptomics (Visium HD, CosMx, Xenium); working knowledge of long-read sequencing helpful; experience automating complex NGS workflows; entrepreneurial mindset for deploying emerging tools. Confirm full requirements on the Lilly careers posting.",
-      "applyUrl": "https://jobsearch.lilly.com/new-york-ny/scientific-lead-molecular-characterization/B79B829E48EA41C6BBFEBB528EADCE4E/job/"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Schrödinger",
-    "companyType": "Computational chemistry / drug discovery (therapeutics group)",
-    "mission": "Enable structure-based discovery of novel therapeutics with physics-based modeling plus experimental structural biology.",
-    "listingsUrl": "https://www.schrodinger.com/careers",
-    "featured": {
-      "position": "Senior / Principal Scientist, Structural Biology — Target Druggability & SBDD",
-      "description": "Structural biology scientist for target enablement and cryptic-site campaigns (Greenhouse 7822246003; NYC/Framingham).",
-      "responsibilities": "Define tractability strategies; validate novel binding sites; design experimental structure campaigns; communicate assessments to senior stakeholders.",
-      "qualifications": "PhD in structural biology/biophysics; deep SBDD experience; computational structural methods fluency. Base salary listed ~$120,000–$190,000.",
-      "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/7822246003"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Memorial Sloan Kettering Cancer Center",
-    "companyType": "Academic cancer center collaborating with industry-facing immuno-oncology research",
-    "mission": "Improve immunotherapy safety by computationally characterizing immune-related adverse events.",
-    "listingsUrl": "https://careers.mskcc.org/",
-    "featured": {
-      "position": "Postdoctoral Fellow in Computational Immuno-Oncology and Immune-Related Adverse Events",
-      "description": "Computational immuno-oncology postdoc on irAE prediction and mechanisms (Workday 102557).",
-      "responsibilities": "Integrate multimodal clinical and genetic data; build predictive models of toxicity; collaborate across oncology and genetics.",
-      "qualifications": "PhD in a quantitative field; NLP, statistical genetics, or immuno-oncology expertise. Pay listed ~$72,000–$75,000.",
-      "applyUrl": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Postdoctoral-Fellow-in-Computational-Immuno-Oncology-and-Immune-Related-Adverse-Events_102557-1"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Noetik",
-    "companyType": "Spatial biology + AI biotech",
-    "mission": "Generate high-quality spatial biology data that trains AI models for human tissue biology.",
-    "listingsUrl": "https://job-boards.greenhouse.io/noetik",
-    "featured": {
-      "position": "Sr. Scientist, Spatial Biology",
-      "description": "Senior Scientist executing CosMx/Xenium/MERFISH workflows and QC (Greenhouse 4407815009).",
-      "responsibilities": "Protocol development, assay troubleshooting, spatial QC standards, mentorship.",
-      "qualifications": "PhD + industry spatial transcriptomics experience; CosMx preferred.",
-      "applyUrl": "https://job-boards.greenhouse.io/noetik/jobs/4407815009"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "AstraZeneca",
-    "companyType": "Global biopharmaceutical company",
-    "mission": "Push the boundaries of science to deliver life-changing medicines — including genomics and ctDNA bioinformatics supporting oncology and precision medicine.",
-    "listingsUrl": "https://careers.astrazeneca.com/",
-    "featured": {
-      "position": "Director, Genomics & ctDNA Bioinformatics",
-      "description": "Leadership role directing genomics and circulating tumor DNA bioinformatics for AstraZeneca biomedical research (Cambridge, MA Kendall Square).",
-      "responsibilities": "Lead genomics/ctDNA bioinformatics strategy and delivery; partner with discovery and translational teams; build rigorous analytical frameworks for NGS-based biomarker programs; mentor scientists and drive cross-functional decisions.",
-      "qualifications": "Advanced degree with substantial genomics/bioinformatics leadership experience; ctDNA or liquid-biopsy analytics preferred. Confirm requirements on the posting.",
-      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Director--Genomics---ctDNA-Bioinformatics_R-263824-1"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "AstraZeneca",
-    "companyType": "Global biopharmaceutical company",
-    "mission": "Invent new medicines through biologics engineering, including computational design of multispecific antibodies.",
-    "listingsUrl": "https://careers.astrazeneca.com/",
-    "featured": {
-      "position": "Biologics Engineering Intern — Computational & Experimental Design of Multispecific Antibodies",
-      "description": "Internship combining computational and experimental design for multispecific antibodies within Biologics Engineering (Gaithersburg, MD).",
-      "responsibilities": "Contribute to computational design workflows for multispecific antibodies; support experimental validation planning; analyze design/assay data; present findings to the biologics engineering team.",
-      "qualifications": "Undergraduate or graduate training in bioengineering, computational biology, biochemistry, or related field; interest in antibody/protein engineering. Confirm eligibility and dates on the posting.",
-      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Gaithersburg---MD/Biologics-Engineering--Computational-and-Experimental-Design-of-Multispecific-Antibodies-Intern_R-264042"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Bristol Myers Squibb",
-    "companyType": "Global biopharmaceutical company",
-    "mission": "Transform patients’ lives through science — including computational biology supporting oncology discovery.",
-    "listingsUrl": "https://careers.bms.com/",
-    "featured": {
-      "position": "Principal Scientist, Computational Biology",
-      "description": "Principal computational biology scientist role for discovery research (Cambridge Crossing, MA).",
-      "responsibilities": "Lead computational biology analyses for discovery programs; integrate multi-omics and functional genomics; partner with experimental teams to generate actionable biological hypotheses; mentor junior scientists.",
-      "qualifications": "PhD with relevant industry/academic experience in computational biology; oncology experience preferred; strong coding and statistical skills. Confirm details on the posting.",
-      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Principal-Scientist--Computational-Biology_R1603662"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Bristol Myers Squibb",
-    "companyType": "Global biopharmaceutical company",
-    "mission": "Advance immuno-oncology through computational cancer immunology and translational science.",
-    "listingsUrl": "https://careers.bms.com/",
-    "featured": {
-      "position": "Principal Scientist — Computational Cancer Immunology",
-      "description": "Principal scientist role focused on computational cancer immunology for BMS research programs.",
-      "responsibilities": "Analyze immune and tumor multi-omics datasets; develop computational frameworks for immuno-oncology questions; collaborate with wet-lab and clinical translational partners; communicate insights that guide program decisions.",
-      "qualifications": "PhD in computational biology/immunology or related field with substantial experience; single-cell and/or spatial immunology experience valued. Confirm requirements on the posting.",
-      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Principal-Scientist---Computational-Cancer-Immunology_R1607771-1"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Regeneron",
-    "companyType": "Biotechnology / biopharmaceutical company (Tarrytown, NY)",
-    "mission": "Invent, develop, and commercialize life-transforming medicines — including clinical genomics and bioinformatics supporting genetic medicine.",
-    "listingsUrl": "https://careers.regeneron.com/",
-    "featured": {
-      "position": "Clinical Bioinformatician — Clinical Genomics Laboratory",
-      "description": "Clinical bioinformatics role supporting Regeneron’s Clinical Genomics Laboratory in Tarrytown, NY.",
-      "responsibilities": "Analyze clinical genomics datasets; support pipeline development and QC for sequencing assays; partner with laboratory and clinical genetics stakeholders; document methods and results for regulated/clinical contexts.",
-      "qualifications": "Background in bioinformatics, genetics, or computational biology; experience with NGS pipelines preferred; clinical genomics exposure is a plus. Confirm requirements on the posting.",
-      "applyUrl": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Clinical-Bioinformatician---Clinical-Genomics-Laboratory_R52913-1"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Tempus",
-    "companyType": "AI-enabled precision medicine / healthcare technology company",
-    "mission": "Improve patient care by collecting and analyzing molecular and clinical data at scale.",
-    "listingsUrl": "https://www.tempus.com/careers/",
-    "featured": {
-      "position": "Computational Biologist II, Tempus Discover (NYC)",
-      "description": "Computational biologist role on Tempus Discover applying large-scale multimodal data to research and discovery (New York City among listed locations).",
-      "responsibilities": "Perform computational analyses on multimodal clinical-molecular datasets; build reproducible workflows; collaborate with scientists and product teams; communicate findings for discovery use cases.",
-      "qualifications": "MS/PhD or equivalent experience in computational biology/bioinformatics; strong Python/R; experience with genomics preferred. Confirm details on the posting.",
-      "applyUrl": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/New-York-City/Computational-Biologist-II--Tempus-Discover_JR202601216"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Tempus",
-    "companyType": "AI-enabled precision medicine / healthcare technology company",
-    "mission": "Partner with biopharma R&D teams to accelerate discovery using multimodal real-world and molecular data.",
-    "listingsUrl": "https://www.tempus.com/careers/",
-    "featured": {
-      "position": "Senior Scientist II, Computational Biology, Pharma R&D",
-      "description": "Senior computational biology scientist supporting Tempus Pharma R&D collaborations.",
-      "responsibilities": "Lead computational biology analyses for pharma partner programs; integrate multi-omics and clinical datasets; deliver decision-ready insights; mentor peers and document methods clearly.",
-      "qualifications": "Advanced degree with industry computational biology experience preferred; oncology/genomics background valued. Confirm requirements on the posting.",
-      "applyUrl": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Boston/Senior-Scientist-II--Computational-Biology--Pharma-R-D_JR202601002"
+      "position": "Senior Manager, Clinical Scientist",
+      "description": "Eikon Therapeutics is a new biopharmaceutical company employing revolutionary technology at the intersection of chemistry, engineering, computation, and biology to discover novel treatments for life-threatening diseases. Eikon’s discovery platform is built on groundbreaking innovations from its founders (Nobel Prize, 2014), culminating in the creation of…",
+      "responsibilities": "Responsible for supporting specific aspects of clinical/scientific execution of clinical protocol(s).&nbsp; This may include:; Serving as a supportive clinical scientist data reviewer focused on safety, efficacy and critical data deliveries as part of the clinical trial team; Supporting the clinical study team as part of the clinical sciences functional line which is closely aligned with the medical monitoring team in review and interpretation of…",
+      "qualifications": "You are a data driven and collaborative integrator that is passionate about driving development and execution of therapeutic strategies that enable innovative pipeline…; 6+ years of experience with a Post Graduate Degree or 8+ years of experience with a Bachelor’s degree in a relevant scientific discipline; Minimum 1 year clinical drug development experience&nbsp;",
+      "applyUrl": "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007"
     },
     "postedBy": null
   },
   {
     "company": "Natera",
-    "companyType": "Cell-free DNA / genetic testing company",
-    "mission": "Change how disease is managed by using cell-free DNA and advanced computational methods for early detection and monitoring.",
-    "listingsUrl": "https://www.natera.com/company/careers/",
+    "companyType": "Cell-Free DNA Diagnostics & Oncology Genomics Biopharma",
+    "mission": "Develops personalized cell-free DNA testing across oncology (Signatera MRD), women's health, and organ health.",
+    "location": "US Remote",
+    "listingsUrl": "https://job-boards.greenhouse.io/natera",
     "featured": {
-      "position": "Lead Bioinformatics & Machine Learning Scientist",
-      "description": "Lead bioinformatics and ML scientist role developing methods for Natera’s genomic products.",
-      "responsibilities": "Lead algorithm and ML development for genomic assays; analyze large NGS datasets; partner with R&D and product teams; drive rigorous validation and documentation.",
-      "qualifications": "Advanced degree in computational biology/ML or related field; substantial bioinformatics experience; strong Python and statistics. Confirm details on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6250248004"
+      "position": "Senior Bioinformatics & Genomics Data System Engineer",
+      "description": "This is an exciting opportunity at Natera (a global leader in precision medicine and genomics testing), for a Senior Bioinformatics &amp; Genomics Data System Engineer position inside our Data Science Production Engineering (DSPE) department.&nbsp; You will have the opportunity to work with Natera's diverse and ultra-large data sets (up to PB size), build…",
+      "responsibilities": "Contribute directly to Natera's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Minimal Bachelor's Degree in Bioinformatics, Computational Biology, Computer Science, Software Engineering, or a related field.&nbsp; Advanced degrees preferred.; Minimal 6 years of relevant industry experience for candidates with only a Bachelor's Degree.&nbsp; Minimal 3 years of relevant industry experience for candidates with a…; Minimal 3 years of working experience in a highly regulated environment, e.g., CLIA and/or FDA compliant settings.",
+      "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6230402004"
     },
     "postedBy": null
   },
   {
-    "company": "Recursion",
-    "companyType": "TechBio / AI drug discovery company",
-    "mission": "Industrialize drug discovery with automated biology and machine learning across early discovery immunology programs.",
-    "listingsUrl": "https://www.recursion.com/careers",
+    "company": "Natera",
+    "companyType": "Cell-Free DNA Diagnostics & Oncology Genomics Biopharma",
+    "mission": "Develops personalized cell-free DNA testing across oncology (Signatera MRD), women's health, and organ health.",
+    "location": "US Remote",
+    "listingsUrl": "https://job-boards.greenhouse.io/natera",
     "featured": {
-      "position": "Senior Computational Biologist — Early Discovery Immunology",
-      "description": "Senior computational biology role supporting early discovery immunology at Recursion.",
-      "responsibilities": "Analyze large-scale experimental and omics datasets for immunology discovery; collaborate with biologists and ML teams; propose targets and mechanistic hypotheses; deliver reproducible analyses.",
-      "qualifications": "PhD or equivalent experience; immunology and computational biology background preferred; strong coding skills. Confirm requirements on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8054379"
+      "position": "Associate Director of Bioinformatics (Oncology Algorithms)",
+      "description": "Natera is seeking an Associate Director to lead a team in the Oncology R&amp;D organization. You will oversee the planning and execution of development of AI-based diagnostic algorithms, taking them&nbsp; through the development phase, analytical validation and into commercial launch. You will hire and manage the team, support its professional growth, and…",
+      "responsibilities": "Contribute directly to Natera's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Ph.D. in Bioinformatics, Computational Biology, Computer Science, Mathematics, Engineering, Biostatistics, or a related field. (An M.S. with equivalent experience considered).; 7+ years in bioinformatics, including 3+ years leading scientists and working across functions.; Demonstrated experience developing algorithms from multimodal data including, DNA, RNA and/or methylation sequencing data, digital pathology for clinical diagnostic use.",
+      "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6268558004"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Natera",
+    "companyType": "Cell-Free DNA Diagnostics & Oncology Genomics Biopharma",
+    "mission": "Develops personalized cell-free DNA testing across oncology (Signatera MRD), women's health, and organ health.",
+    "location": "US Remote",
+    "listingsUrl": "https://job-boards.greenhouse.io/natera",
+    "featured": {
+      "position": "Manager of Bioinformatics (Oncology Product Development)",
+      "description": "Natera is currently seeking a Bioinformatics Manager to join the Bioinformatics team focused on Oncology Product Development. In this role, the individual will manage a team of Bioinformaticians and Data Scientists and provide technical leadership in the design, development and validation of ctDNA-based diagnostic tests. This position requires extensive…",
+      "responsibilities": "Contribute directly to Natera's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Master’s degree or Ph.D. in a quantitative discipline (bioinformatics, engineering, applied mathematics, statistics, or similar).; Minimum of 4-8 years of post-graduate experience in a data science and/or bioinformatics role and 1-3 years of experience as technical lead in diagnostics or a related field; Experience moving algorithm-based products through commercialization and launch in a medical or biological application such as diagnostic testing, medical imaging, or…",
+      "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6229298004"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "BridgeBio Pharma",
+    "companyType": "Commercial & Clinical-Stage Genetic Disease Biopharma",
+    "mission": "Discovers, creates, tests, and delivers transformative medicines to treat patients who suffer from genetic diseases and cancers.",
+    "location": "Remote - USA",
+    "listingsUrl": "https://job-boards.greenhouse.io/bridgebio",
+    "featured": {
+      "position": "Associate Director, Biostatistics & AI",
+      "description": "When was the last time you achieved the impossible? If that thought feels overwhelming, you might want to pause here, but if it sparks excitement...read on &nbsp; In 2015, we pioneered a “moneyball for biotech” approach, pooling projects and promising early-stage research from academia together under one financial umbrella to reduce risk and unleash…",
+      "responsibilities": "The Associate Director, Biostatistics &amp; AI is a senior individual contributor and emerging people leader responsible for the delivery of high-quality statistical…; A successful candidate will bring either deep pharmaceutical biometrics expertise with growing AI/ML skills, or strong AI/ML engineering experience with meaningful exposure…; Pharmaceutical Biostatistics",
+      "qualifications": "&nbsp;&nbsp;&nbsp; PhD or Master’s degree in Biostatistics, Statistics, Computer Science, Artificial Intelligence, Data Science, or a closely related quantitative field; &nbsp;&nbsp;&nbsp; We recognize that strong candidates may come from different professional paths. We welcome applications from either of the following profiles:; Track A — Biostats-First with Applied AI Skills",
+      "applyUrl": "https://job-boards.greenhouse.io/bridgebio/jobs/5136136007"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Dyne Therapeutics",
+    "companyType": "Clinical-Stage Neuromuscular Biopharma",
+    "mission": "Builds targeted oligonucleotide therapeutics via its FORCE platform for genetically driven neuromuscular diseases.",
+    "location": "Waltham, MA",
+    "listingsUrl": "https://job-boards.greenhouse.io/dynetherapeutics",
+    "featured": {
+      "position": "Senior Research Associate, Histology & Microscopy",
+      "description": "Dyne Therapeutics is focused on delivering functional improvement for people living with genetically driven neuromuscular diseases. We are developing therapeutics that target muscle and the central nervous system (CNS) to address the root cause of disease. The company is advancing clinical programs for Duchenne muscular dystrophy (DMD) and myotonic…",
+      "responsibilities": "Contribute directly to Dyne Therapeutics's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Bachelor’s degree in histology, biology, or a related scientific field with at least 4 years of relevant experience, or a master’s degree with at least 2 years of relevant…; Demonstrated expertise in tissue grossing, processing, paraffin and frozen embedding, microtomy, cryosectioning , staining, microscopy, and histologic quality assessment.…; Hands-on experience handling and grossing rodent and NHP tissues is required ; experience with plastic embedding is a plus. &nbsp;",
+      "applyUrl": "https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Dyne Therapeutics",
+    "companyType": "Clinical-Stage Neuromuscular Biopharma",
+    "mission": "Builds targeted oligonucleotide therapeutics via its FORCE platform for genetically driven neuromuscular diseases.",
+    "location": "Waltham, MA",
+    "listingsUrl": "https://job-boards.greenhouse.io/dynetherapeutics",
+    "featured": {
+      "position": "Director, Clinical Scientist",
+      "description": "Dyne Therapeutics is focused on delivering functional improvement for people living with genetically driven neuromuscular diseases. We are developing therapeutics that target muscle and the central nervous system (CNS) to address the root cause of disease. The company is advancing clinical programs for Duchenne muscular dystrophy (DMD) and myotonic…",
+      "responsibilities": "Contribute directly to Dyne Therapeutics's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Advanced degree in life sciences, healthcare, pharmacy, medicine, nursing, or a clinically relevant discipline&nbsp; required ; PhD, PharmD, MD, or equivalent advanced…; 8+ years of relevant experience in clinical development, clinical science, clinical research, or related roles within the pharmaceutical or biotechnology industry.; Experience supporting or leading interventional clinical trials across multiple phases of development; experience in rare disease, neuromuscular disease, genetic medicines…",
+      "applyUrl": "https://job-boards.greenhouse.io/dynetherapeutics/jobs/6251367004"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Kymera Therapeutics",
+    "companyType": "Clinical-Stage Targeted Protein Degradation Biopharma",
+    "mission": "Pioneers oral small-molecule protein degraders targeting undrugged pathways in immunology and oncology.",
+    "location": "Watertown, MA",
+    "listingsUrl": "https://job-boards.greenhouse.io/kymeratherapeutics",
+    "featured": {
+      "position": "Associate Director or Director, Clinical Scientist",
+      "description": "Kymera is a clinical-stage biotechnology company pioneering the field of targeted protein degradation (TPD) to develop medicines that address critical health problems and have the potential to dramatically improve patients’ lives. Kymera is deploying TPD to address disease targets and pathways inaccessible with conventional therapeutics. Having advanced…",
+      "responsibilities": "Contribute directly to Kymera Therapeutics's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Relevant graduate (PhD/MS) or postdoctoral training, or equivalent hands-on experience in life sciences, computation, or biopharma.; See full job description for specific technical requirements, seniority level, and preferred background.",
+      "applyUrl": "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=7979935003#open-positions"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Eikon Therapeutics",
+    "companyType": "Clinical-Stage Super-Resolution Microscopy Biopharma (NYC / CA)",
+    "mission": "Pairs live-cell single-molecule tracking microscopy with medicinal chemistry and engineering to discover novel medicines.",
+    "location": "Jersey City, NJ",
+    "listingsUrl": "https://job-boards.greenhouse.io/eikontherapeutics",
+    "featured": {
+      "position": "Senior Director, Clinical Research (Medical Director)",
+      "description": "Eikon Therapeutics is a new biopharmaceutical company employing revolutionary technology at the intersection of chemistry, engineering, computation, and biology to discover novel treatments for life-threatening diseases. Eikon’s discovery platform is built on groundbreaking innovations from its founders (Nobel Prize, 2014), culminating in the creation of…",
+      "responsibilities": "Design and conduct early-stage clinical development trials as needed, including, but not limited to assessing clinical safety and efficacy data, performing medical…; Interpret reports, and prepare oral and written results of product research.; Be proactive in fulfilling your responsibilities and pay particular attention to quality and accuracy of work as well as timeliness of deliverables.",
+      "qualifications": "You are a highly accomplished professional who excels in the development and execution of clinical projects. As a key member of the cross-functional Development Teams and…; This role will require a minimum of 3 days a week of onsite presence (or more as business needs require) in our New Jersey office to ensure effective collaboration and…; MD or DO degree with significant experience in Oncology.",
+      "applyUrl": "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5222801007"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "BridgeBio Pharma",
+    "companyType": "Commercial & Clinical-Stage Genetic Disease Biopharma",
+    "mission": "Discovers, creates, tests, and delivers transformative medicines to treat patients who suffer from genetic diseases and cancers.",
+    "location": "Remote - USA",
+    "listingsUrl": "https://job-boards.greenhouse.io/bridgebio",
+    "featured": {
+      "position": "Medical Director, Clinical Development",
+      "description": "When was the last time you achieved the impossible? If that thought feels overwhelming, you might want to pause here, but if it sparks excitement...read on &nbsp; In 2015, we pioneered a “moneyball for biotech” approach, pooling projects and promising early-stage research from academia together under one financial umbrella to reduce risk and unleash…",
+      "responsibilities": "Act as a key contributor to BBP-418 clinical development, including planning, execution, and medical monitoring of global clinical trials, including serving as clinical lead…; Serve as the primary medical point of contact/medical monitor in responding to protocol-related inquiries, eligibility questions, safety issues, and other inquiries from…; Perform ongoing medical review of clinical trial safety data - adverse events, serious adverse events, vitals, labs, protocol deviations, listings, and efficacy data – and…",
+      "qualifications": "ML Bio Solutions is searching for an experienced Medical Director to provide high-quality scientific and clinical knowledge to guide the strategy and execution of the…; 3+ years of Clinical Development experience preferred in biopharmaceutical-sponsored clinical research and/or drug development (biopharma, CRO, or other industry environments); MD. degree or equivalent, specialty or subspecialty training preferred",
+      "applyUrl": "https://job-boards.greenhouse.io/bridgebio/jobs/5314496007"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Dyne Therapeutics",
+    "companyType": "Clinical-Stage Neuromuscular Biopharma",
+    "mission": "Builds targeted oligonucleotide therapeutics via its FORCE platform for genetically driven neuromuscular diseases.",
+    "location": "Waltham, MA",
+    "listingsUrl": "https://job-boards.greenhouse.io/dynetherapeutics",
+    "featured": {
+      "position": "Medical Director, Clinical Development",
+      "description": "Dyne Therapeutics is focused on delivering functional improvement for people living with genetically driven neuromuscular diseases. We are developing therapeutics that target muscle and the central nervous system (CNS) to address the root cause of disease. The company is advancing clinical programs for Duchenne muscular dystrophy (DMD) and myotonic…",
+      "responsibilities": "Contribute directly to Dyne Therapeutics's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Doctor of Medicine degree; board certification or advanced training in neurology, neuroscience, neuromuscular disease, pediatrics, internal medicine, or a related specialty…; 5+ years of relevant experience, with 3+ years of clinical development, medical monitoring, pharmacovigilance, clinical research, or related roles within the pharmaceutical…; Experience serving as a medical monitor or providing medical oversight for interventional clinical trials",
+      "applyUrl": "https://job-boards.greenhouse.io/dynetherapeutics/jobs/6131091004"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Arvinas",
+    "companyType": "Clinical-Stage PROTAC Protein Degradation Biopharma (CT)",
+    "mission": "Pioneers PROTAC targeted protein degraders for oncology and neurodegenerative diseases from New Haven, CT.",
+    "location": "Remote, Hybrid, New Haven - CT",
+    "listingsUrl": "https://job-boards.greenhouse.io/arvinas",
+    "featured": {
+      "position": "Senior Director of Large & Small Molecules & Biologics",
+      "description": "Arvinas is a biotechnology company dedicated to improving the lives of patients suffering from debilitating and life-threatening diseases through the discovery, development, and commercialization of therapies that degrade disease-causing proteins. Arvinas uses its proprietary PROTAC Discovery Engine platform to engineer PROteolysis TArgeting Chimeras, or…",
+      "responsibilities": "Lead drug product strategy and execution for IND-enabling support, first-in-human studies, and Phase 2, defining formulation options, decision criteria, timelines, budgets…; Apply pre-formulation experience to interpret solubility, solid-state, dissolution, stability, and excipient compatibility data. Partner with Pre-formulation to translate…; Direct spray drying and amorphous solid dispersion development, including polymer and solvent selection, drug loading, residual solvent control, physical stability…",
+      "qualifications": "Repeated success developing and delivering formulations for multiple IND-enabling and Phase 1/2 programs, adapting presentations and processes as dose, material…; Experience in early formulation and pre-formulation, with the ability to interpret compound characterization and apply it to product development; an independent…; Spray drying and tableting experience is required, including amorphous solid dispersions, formulation and process optimization, and transfer to clinical manufacturing…",
+      "applyUrl": "https://job-boards.greenhouse.io/arvinas/jobs/8207357003"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "BridgeBio Pharma",
+    "companyType": "Commercial & Clinical-Stage Genetic Disease Biopharma",
+    "mission": "Discovers, creates, tests, and delivers transformative medicines to treat patients who suffer from genetic diseases and cancers.",
+    "location": "Remote - USA",
+    "listingsUrl": "https://job-boards.greenhouse.io/bridgebio",
+    "featured": {
+      "position": "Director/Sr. Director Clinical Pharmacology",
+      "description": "When was the last time you achieved the impossible? If that thought feels overwhelming, you might want to pause here, but if it sparks excitement...read on &nbsp; In 2015, we pioneered a “moneyball for biotech” approach, pooling projects and promising early-stage research from academia together under one financial umbrella to reduce risk and unleash…",
+      "responsibilities": "Director/Senior Director, Clinical Pharmacology, leads pharmacometric and clinical pharmacology strategies across global pediatric drug development programs and serves as…; Develop and implement clinical pharmacology and pharmacometrics strategies to support global pediatric drug development programs.; Manage the design, development, and application of population PK, exposure–response, PK/PD, and PBPK models to inform decision-making across programs.",
+      "qualifications": "Ph.D. or Pharm.D. in Pharmacokinetics, Pharmacometrics, Pharmaceutical Sciences, or a related discipline, with 10+ years of relevant experience in the biotechnology or…; Demonstrated track record of hands-on modeling and simulation (M&amp;S) across drug development, including experience supporting regulatory submissions; experience in…; Expertise in population PK, PK/PD, mechanistic modeling (e.g., PBPK), and quantitative data analysis, with a proven ability to apply these approaches to inform clinical…",
+      "applyUrl": "https://job-boards.greenhouse.io/bridgebio/jobs/5114795007"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Revolution Medicines",
+    "companyType": "Clinical-Stage Precision Oncology Biopharma",
+    "mission": "Develops targeted RAS(ON) inhibitors to transform treatment for patients with RAS-addicted cancers.",
+    "location": "Remote (United States)",
+    "listingsUrl": "https://job-boards.greenhouse.io/revolutionmedicines",
+    "featured": {
+      "position": "Director, External Scientific Society Engagement",
+      "description": "Revolution Medicines is a global, commercial-state oncology company dedicated to discovering, developing and delivering innovative medicines for patients with RAS-addicted cancers. Leveraging its differentiated RAS(ON) tri-complex inhibitor platform, the company is advancing a broad, integrated portfolio of oral RAS(ON) inhibitors designed to directly…",
+      "responsibilities": "Contribute directly to Revolution Medicines's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Experience with global product launches including support of launch planning.; The base pay salary range for this full-time position for candidates working onsite at our headquarters in Redwood City, CA is listed below. The range displayed on each job…; Please note that base pay salary range is one part of the overall total rewards program at RevMed, which includes competitive cash compensation, robust equity awards, strong…",
+      "applyUrl": "https://www.revmed.com/careers-list/?gh_jid=7822533003"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Arvinas",
+    "companyType": "Clinical-Stage PROTAC Protein Degradation Biopharma (CT)",
+    "mission": "Pioneers PROTAC targeted protein degraders for oncology and neurodegenerative diseases from New Haven, CT.",
+    "location": "Remote, Hybrid, New Haven - CT",
+    "listingsUrl": "https://job-boards.greenhouse.io/arvinas",
+    "featured": {
+      "position": "Medicinal Chemistry Project Leader",
+      "description": "Arvinas is a biotechnology company dedicated to improving the lives of patients suffering from debilitating and life-threatening diseases through the discovery, development, and commercialization of therapies that degrade disease-causing proteins. Arvinas uses its proprietary PROTAC Discovery Engine platform to engineer PROteolysis TArgeting Chimeras, or…",
+      "responsibilities": "Contribute directly to Arvinas's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "Proven track record of leading research projects through milestone decisions toward clinical candidate nomination; Extensive experience in the synthetic and medicinal chemistry of antibody-drug conjugates. Specific experience with degrader-antibody conjugates preferred.; Extensive knowledge around structure-based design, SAR generation, and multi-parametric optimization",
+      "applyUrl": "https://job-boards.greenhouse.io/arvinas/jobs/8011985003"
     },
     "postedBy": null
   }

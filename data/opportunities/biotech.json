@@ -1,253 +1,226 @@
 [
   {
-    "company": "New York Genome Center",
-    "companyType": "Nonprofit genomic research institute (NYC)",
-    "mission": "Advance genomic science and its application to biomedical discovery, with major programs in single-cell genomics, functional genomics, and disease genetics.",
-    "listingsUrl": "https://www.nygenome.org/careers/open-positions-training-opportunities/",
-    "featured": {
-      "position": "Computational Biologist, Single Cell Genomics (Satija Lab)",
-      "description": "Full-time computational biology role in the Satija Lab developing statistical methods and open-source software for single-cell genomics, with applications in cancer immunology and developmental neuroscience.",
-      "responsibilities": "Develop computational methods for single-cell genomics datasets; contribute to open-source software packages; assist with data analysis/interpretation across lab projects; help manage lab servers and computational infrastructure; document and present results to the lab.",
-      "qualifications": "BS or MS in bioinformatics, computer science, biology, biochemistry, or similar; strong programming in R, Python, and BASH; Linux experience; strong written/verbal communication. Preferred: statistics or ML training; NGS, functional genomics, or human genetics exposure. Salary range listed as $65,000–$85,000.",
-      "applyUrl": "https://jobs.silkroad.com/NYGenome/Careers/jobs/500"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "HHMI Janelia Research Campus",
-    "companyType": "HHMI research campus (nonprofit basic science institute)",
-    "mission": "Solve fundamental problems in biology by bringing scientists and tool-builders together — including new imaging chemistry and microscopy methods that enable multimodal and super-resolution biological imaging.",
-    "listingsUrl": "https://www.hhmi.org/careers",
-    "featured": {
-      "position": "Postdoctoral Scientist — Lincoln Lab (fluorophores / super-resolution imaging)",
-      "description": "Postdoc in the Lincoln Lab designing and characterizing next-generation fluorophores for multimodal, whole-organism, and/or super-resolution imaging challenges.",
-      "responsibilities": "Design and execute multistep synthetic routes for new small-molecule fluorophores and ligands; develop high-throughput spectroscopic assays and characterize photophysical profiles; apply dyes in live/fixed imaging contexts; may train into single-molecule imaging, immunofluorescence, super-resolution methods, or related techniques as projects require.",
-      "qualifications": "Ph.D. in chemistry, physics, or a related physical/life science field; hybrid background in photochemistry and/or chemical biology with strong organic chemistry grounding; hands-on organic synthesis of fluorophores or light-sensitive substances; experience with computational chemistry tools (e.g. Gaussian, Orca). Spectroscopy, assay development, molecular docking, or fluorescence microscopy are assets. Janelia Postdoc 00 compensation listed at $74,200.",
-      "applyUrl": "https://hhmi.wd1.myworkdayjobs.com/en-US/External/job/Janelia-Research-Campus/Postdoctoral-Scientist---Lincoln-Lab_R-4598"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "HHMI Janelia Research Campus",
-    "companyType": "HHMI research campus (nonprofit basic science institute)",
-    "mission": "Advance systems neuroscience and method development — including how neural circuits generate collective behavior and social cognition in experimentally tractable model systems.",
-    "listingsUrl": "https://www.janelia.org/careers",
-    "featured": {
-      "position": "Postdoctoral Scientist — Schulze Lab (systems neuroscience / behavioral ML / VR)",
-      "description": "Postdoc integrating custom hardware/software with computational analysis to probe neural circuits underlying collective behavior and social cognition, including VR paradigms in Danionella.",
-      "responsibilities": "Build and apply virtual-reality behavioral paradigms with the lab’s VR specialist; develop/execute experiments on inter-individual differences and social behavior circuits; use multi-animal tracking and behavioral classification to study latent structure and create brain–behavior maps; integrate software-hardware systems with analysis pipelines.",
-      "qualifications": "Ph.D. in neuroscience, computer science, engineering, or a closely related field; hybrid background bridging software-hardware integration, computational/ML skills, and systems neuroscience; experience building or working with complex behavioral rigs (e.g. VR). Genuine interest in neural bases of social/collective behavior. Janelia Postdoc 00 compensation listed at $74,200.",
-      "applyUrl": "https://hhmi.wd1.myworkdayjobs.com/en-US/External/job/Janelia-Research-Campus/Postdoctoral-Scientist---Schulze-Lab_R-4506"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Addgene",
-    "companyType": "Nonprofit biorepository / scientific materials company",
-    "mission": "Accelerate research by making high-quality plasmids, viral vectors, and related research materials accessible to scientists worldwide — plasmids are the core portfolio that enables viral vectors, antibodies, and new formats.",
-    "listingsUrl": "https://addgene.applytojob.com/apply",
-    "featured": {
-      "position": "Sr. Manager, Scientific Product Management",
-      "description": "Senior manager role owning day-to-day execution of Addgene’s plasmid product portfolio — segmentation, catalog health, roadmap delivery, and launch execution — in partnership with the Director of Scientific Product Management (Watertown, MA; hybrid).",
-      "responsibilities": "Track and report plasmid portfolio performance (revenue growth, margin, catalog health) against Annual Operating Plan targets; set/hit targets for adoption, market penetration, and retention across academic/biotech/pharma segments; identify gaps and recommend pricing, positioning, promotional, or product-mix changes; own roadmap delivery and launch execution for the plasmid portfolio.",
-      "qualifications": "Senior product/portfolio leadership background suited to a scientific materials business; ability to translate scientific insight into commercial results with urgency and clear outcomes ownership. Salary listed $130,000–$155,000 plus benefits; hybrid at Watertown, MA headquarters. Confirm full requirements on the posting.",
-      "applyUrl": "https://addgene.applytojob.com/apply/mntGDS7RZV/Sr-Manager-Scientific-Product-Management"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "New York Genome Center",
-    "companyType": "Nonprofit genomic research institute (NYC)",
-    "mission": "Use functional genomics and gene-editing technologies to understand how genetic variation shapes gene expression and cellular phenotypes relevant to disease.",
-    "listingsUrl": "https://www.nygenome.org/careers/open-positions-training-opportunities/",
-    "featured": {
-      "position": "Postdoctoral Research Associate, Sanjana Lab",
-      "description": "Postdoc mentored by Dr. Neville Sanjana on functional genomics and gene editing — e.g. Cas13 noncoding RNA profiling in human neurons, in vivo CRISPR screens, protein design of new editors/cell therapies, or massively parallel enhancer/noncoding perturbations.",
-      "responsibilities": "Plan and carry out research independently; develop and execute a functional genomics / genome technology project; write up and present findings regularly; contribute experimentally and/or computationally depending on background (the role can be tailored toward wet-lab scientists building computational skills or computational geneticists building experimental expertise).",
-      "qualifications": "PhD or MD-PhD; prior research experience in molecular biology, biochemistry, computational biology, and/or functional genomics; first-author publications expected. Strong fit for candidates eager to connect human genetic variation to cellular/tissue phenotypes with cutting-edge genome technologies.",
-      "applyUrl": "https://jobs.silkroad.com/NYGenome/Careers/jobs/737"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Biohub",
-    "companyType": "Nonprofit biomedical research institute (NYC hybrid)",
-    "mission": "Help scientists cure or prevent disease by building AI-powered tools to measure, image, and program biology — including immune-cell reprogramming research at Biohub NY.",
+    "company": "Chan Zuckerberg Biohub",
+    "companyType": "Nonprofit Biomedical Research Institute",
+    "mission": "Advances fundamental biomedical science and open research technologies across NYC, San Francisco, and Chicago to cure, prevent, or manage all disease.",
+    "location": "New York, NY (Hybrid); Redwood City, CA (Hybrid)",
     "listingsUrl": "https://job-boards.greenhouse.io/biohub",
     "featured": {
-      "position": "Computational Biologist, Immune Cell Repolarization (Biohub NY)",
-      "description": "Hybrid NYC computational biologist role with Dr. Aleksandar Obradovic’s Immune Cell Re-Programming group, analyzing transcriptional, TCR-seq, and spatial data to understand immunotherapy resistance and prioritize combination therapies.",
-      "responsibilities": "Design, evaluate, and publish computational methods using machine learning, statistics, and multi-omics; analyze clinical and pre-clinical transcriptomic/TCR/spatial datasets; infer and prioritize synergistic combination therapies and regulatory targets for reprogramming the immune microenvironment; collaborate across interdisciplinary Biohub teams.",
-      "qualifications": "Accomplished computational biologist with ML and transcriptomic analysis experience; research-setting background in biology; ability to design and publish innovative methods. Hybrid (~3 days/week onsite). NYC base pay listed ~$153,000–$191,000; cover letter requested. Confirm full requirements on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8140482"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Memorial Sloan Kettering Cancer Center",
-    "companyType": "Academic cancer center / research hospital (NYC)",
-    "mission": "Advance computational approaches to oncogenesis and pathogenesis so cancer genetics can inform diagnosis and therapy.",
-    "listingsUrl": "https://careers.mskcc.org/",
-    "featured": {
-      "position": "Postdoctoral Fellow, Computational Biology in Cancer — Chan Lab",
-      "description": "NYC postdoc in the Chan Lab (Human Oncogenesis & Pathogenesis) focused on computational biology in cancer (Workday req 97543).",
-      "responsibilities": "Lead computational analyses of cancer genomics / multi-omics datasets; develop or adapt methods for the lab’s research questions; collaborate with experimental colleagues; prepare figures, manuscripts, and presentations.",
-      "qualifications": "PhD in computational biology, bioinformatics, genetics, computer science, or related field; strong programming and statistics; interest in cancer biology. Confirm full criteria on the live Workday posting.",
-      "applyUrl": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Postdoctoral-Fellow--Computational-Biology-in-Cancer---Chan-Lab-at-Memorial-Sloan-Kettering-Cancer-Center_97543"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Tempus",
-    "companyType": "Precision medicine / multimodal healthcare AI company",
-    "mission": "Advance precision medicine by connecting multimodal clinical and molecular data so physicians and life-science partners can deliver more personalized care and discovery.",
-    "listingsUrl": "https://www.tempus.com/careers/",
-    "featured": {
-      "position": "Scientist II, Computational Biology, Pharma R&D",
-      "description": "Computational biology scientist supporting pharma R&D collaborations on Tempus’ clinico-genomic platform (Workday JR202600994; NYC/SF compensation bands listed on posting).",
-      "responsibilities": "Apply computational biology methods to Tempus multimodal datasets for partner R&D questions; collaborate with AI/ML and biology teams; communicate complex results to internal and external stakeholders.",
-      "qualifications": "Advanced degree or equivalent experience in computational biology, bioinformatics, or related field; experience analyzing large genomic / clinical datasets; strong communication for partner-facing science. Confirm location and compensation on the live posting.",
-      "applyUrl": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Boston/Scientist-II--Computational-Biology--Pharma-R-D_JR202600994"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "New York Genome Center",
-    "companyType": "Nonprofit genomic research institute (NYC)",
-    "mission": "Advance statistical and computational genetics for brain disorders using large clinical collections and biobanks.",
-    "listingsUrl": "https://www.nygenome.org/careers/open-positions-training-opportunities/",
-    "featured": {
-      "position": "Postdoctoral Research Associate in Statistical Genetics (Singh Lab)",
-      "description": "NYC postdoc developing and applying statistical genetics / ML methods to common, rare, and structural variants from WGS plus rich phenotypes for psychiatric and neurodevelopmental disorders (SilkRoad job 786).",
-      "responsibilities": "Develop and apply scalable statistical/ML methods for large genetic and phenotypic datasets; implement and document tools for internal and community use; lead projects end-to-end; prepare manuscripts and present at NYGC/Columbia forums and conferences; mentor junior team members.",
-      "qualifications": "PhD in genetics, statistics, biostatistics, computational biology, CS, epidemiology, or equivalent; proficiency in Python/Java/C++ or similar plus R; Unix/Linux and cloud familiarity; experience with high-throughput genetic data preferred. Visa sponsorship and relocation assistance noted on posting.",
-      "applyUrl": "https://jobs.silkroad.com/NYGenome/Careers/jobs/786"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Biohub",
-    "companyType": "Nonprofit biomedical research institute (NYC onsite)",
-    "mission": "Investigate how T cells interact with tissue microenvironments to shape immune responses and enable tissue-specific immune reprogramming.",
-    "listingsUrl": "https://job-boards.greenhouse.io/biohub",
-    "featured": {
-      "position": "Postdoctoral Fellow / Scientist I, T Cell Biology and Tissue Immunology",
-      "description": "Onsite NYC Parsa Lab role studying T cell differentiation, function, and adaptation across tissues (Greenhouse 8351080).",
-      "responsibilities": "Design and execute experiments on T cell–tissue interactions; analyze cellular/molecular mechanisms across inflammatory settings; collaborate toward strategies for disease- and tissue-specific immune reprogramming; publish and present findings.",
-      "qualifications": "PhD-level training suited to T cell / tissue immunology; strong experimental immunology skills. NYC pay listed Postdoc $93,000 or Scientist I $120,000–$150,000.",
-      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8351080"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Memorial Sloan Kettering Cancer Center",
-    "companyType": "Academic cancer center (NYC)",
-    "mission": "Define, predict, and understand immune-related adverse events from cancer immunotherapy using multimodal computational approaches.",
-    "listingsUrl": "https://careers.mskcc.org/",
-    "featured": {
-      "position": "Postdoctoral Fellow in Computational Immuno-Oncology and Immune-Related Adverse Events",
-      "description": "Reznik Lab / Computational Oncology postdoc integrating clinical text, germline genetics, labs, and outcomes to study immunotherapy toxicity (Workday 102557).",
-      "responsibilities": "Lead collaborative irAE projects; develop computational phenotyping (NLP/LLM), germline/GWAS/HLA analyses, or multimodal predictive models; partner with clinicians and computational scientists.",
-      "qualifications": "PhD (completed or nearing) in a quantitative/computational discipline; expertise in NLP/LLMs, statistical genetics, or immuno-oncology. Pay listed ~$72,000–$75,000.",
-      "applyUrl": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Postdoctoral-Fellow-in-Computational-Immuno-Oncology-and-Immune-Related-Adverse-Events_102557-1"
-    },
-    "postedBy": null
-  },
-  {
-    "company": "Weill Cornell Medicine (Englander Institute for Precision Medicine)",
-    "companyType": "Academic medical center / precision medicine institute (NYC)",
-    "mission": "Apply large-scale sequencing and computational genetics to discover disease genes across cardiovascular, metabolic, neurodegenerative, and cancer phenotypes.",
-    "listingsUrl": "https://eipm.weill.cornell.edu/",
-    "featured": {
-      "position": "Postdoctoral Fellow or Associate Research Scientist in Computational Biology",
-      "description": "EIPM computational biology role analyzing WGS and related datasets to interpret variants and identify novel disease genes.",
-      "responsibilities": "Lead bioinformatics projects on NGS and clinical/genomic datasets; publish and present findings; collaborate with EIPM’s bioinformatics and physician-scientist teams.",
-      "qualifications": "PhD background in cancer biology, bioinformatics, or computational biology; R/Python and NGS tooling experience; strong collaboration/communication skills.",
-      "applyUrl": "https://eipm.weill.cornell.edu/academic-postdoctoral-fellow-or-associate-research-scientist-computational-biology"
+      "position": "AI Research Scientist Intern",
+      "description": "Biohub is the first large-scale initiative bringing frontier AI models, massive compute, and frontier experimental capabilities under one roof. We're building a general-purpose system to accelerate scientific discovery, integrating frontier AI models, biological foundation models, and lab capabilities, with the ultimate goal of curing disease. Our…",
+      "responsibilities": "Conduct research on training deep learning models in biology at the frontier of data, scale, and compute.; Contribute to key aspects of our frontier AI systems for biology — including data pipelines, model training, evaluations, and applications to specific biological research…; Implement and iterate on research ideas rapidly, writing clean, production-quality code alongside other researchers and engineers.",
+      "qualifications": "Current enrollment in a PhD program in Machine Learning/AI, computational biology, physics, applied math, or a related quantitative field. We’re especially excited to hear…; A track record of creative, high-quality research demonstrated through publications, fellowships, grants, patents, or equivalent achievements.; Experience implementing deep learning models with PyTorch or equivalent frameworks.",
+      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8400682"
     },
     "postedBy": null
   },
   {
     "company": "Schrödinger",
-    "companyType": "Physics-based computational chemistry / drug discovery company",
-    "mission": "Transform therapeutics discovery with a physics-based platform spanning structure-based design and experimental target enablement.",
-    "listingsUrl": "https://www.schrodinger.com/careers",
+    "companyType": "Computational Drug Discovery & Physics-Based Software (NYC HQ)",
+    "mission": "Transforms molecular discovery by combining physics-based computational modeling with machine learning to design novel therapeutics and materials.",
+    "location": "New York",
+    "listingsUrl": "https://job-boards.greenhouse.io/schrdinger",
     "featured": {
-      "position": "Senior / Principal Scientist, Structural Biology — Target Druggability & SBDD",
-      "description": "NYC/Framingham structural biology scientist defining tractability strategies and unlocking cryptic binding sites (Greenhouse 7822246003).",
-      "responsibilities": "Assess oral tractability for undrugged targets; propose in silico binding-site hypotheses; design experimental structural campaigns; partner with chemistry and biology stakeholders.",
-      "qualifications": "PhD in structural biology/biophysics or related; deep SBDD and cryptic-site experience; fluency with modern computational structural methods. Base salary listed ~$120,000–$190,000.",
-      "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/7822246003"
+      "position": "Force Field Scientist",
+      "description": "We’re seeking a Force Field Scientist to join us in our mission to improve human health and quality of life by transforming the discovery of therapeutics and materials! Schrödinger has pioneered a physics-based software platform that enables discovery of high-quality, novel molecules for drug development and materials applications more rapidly and at lower…",
+      "responsibilities": "Facilitate computer-aided chemical discovery by expanding the accuracy and coverage of our best-in-class atomistic physics-based models&nbsp;; Collaborate with cross-functional teams and Schrödinger’s agentic AI (Bunsen) to create next-generation tools for force field development; Adopt best engineering practices to write clear, highly-organized, and maintainable code",
+      "qualifications": "C++ programming background; Schrödinger understands it’s people that make a company great. Because of this, we’re prepared to offer a competitive salary, equity-based compensation, and a wide range of…; Estimated base salary range: $120,000 - $145,000. Actual compensation package is dependent on a number of factors, including, for example, experience, education, degrees…",
+      "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/7786803003"
     },
     "postedBy": null
   },
   {
-    "company": "Noetik",
-    "companyType": "Spatial biology + AI biotech",
-    "mission": "Fuel AI models with rigorous spatial biology experiments on human tissue.",
-    "listingsUrl": "https://job-boards.greenhouse.io/noetik",
+    "company": "Schrödinger",
+    "companyType": "Computational Drug Discovery & Physics-Based Software (NYC HQ)",
+    "mission": "Transforms molecular discovery by combining physics-based computational modeling with machine learning to design novel therapeutics and materials.",
+    "location": "New York",
+    "listingsUrl": "https://job-boards.greenhouse.io/schrdinger",
     "featured": {
-      "position": "Sr. Scientist, Spatial Biology",
-      "description": "Hands-on spatial biology Senior Scientist (Greenhouse 4407815009).",
-      "responsibilities": "Run and troubleshoot spatial assays; enforce QC; mentor the team.",
-      "qualifications": "PhD + 2–5 years spatial transcriptomics industry experience.",
-      "applyUrl": "https://job-boards.greenhouse.io/noetik/jobs/4407815009"
+      "position": "Machine Learning Force Field Scientist",
+      "description": "We’re seeking a Machine Learning (ML) Scientist to join us in our mission to transform the discovery of therapeutics and materials. Schrödinger has pioneered a physics-based software platform that enables discovery of high-quality, novel molecules for drug development and materials applications more rapidly and at lower cost compared to traditional…",
+      "responsibilities": "Build and manage large data sets generated using quantum chemical methods at scale to develop predictive ML force fields; Develop software that trains and applies ML force fields to challenging problems in life and materials sciences; Extend the accuracy, capability and generalization of current ML force fields",
+      "qualifications": "Relevant graduate (PhD/MS) or postdoctoral training, or equivalent hands-on experience in life sciences, computation, or biopharma.; See full job description for specific technical requirements, seniority level, and preferred background.",
+      "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/7776872003"
     },
     "postedBy": null
   },
   {
-    "company": "Memorial Sloan Kettering Cancer Center",
-    "companyType": "Academic cancer center / research hospital (NYC)",
-    "mission": "End cancer for life through patient care, research, and education — including computational oncology programs across Sloan Kettering Institute.",
-    "listingsUrl": "https://careers.mskcc.org/",
+    "company": "Schrödinger",
+    "companyType": "Computational Drug Discovery & Physics-Based Software (NYC HQ)",
+    "mission": "Transforms molecular discovery by combining physics-based computational modeling with machine learning to design novel therapeutics and materials.",
+    "location": "New York; Cambridge, MA; San Diego; Portland",
+    "listingsUrl": "https://job-boards.greenhouse.io/schrdinger",
     "featured": {
-      "position": "Computational Biologist",
-      "description": "MSK computational biologist role applying quantitative methods to cancer genomics and related research programs in New York City.",
-      "responsibilities": "Analyze high-dimensional genomic and multi-omics datasets; develop and maintain reproducible computational workflows; partner with experimental and clinical collaborators; communicate methods and findings in lab meetings and manuscripts.",
-      "qualifications": "Strong programming in Python and/or R; experience with NGS or single-cell analysis; graduate training in computational biology, bioinformatics, statistics, or a related field preferred. Confirm current requirements on the posting.",
-      "applyUrl": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Computational-Biologist_103643"
+      "position": "Computational Chemist, Target Druggability and Structure-Based Design",
+      "description": "Schrödinger seeks a Computational Chemist &nbsp; (Target Druggability and Structure-Based Drug Design) to join us in our mission to transform the discovery of therapeutics! As a member of the Schrödinger Therapeutics Group (STG), you’ll join a team&nbsp; of over 60 scientists that includes designers, modelers, computational chemists, medicinal chemists…",
+      "responsibilities": "&nbsp; &nbsp; Support active drug discovery projects as a computational chemist/modeler&nbsp;; &nbsp; &nbsp; Contribute to new-target selection by integrating structural, computational, biophysical, and biological evidence into concise target-tractability assessments…; &nbsp; &nbsp; Partner with cross-functional experts to develop strategies for promising targets, including approaches to investigate alternative conformations or potential…",
+      "qualifications": "Relevant graduate (PhD/MS) or postdoctoral training, or equivalent hands-on experience in life sciences, computation, or biopharma.; See full job description for specific technical requirements, seniority level, and preferred background.",
+      "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/8045314003"
     },
     "postedBy": null
   },
   {
-    "company": "Recursion",
-    "companyType": "TechBio / AI drug discovery company",
-    "mission": "Decode biology to industrialize drug discovery by combining automated experiments with large-scale machine learning.",
-    "listingsUrl": "https://www.recursion.com/careers",
+    "company": "Chan Zuckerberg Biohub",
+    "companyType": "Nonprofit Biomedical Research Institute",
+    "mission": "Advances fundamental biomedical science and open research technologies across NYC, San Francisco, and Chicago to cure, prevent, or manage all disease.",
+    "location": "New York, NY (Hybrid)",
+    "listingsUrl": "https://job-boards.greenhouse.io/biohub",
     "featured": {
-      "position": "Senior Computational Biologist — Early Discovery Oncology",
-      "description": "Senior computational biology role supporting early oncology discovery with large-scale phenomics and multi-omics data.",
-      "responsibilities": "Design and execute computational analyses for oncology discovery programs; integrate imaging, genomics, and assay readouts; partner with biologists and ML scientists to prioritize targets and hypotheses; deliver clear decision-ready analyses.",
-      "qualifications": "PhD or equivalent experience in computational biology, bioinformatics, or a related field; oncology and/or functional genomics experience preferred; strong Python skills. Confirm details on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8054131"
+      "position": "Research Scientist, AI",
+      "description": "Biohub is the first large-scale initiative bringing frontier AI models, massive compute, and frontier experimental capabilities under one roof. We're building a general-purpose system to accelerate scientific discovery, integrating frontier AI models, biological foundation models, and lab capabilities, with the ultimate goal of curing disease. Our…",
+      "responsibilities": "Build on and advance the AI systems at the frontier of biology to accelerate science; Design novel model architectures and scale pre-training pipelines for our biology foundation models.; Build post-training systems that drive biological discovery: RL, reward modeling, reasoning, and multi-agent orchestration for long-horizon scientific tasks.",
+      "qualifications": "PhD in computer science or a related field, or equivalent experience; Significant experience building and scaling deep learning systems, ideally in research-driven environments; Strong engineering and scientific fundamentals",
+      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/7747518"
     },
     "postedBy": null
   },
   {
-    "company": "Freenome",
-    "companyType": "Early cancer detection / multiomics biotech",
-    "mission": "Detect cancer in its earliest, most treatable stages using multiomics and machine learning.",
-    "listingsUrl": "https://www.freenome.com/careers",
+    "company": "Recursion Pharmaceuticals",
+    "companyType": "TechBio Drug Discovery & Phenomics Company",
+    "mission": "Decodes biology using automated high-content phenomics, multimodal foundation models, and AI-guided chemistry to industrialize drug discovery.",
+    "location": "New York, New York",
+    "listingsUrl": "https://job-boards.greenhouse.io/recursionpharmaceuticals",
     "featured": {
-      "position": "Computational Biologist",
-      "description": "Computational biology role building and applying methods for early cancer detection from multiomic blood-based datasets.",
-      "responsibilities": "Analyze large multiomic datasets; develop and validate computational methods; collaborate with wet-lab and clinical teams; contribute to reproducible pipelines and scientific communication.",
-      "qualifications": "Strong background in computational biology or bioinformatics; experience with genomics/multiomics preferred; proficiency in Python and/or R. Confirm requirements on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/freenome/jobs/8658848002"
+      "position": "Vice President, Clinical Pharmacology & Pharmacometrics",
+      "description": "Your work will change lives. Including your own.&nbsp; As Vice President, Clinical Pharmacology &amp; Pharmacometrics, you will set the enterprise strategy for clinical pharmacology, pharmacometrics, and model-informed drug development across Recursion’s advancing clinical portfolio. You will be accountable for translating nonclinical, translational…",
+      "responsibilities": "Set the enterprise strategy for Clinical Pharmacology, Pharmacometrics, Translational Modeling, and preclinical-to-clinical quantitative integration across Recursion’s…; Own dose strategy from first-in-human planning through registrational development, including dose escalation, dose optimization, exposure-response, safety, efficacy, and…; Lead quantitative development approaches, including population PK, PK/PD, exposure-response, PBPK, QSP, disease progression modeling, and clinical trial simulations",
+      "qualifications": "Relevant graduate (PhD/MS) or postdoctoral training, or equivalent hands-on experience in life sciences, computation, or biopharma.; See full job description for specific technical requirements, seniority level, and preferred background.",
+      "applyUrl": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8369673"
     },
     "postedBy": null
   },
   {
-    "company": "Sail Biomedicines (Flagship)",
-    "companyType": "Flagship-founded programmable RNA medicines company",
-    "mission": "Advance programmable eRNA therapeutics and in vivo cell engineering for autoimmune disease and beyond.",
-    "listingsUrl": "https://job-boards.greenhouse.io/sendabiosciences",
+    "company": "Chan Zuckerberg Biohub",
+    "companyType": "Nonprofit Biomedical Research Institute",
+    "mission": "Advances fundamental biomedical science and open research technologies across NYC, San Francisco, and Chicago to cure, prevent, or manage all disease.",
+    "location": "New York, NY (Hybrid)",
+    "listingsUrl": "https://job-boards.greenhouse.io/biohub",
     "featured": {
-      "position": "Senior Scientist I, Computational Biology",
-      "description": "Senior computational biology role spanning platform methods and hands-on analysis of preclinical datasets for programmable RNA / in vivo CAR-T programs (Cambridge, MA).",
-      "responsibilities": "Lead analysis of preclinical multi-omics and functional datasets; develop and benchmark computational methods; partner with experimental scientists on study design and interpretation; maintain reproducible workflows and clear documentation.",
-      "qualifications": "Ph.D. in computational biology or related field with 3+ years relevant experience; deep expertise in transcriptomics/multi-omics or preclinical quantitative analysis; strong Python/R. Confirm details on the posting.",
-      "applyUrl": "https://job-boards.greenhouse.io/sendabiosciences/jobs/8924054002"
+      "position": "R&D Engineer II",
+      "description": "Biohub is the first large-scale initiative bringing frontier AI models, massive compute, and frontier experimental capabilities under one roof. We're building a general-purpose system to accelerate scientific discovery, integrating frontier AI models, biological foundation models, and lab capabilities, with the ultimate goal of curing disease. Our…",
+      "responsibilities": "Design, build and test prototypes for point-of-care sample processing, iterating based on performance data and optimizing for reproducibility; Design mechanisms for controlled timing and sequencing of biochemical processes within a device (e.g., controlled reagent release, passive valving, or equivalent); Perform hands-on preparation and handling of biological specimens, and conduct assay validation experiments (e.g., timing precision, reagent activity, sample/cell quality at…",
+      "qualifications": "Bachelor's or Master’s Degree in Engineering (especially biomedical, chemical or mechanical engineering) plus 5+ years of relevant, post-graduate hands-on engineering…; Track record of developing diagnostic or point-of-care medical devices; Proficiency in CAD",
+      "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8221730"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Beam Therapeutics",
+    "companyType": "Precision Base-Editing Genetic Medicines Biotech",
+    "mission": "Develops precision genetic medicines using CRISPR base editing to create lifelong cures for serious genetic diseases.",
+    "location": "Cambridge, MA",
+    "listingsUrl": "https://job-boards.greenhouse.io/beamtherapeutics",
+    "featured": {
+      "position": "Senior Manager/Associate Director, Biostatistics",
+      "description": "Beam Therapeutics is a biotechnology company committed to establishing the leading, fully integrated platform for precision genetic medicines. To achieve this vision, Beam has assembled a platform with integrated gene editing, delivery and internal manufacturing capabilities. Beam’s suite of gene editing technologies is anchored by base editing, a…",
+      "responsibilities": "Serve as the study-level statistician for one or more clinical studies and provide oversight of CRO biometrics deliverables.; Support clinical development teams in robust study design and execution, with a focus on efficient and data-driven decision making.; Contribute to clinical protocol development, including design evaluations and drafting of protocol statistical sections.",
+      "qualifications": "PhD in statistics, biostatistics, or a related field.; Typically 8+ years with a minimum of 4 years of relevant experience in the pharmaceutical or biotechnology industry.; Experience serving as a study-level statistician or statistical lead for clinical trials.",
+      "applyUrl": "https://job-boards.greenhouse.io/beamtherapeutics/jobs/8621019002"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Beam Therapeutics",
+    "companyType": "Precision Base-Editing Genetic Medicines Biotech",
+    "mission": "Develops precision genetic medicines using CRISPR base editing to create lifelong cures for serious genetic diseases.",
+    "location": "Cambridge, MA",
+    "listingsUrl": "https://job-boards.greenhouse.io/beamtherapeutics",
+    "featured": {
+      "position": "Senior Scientist II, Clinical Bioanalytics & Biomarkers",
+      "description": "Beam Therapeutics is a biotechnology company committed to establishing the leading, fully integrated platform for precision genetic medicines. To achieve this vision, Beam has assembled a platform with integrated gene editing, delivery and internal manufacturing capabilities. Beam’s suite of gene editing technologies is anchored by base editing, a…",
+      "responsibilities": "Provide scientific support for CRO efforts in the design, development, and implementation of a variety of analytical methods in a regulated (GLP, GCLP, CLIA) environment.; Serve as a subject matter expert in the application of bioanalytical techniques (LC-MS, LBA, PCR, Cell-based assays) to support PK, PD, biomarker, and immunogenicity…; Leverage depth of knowledge and hands-on experience with bioanalytical techniques to advise on assay design, method validation design, and interpretation of method…",
+      "qualifications": "PhD in biochemistry, chemistry, molecular/cell biology, or related field.; Typically, 8+ years of experience with at least 4+ years of relevant industry experience, or non-PhD with 7+ years of experience.; Prefer at least 3+ years industry hands-on experience with the use of bioanalytical techniques such as LC-MS, ELISA, MSD, PCR, or cell-based methods to support PK, PD, or…",
+      "applyUrl": "https://job-boards.greenhouse.io/beamtherapeutics/jobs/8960120002"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Formation Bio",
+    "companyType": "AI-Driven Drug Development Biotech (NYC HQ)",
+    "mission": "Reimagines drug development by combining AI, software, and in-licensed clinical assets to bring medicines to patients faster and more efficiently.",
+    "location": "Boston, Massachusetts / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/formationbio",
+    "featured": {
+      "position": "Data Scientist, Medical Imaging (Open Level)",
+      "description": "Formation Bio is a tech and AI driven pharma company differentiated by radically more efficient drug development. Advancements in AI and drug discovery are creating more candidate drugs than the industry can progress because of the high cost and time of clinical trials. Recognizing that this development bottleneck may ultimately limit the number of new…",
+      "responsibilities": "Lead the development of advanced deep learning models for medical image analysis, focusing on MRI and X-ray modalities for clinical trial applications; Design and implement automated image processing pipelines for disease detection, segmentation, and quantification across multiple therapeutic areas; Create innovative approaches for longitudinal image analysis to track disease progression and treatment efficacy in clinical trials, incl. AI-based biomarkers and surrogate…",
+      "qualifications": "Required Qualifications; PhD in Computer Science, Biomedical Engineering, Medical Physics, or related field with focus on medical imaging; 5+ years of post-PhD industry experience developing production-grade AI models for medical imaging applications",
+      "applyUrl": "https://jobs.ashbyhq.com/formationbio/678f566f-9527-4405-95ed-e31f840b027e"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Recursion Pharmaceuticals",
+    "companyType": "TechBio Drug Discovery & Phenomics Company",
+    "mission": "Decodes biology using automated high-content phenomics, multimodal foundation models, and AI-guided chemistry to industrialize drug discovery.",
+    "location": "New York, New York",
+    "listingsUrl": "https://job-boards.greenhouse.io/recursionpharmaceuticals",
+    "featured": {
+      "position": "Director, Biostatistics",
+      "description": "Your work will change lives. Including your own.&nbsp; Recursion is at the forefront of reimagining drug discovery through the integration of automated cell biology, high-dimensional and diverse data sets, and sophisticated analytics. We are seeking a forward-thinking Director, Biostatistics to provide statistical leadership and technical expertise to…",
+      "responsibilities": "Lead the development and implementation of statistical strategies for clinical programs.; Provide expert guidance on design options, outcome measures, endpoint assessments, and sample size/power calculations during protocol development. Author statistical…; Oversee statistical contributions to regulatory submissions and responses to inquiries and represent the company in interactions with health authorities.",
+      "qualifications": "Working Location &amp; Compensation:; This is a remote position based in the United States with required periodic travel.&nbsp;; At Recursion, we believe that every employee should be compensated fairly. Based on the skills, experience, and qualifications needed for this role, the estimated annual…",
+      "applyUrl": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "insitro",
+    "companyType": "Machine Learning & Functional Genomics Drug Discovery Biotech",
+    "mission": "Integrates machine learning, human cellular disease models, and high-content imaging to discover and develop transformative medicines.",
+    "location": "South San Francisco, CA / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/insitro",
+    "featured": {
+      "position": "Senior Machine Learning Scientist, Imaging",
+      "description": "Imaging based phenotyping of in-vitro biology is at the heart of insitro's efforts to accelerate drug development. At insitro, we use machine learning to derive clinically relevant insights from rich datasets generated in-house. As an Imaging ML Scientist, you will develop ML-empowered computer vision pipelines to extract insights about disease mechanisms…",
+      "responsibilities": "Partner with experimental and computational biologists to design, troubleshoot, and optimize high-throughput imaging-based experiments and workflows; Identify, understand, develop, and deploy novel computer vision and machine learning methods such as segmentation, feature extraction, and representation learning to extract…; Work closely with software engineers to build robust and well-tested image analysis workflows, able to be used by experimental and computational biologists with minimal…",
+      "qualifications": "Ph.D. in computer vision, machine learning, computer science or a related discipline, or equivalent practical experience (e.g., a Master's degree and 2+ years of relevant…; Ability to communicate effectively and collaborate with people of diverse backgrounds and job functions on a daily basis; Demonstrated ability to identify, understand, and find novel applications of state-of-the-art ML/CV methods from literature or other sources",
+      "applyUrl": "https://jobs.ashbyhq.com/insitro/2cbd914b-7156-494d-8e15-772ed63d88d3"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "insitro",
+    "companyType": "Machine Learning & Functional Genomics Drug Discovery Biotech",
+    "mission": "Integrates machine learning, human cellular disease models, and high-content imaging to discover and develop transformative medicines.",
+    "location": "South San Francisco, CA / Remote",
+    "listingsUrl": "https://jobs.ashbyhq.com/insitro",
+    "featured": {
+      "position": "Lead/ Senior Machine Learning Scientist, Integrative Phenotyping",
+      "description": "insitro is a physical AI company dedicated to unlocking causal human biology and accelerating the delivery of better medicines to patients. Our unique Virtual Human™ platform identifies novel, high-impact genetic intervention points, which our TherML™ platform translates into therapeutics—whether small molecules, biologics, or oligos. With multiple…",
+      "responsibilities": "ML Methods & Platform; Build Precise Phenotypes: Develop and deploy ML methods that extract biological insight from complex, high-dimensional human cohort data such as MRI and functional genomics.; Model Patient State: Develop models that characterize patient state and predict outcomes and clinical endpoints from multimodal data including clinical imaging, EHRs…",
+      "qualifications": "Proven Tenure: PhD in computer science, machine learning, or a related field, or 5+ years of equivalent applied ML research experience.; Modern ML Expertise: Hands-on experience developing and deploying state-of-the-art ML methods, including multimodal techniques, to extract clinically relevant signals from…; Clinical Data Depth: Experience with several of: clinical imaging (e.g., MRI, DEXA, CT, echocardiography), clinical records (e.g., EHRs, medications, outcomes)…",
+      "applyUrl": "https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Twist Bioscience",
+    "companyType": "Synthetic DNA, NGS & Biopharma Discovery Platform",
+    "mission": "Manufactures high-throughput silicon-based synthetic DNA, NGS target enrichment, and antibody discovery tools for life sciences.",
+    "location": "USA - Remote",
+    "listingsUrl": "https://job-boards.greenhouse.io/twistbioscience",
+    "featured": {
+      "position": "Bioinformatics Application Scientist, NGS - AMER",
+      "description": "Twist is looking for a customer facing bioinformatics professional to serve as a technical application scientist for Twist’s customers and to be an integral part of our Sales team. This role will function as a liaison between the customer and Twist to help customers understand the scientific and technical challenges they are facing and how these may be…",
+      "responsibilities": "Contribute directly to Twist Bioscience's core scientific, computational, or translational programs in this role.; Collaborate across multidisciplinary R&D, engineering, and/or clinical teams to advance key milestones.",
+      "qualifications": "PhD in Bioinformatics, Genetics, Molecular Biology, or related field with 2+ years biotech/commercial experience in the field of Genomics; BS or MS in Bioinformatics, Genetics, Molecular Biology, or related field with 7+ years biotech/commercial experience in the field of Genomics; Strong technical knowledge of NGS applications and the bioinformatics required to support NGS data analysis (Whole Exome Sequencing, RNA-seq, Methylation)",
+      "applyUrl": "https://job-boards.greenhouse.io/twistbioscience/jobs/8282217"
+    },
+    "postedBy": null
+  },
+  {
+    "company": "Ginkgo Bioworks",
+    "companyType": "Automated Cell Engineering & Biofoundry Platform",
+    "mission": "Builds automated biological foundries and AI-guided cell engineering platforms to accelerate R&D across pharma, biotech, and biosecurity.",
+    "location": "Boston, Massachusetts",
+    "listingsUrl": "https://job-boards.greenhouse.io/ginkgobioworks",
+    "featured": {
+      "position": "Automation Scientist Graduate Intern, RAC Operations",
+      "description": "Our mission is to make biology easier to engineer. Ginkgo is constructing, editing, and redesigning the living world in order to answer the globe’s growing challenges in health, energy, food, materials, and more. Our bioengineers make use of an in-house automated foundry for designing and building new organisms.&nbsp; The role is based out of Ginkgo’s…",
+      "responsibilities": "Master the RAC Platform: Learn to operate and maintain a system of Reconfigurable Automation Carts, designed to support a variety of molecular and cell biology scientific…; Learn Biology: You will prepare and onboard reagents and consumables for upcoming molecular and cell biology scientific workflows, execute such workflows, and take down and…",
+      "qualifications": "Recent graduate (BS/MS) or expected 2026 or H1 2027 graduation date in Computer Science, Bioengineering, Computational Biology, or Bioinformatics. Chemical, Mechanical or…; \"Automation-forward\" mindset: you love working with lab automation and making robotic systems run smoother.; Willingness to do whatever it takes to ensure that existing and new scientific workflows run successfully on our RAC automation system.",
+      "applyUrl": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007"
     },
     "postedBy": null
   }
