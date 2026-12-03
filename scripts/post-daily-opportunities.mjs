@@ -8,12 +8,17 @@
  *
  * Most channels post 1 role/day. The spatial channel posts 2/day.
  *
+ * Flow per channel each day:
+ * 1. Check curated bank (data/opportunities/<channel>.json) for unused live postings.
+ * 2. When the curated bank runs out (or remaining links are closed), automatically
+ *    search live public ATS career boards (Greenhouse / Ashby) for fresh unposted roles.
+ * 3. If no new valid posting is found today across both sources, post a clear notice
+ *    to that Slack channel stating nothing new was found today and that it will check
+ *    again tomorrow — and automatically retry on the next day.
+ *
  * Never re-posts an opportunity already in posted-history (keys ∪ entries).
  * Applies to cron-job.org (repository_dispatch), GitHub schedule, and manual
  * Run workflow. History: data/opportunities/posted-history.json
- *
- * Auto-recirculation is OFF. Set ALLOW_OPPORTUNITY_CYCLE_RESET=1 only if you
- * explicitly want repeats after the bank is exhausted.
  */
 import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -25,12 +30,14 @@ import {
   shouldPostNow,
 } from "./lib/eastern.mjs";
 import { checkApplyUrl, checkListingsUrl } from "./lib/link-health.mjs";
+import { discoverLiveOpportunities } from "./lib/live-discovery.mjs";
 import {
   getChannelHistory,
+  healChannelKeysFromEntries,
   historyHasOpportunity,
   loadPostedHistory,
   opportunityKey,
-  healChannelKeysFromEntries,
+  recordEmptyNotice,
   recordPosted,
   resetChannelKeys,
   savePostedHistory,
@@ -43,7 +50,7 @@ const ROOT = join(__dirname, "..");
 const DATA_DIR = join(ROOT, "data", "opportunities");
 const HISTORY_PATH = join(DATA_DIR, "posted-history.json");
 
-const CHANNELS = [
+export const CHANNELS = [
   {
     id: "biotech",
     label: "biotech",
@@ -99,7 +106,18 @@ function loadOpportunities(file) {
   return raw;
 }
 
-function normalizeItem(item) {
+function asCleanText(val) {
+  if (typeof val === "string") return val.trim();
+  if (Array.isArray(val)) {
+    return val
+      .map((v) => String(v || "").trim())
+      .filter(Boolean)
+      .join("; ");
+  }
+  return "";
+}
+
+export function normalizeItem(item) {
   if (!item || typeof item !== "object") return null;
   const company = typeof item.company === "string" ? item.company.trim() : "";
   const companyType =
@@ -107,7 +125,8 @@ function normalizeItem(item) {
   const mission = typeof item.mission === "string" ? item.mission.trim() : "";
   if (!company || !companyType || !mission) return null;
 
-  const featured = item.featured && typeof item.featured === "object" ? item.featured : null;
+  const featured =
+    item.featured && typeof item.featured === "object" ? item.featured : null;
   const position = (
     typeof featured?.position === "string"
       ? featured.position
@@ -117,21 +136,13 @@ function normalizeItem(item) {
           ? item.title
           : ""
   ).trim();
-  const description = (
-    typeof featured?.description === "string"
-      ? featured.description
-      : typeof item.description === "string"
-        ? item.description
-        : ""
-  ).trim();
-  const responsibilities = (
-    typeof featured?.responsibilities === "string"
-      ? featured.responsibilities
-      : ""
-  ).trim();
-  const qualifications = (
-    typeof featured?.qualifications === "string" ? featured.qualifications : ""
-  ).trim();
+  const description = asCleanText(featured?.description ?? item.description);
+  const responsibilities = asCleanText(
+    featured?.responsibilities ?? item.responsibilities,
+  );
+  const qualifications = asCleanText(
+    featured?.qualifications ?? item.qualifications,
+  );
   const location =
     typeof item.location === "string"
       ? item.location.trim()
@@ -178,74 +189,24 @@ function normalizeItem(item) {
     spatialFocus,
     applyUrl: featuredUrl.href,
     listingsUrl: listingsUrl.href,
-    postedBy: item.postedBy,
+    postedBy: item.postedBy ?? null,
+    discoveredLive: Boolean(item.discoveredLive),
   };
   return { ...normalized, key: opportunityKey(normalized) };
 }
 
-async function pickHealthyOpportunity(
-  items,
+async function verifyAndPickFromPool(
+  pool,
   date,
   channelId,
-  history,
-  { excludeKeys = [] } = {},
+  { startSeed, useOrder = false, checkApply = checkApplyUrl, checkListings = checkListingsUrl } = {},
 ) {
-  const candidates = items
-    .map(normalizeItem)
-    .filter(Boolean)
-    .filter((c) => !excludeKeys.includes(c.key));
-  if (candidates.length === 0) {
-    throw new Error(
-      `No complete opportunities in ${channelId}. Need company, companyType, mission, listingsUrl, and featured.position/description/responsibilities/qualifications/applyUrl (applyUrl must differ from listingsUrl).`,
-    );
-  }
-
-  let channelHistory = getChannelHistory(history, channelId);
-  let unused = candidates.filter(
-    (c) =>
-      !historyHasOpportunity(channelHistory.keys, {
-        company: c.company,
-        position: c.position,
-        applyUrl: c.applyUrl,
-      }),
-  );
-  let cycleReset = false;
-
-  if (unused.length === 0) {
-    // Default: never recirculate. Memory is the full audit log of prior posts.
-    // Only an explicit ALLOW_OPPORTUNITY_CYCLE_RESET=1 opts into repeats.
-    if (process.env.ALLOW_OPPORTUNITY_CYCLE_RESET === "1") {
-      console.warn(
-        JSON.stringify({
-          warning: "opportunity_cycle_reset",
-          channelId,
-          bankSize: candidates.length,
-          note: "ALLOW_OPPORTUNITY_CYCLE_RESET=1 — clearing keys and recirculating bank items.",
-        }),
-      );
-      resetChannelKeys(history, channelId);
-      channelHistory = getChannelHistory(history, channelId);
-      unused = candidates;
-      cycleReset = true;
-    } else {
-      const err = new Error(
-        `bank_exhausted:${channelId}: all ${candidates.length} bank items were already posted; add new opportunities to data/opportunities/${channelId}.json`,
-      );
-      err.code = "bank_exhausted";
-      err.channelId = channelId;
-      throw err;
-    }
-  }
-
-  const start = dayIndex(
-    date,
-    unused.length,
-    `${channelId}:unused:${excludeKeys.length}`,
-  );
+  if (!pool.length) return { picked: null, skipped: [] };
+  const start = useOrder ? 0 : dayIndex(date, pool.length, startSeed);
   const skipped = [];
-  for (let offset = 0; offset < unused.length; offset++) {
-    const candidate = unused[(start + offset) % unused.length];
-    const featuredHealth = await checkApplyUrl(candidate.applyUrl);
+  for (let offset = 0; offset < pool.length; offset++) {
+    const candidate = pool[(start + offset) % pool.length];
+    const featuredHealth = await checkApply(candidate.applyUrl);
     if (!featuredHealth.ok) {
       skipped.push({
         company: candidate.company,
@@ -257,7 +218,7 @@ async function pickHealthyOpportunity(
       continue;
     }
 
-    const listingsHealth = await checkListingsUrl(candidate.listingsUrl);
+    const listingsHealth = await checkListings(candidate.listingsUrl);
     if (!listingsHealth.ok) {
       skipped.push({
         company: candidate.company,
@@ -269,25 +230,160 @@ async function pickHealthyOpportunity(
       continue;
     }
 
-    // Prefer Workday canonical path (includes location segment) when CXS returns it.
     const applyUrl = featuredHealth.canonicalUrl || candidate.applyUrl;
-
     return {
-      ...candidate,
-      applyUrl,
-      linkStatus: featuredHealth.status,
-      listingsStatus: listingsHealth.status,
+      picked: {
+        ...candidate,
+        applyUrl,
+        linkStatus: featuredHealth.status,
+        listingsStatus: listingsHealth.status,
+        skipped,
+      },
       skipped,
-      cycleReset,
     };
   }
+  return { picked: null, skipped };
+}
 
-  const err = new Error(
-    `unused_links_dead:${channelId}: all unused links failed health checks. Skipped: ${JSON.stringify(skipped)}`,
+export async function pickHealthyOpportunity(
+  items,
+  date,
+  channelId,
+  history,
+  {
+    excludeKeys = [],
+    excludeUrls = [],
+    discover = discoverLiveOpportunities,
+    checkApply = checkApplyUrl,
+    checkListings = checkListingsUrl,
+    disableLiveDiscovery = process.env.DISABLE_LIVE_DISCOVERY === "1",
+  } = {},
+) {
+  const candidates = items
+    .map(normalizeItem)
+    .filter(Boolean)
+    .filter((c) => !excludeKeys.includes(c.key));
+
+  let channelHistory = getChannelHistory(history, channelId);
+  let unused = candidates.filter(
+    (c) =>
+      !historyHasOpportunity(channelHistory.keys, {
+        company: c.company,
+        position: c.position,
+        applyUrl: c.applyUrl,
+      }),
   );
-  err.code = "unused_links_dead";
+  let cycleReset = false;
+  const allSkipped = [];
+
+  // 1. Try unused items from the curated static bank first.
+  if (unused.length > 0) {
+    const bankAttempt = await verifyAndPickFromPool(unused, date, channelId, {
+      startSeed: `${channelId}:unused:${excludeKeys.length}`,
+      checkApply,
+      checkListings,
+    });
+    allSkipped.push(...bankAttempt.skipped);
+    if (bankAttempt.picked) {
+      return {
+        ...bankAttempt.picked,
+        skipped: allSkipped,
+        cycleReset,
+        source: "bank",
+      };
+    }
+  }
+
+  // 2. Bank is exhausted or all remaining bank links are closed -> search live ATS boards.
+  if (!disableLiveDiscovery) {
+    const liveRaw = await discover(channelId, {
+      history,
+      excludeKeys: new Set(excludeKeys),
+      excludeUrls: new Set(excludeUrls),
+      date,
+      limit: 12,
+    });
+    const liveCandidates = liveRaw
+      .map(normalizeItem)
+      .filter(Boolean)
+      .filter((c) => !excludeKeys.includes(c.key))
+      .filter(
+        (c) =>
+          !historyHasOpportunity(channelHistory.keys, {
+            company: c.company,
+            position: c.position,
+            applyUrl: c.applyUrl,
+          }),
+      );
+
+    if (liveCandidates.length > 0) {
+      const liveAttempt = await verifyAndPickFromPool(
+        liveCandidates,
+        date,
+        channelId,
+        {
+          useOrder: true,
+          checkApply,
+          checkListings,
+        },
+      );
+      allSkipped.push(...liveAttempt.skipped);
+      if (liveAttempt.picked) {
+        return {
+          ...liveAttempt.picked,
+          skipped: allSkipped,
+          cycleReset,
+          source: "live_discovery",
+        };
+      }
+    }
+  }
+
+  // 3. Optional explicit cycle reset (off by default).
+  if (
+    unused.length === 0 &&
+    candidates.length > 0 &&
+    process.env.ALLOW_OPPORTUNITY_CYCLE_RESET === "1"
+  ) {
+    console.warn(
+      JSON.stringify({
+        warning: "opportunity_cycle_reset",
+        channelId,
+        bankSize: candidates.length,
+        note: "ALLOW_OPPORTUNITY_CYCLE_RESET=1 — clearing keys and recirculating bank items.",
+      }),
+    );
+    resetChannelKeys(history, channelId);
+    channelHistory = getChannelHistory(history, channelId);
+    cycleReset = true;
+    const resetAttempt = await verifyAndPickFromPool(
+      candidates,
+      date,
+      channelId,
+      {
+        startSeed: `${channelId}:reset:${excludeKeys.length}`,
+        checkApply,
+        checkListings,
+      },
+    );
+    allSkipped.push(...resetAttempt.skipped);
+    if (resetAttempt.picked) {
+      return {
+        ...resetAttempt.picked,
+        skipped: allSkipped,
+        cycleReset,
+        source: "bank_cycle_reset",
+      };
+    }
+  }
+
+  const code = unused.length === 0 ? "no_new_opportunities" : "unused_links_dead";
+  const err = new Error(
+    `${code}:${channelId}: no new live postings found across curated bank and live career boards.`,
+  );
+  err.code = code;
   err.channelId = channelId;
-  err.skipped = skipped;
+  err.skipped = allSkipped;
   throw err;
 }
 
@@ -301,7 +397,7 @@ function formatPostedBy(postedBy) {
   return name || contact;
 }
 
-function formatMessage(picked, channel, date, { index, total } = {}) {
+export function formatMessage(picked, channel, date, { index, total } = {}) {
   const title =
     total && total > 1
       ? `*Opportunity of the Day (${index}/${total}) — ${channel.label} — ${date}*`
@@ -333,6 +429,7 @@ function formatMessage(picked, channel, date, { index, total } = {}) {
     `*Qualifications (this role):* ${picked.qualifications}`,
     "",
     `*Apply:* <${picked.applyUrl}|${picked.position}>`,
+    `*All open roles at ${picked.company}:* <${picked.listingsUrl}|Careers board>`,
   );
 
   const by = formatPostedBy(picked.postedBy);
@@ -346,16 +443,58 @@ function formatMessage(picked, channel, date, { index, total } = {}) {
   return lines.join("\n");
 }
 
-async function postChannel(channel, date, history) {
+export function formatNoNewOpportunitiesMessage(
+  channel,
+  date,
+  { partialCount = 0, postsPerDay = 1 } = {},
+) {
+  if (partialCount > 0 && postsPerDay > 1) {
+    return [
+      `*Opportunity Update — ${channel.label} — ${date}*`,
+      "",
+      `We checked our curated bank and live career boards for a second new ${channel.label} role today, but no additional unposted openings were found beyond the ${partialCount} posted above.`,
+      "",
+      "We will automatically check again tomorrow.",
+    ].join("\n");
+  }
+  return [
+    `*Opportunity of the Day — ${channel.label} — ${date}*`,
+    "",
+    `No new ${channel.label} postings were found today after checking our curated bank and live company career boards.`,
+    "",
+    "We will automatically check again tomorrow and share any new openings as soon as they appear.",
+  ].join("\n");
+}
+
+export async function postChannel(
+  channel,
+  date,
+  history,
+  {
+    items: injectedItems = null,
+    deliver = postToSlack,
+    discover = discoverLiveOpportunities,
+    checkApply = checkApplyUrl,
+    checkListings = checkListingsUrl,
+    credentials = null,
+    sharedExcludeUrls = null,
+  } = {},
+) {
   // Prefer SLACK_USER_TOKEN so posts appear as you (editable). Webhooks are
   // fallback only. For private channels (e.g. #opportunities-spatial) you must
   // be a member and have groups:read, or set SLACK_CHANNEL_ID_OPPORTUNITIES_*.
   // Set SLACK_PREFER_WEBHOOK=1 to force app/webhook delivery instead.
   const preferWebhook = process.env.SLACK_PREFER_WEBHOOK === "1";
-  const userToken = preferWebhook
-    ? undefined
-    : process.env.SLACK_USER_TOKEN?.trim();
-  const webhook = process.env[channel.webhookEnv]?.trim();
+  const userToken =
+    credentials?.userToken !== undefined
+      ? credentials.userToken
+      : preferWebhook
+        ? undefined
+        : process.env.SLACK_USER_TOKEN?.trim();
+  const webhook =
+    credentials?.webhook !== undefined
+      ? credentials.webhook
+      : process.env[channel.webhookEnv]?.trim();
   if (!userToken && !webhook) {
     return {
       channel: channel.slackChannel,
@@ -365,21 +504,34 @@ async function postChannel(channel, date, history) {
   }
 
   const channelHistory = getChannelHistory(history, channel.id);
-  if (channelHistory.lastPostedDate === date && !allowRepostToday()) {
-    return {
-      channel: channel.slackChannel,
-      posted: false,
-      reason: "already_posted_today",
-      lastPostedDate: date,
-    };
+  if (!allowRepostToday()) {
+    if (channelHistory.lastPostedDate === date) {
+      return {
+        channel: channel.slackChannel,
+        posted: false,
+        reason: "already_posted_today",
+        lastPostedDate: date,
+      };
+    }
+    if (channelHistory.lastEmptyNoticeDate === date) {
+      return {
+        channel: channel.slackChannel,
+        posted: false,
+        reason: "already_notified_empty_today",
+        lastEmptyNoticeDate: date,
+      };
+    }
   }
 
-  const postsPerDay = Number(channel.postsPerDay) > 0 ? Number(channel.postsPerDay) : 1;
-  const items = loadOpportunities(channel.file);
+  const postsPerDay =
+    Number(channel.postsPerDay) > 0 ? Number(channel.postsPerDay) : 1;
+  const items = injectedItems ?? loadOpportunities(channel.file);
   const posted = [];
   const excludeKeys = [];
+  const excludeUrls = sharedExcludeUrls ? [...sharedExcludeUrls] : [];
   let cycleReset = false;
   let skippedDeadLinks = 0;
+  let emptyNoticeSent = false;
 
   try {
     for (let i = 0; i < postsPerDay; i++) {
@@ -388,14 +540,20 @@ async function postChannel(channel, date, history) {
         date,
         channel.id,
         history,
-        { excludeKeys },
+        {
+          excludeKeys,
+          excludeUrls,
+          discover,
+          checkApply,
+          checkListings,
+        },
       );
       const text = formatMessage(picked, channel, date, {
         index: i + 1,
         total: postsPerDay,
       });
 
-      const delivery = await postToSlack(text, {
+      const delivery = await deliver(text, {
         userToken,
         webhookUrl: webhook,
         channelId: process.env[channel.channelIdEnv]?.trim(),
@@ -410,6 +568,8 @@ async function postChannel(channel, date, history) {
       });
 
       excludeKeys.push(picked.key);
+      excludeUrls.push(picked.applyUrl);
+      if (sharedExcludeUrls) sharedExcludeUrls.add(picked.applyUrl);
       cycleReset = cycleReset || picked.cycleReset;
       skippedDeadLinks += picked.skipped.length;
       posted.push({
@@ -420,26 +580,48 @@ async function postChannel(channel, date, history) {
         location: picked.location || null,
         spatialFocus: picked.spatialFocus || null,
         linkStatus: picked.linkStatus,
+        source: picked.source,
         mode: delivery?.mode ?? null,
       });
     }
   } catch (error) {
     if (
       error &&
-      (error.code === "bank_exhausted" || error.code === "unused_links_dead")
+      (error.code === "no_new_opportunities" ||
+        error.code === "bank_exhausted" ||
+        error.code === "unused_links_dead")
     ) {
+      const deadCount = Array.isArray(error.skipped)
+        ? error.skipped.length
+        : skippedDeadLinks;
+
+      // Send a clear statement in the Slack channel when nothing new is found
+      // (or when a multi-post channel found fewer than its daily target).
+      const noticeText = formatNoNewOpportunitiesMessage(channel, date, {
+        partialCount: posted.length,
+        postsPerDay,
+      });
+      const delivery = await deliver(noticeText, {
+        userToken,
+        webhookUrl: webhook,
+        channelId: process.env[channel.channelIdEnv]?.trim(),
+        channelName: channel.slackChannel,
+      });
+      recordEmptyNotice(history, channel.id, { date });
+      emptyNoticeSent = true;
+
       if (posted.length === 0) {
         return {
           channel: channel.slackChannel,
           posted: false,
+          emptyNoticeSent: true,
           reason: error.code,
           detail: error.message,
-          skippedDeadLinks: Array.isArray(error.skipped)
-            ? error.skipped.length
-            : skippedDeadLinks,
+          skippedDeadLinks: deadCount,
+          mode: delivery?.mode ?? null,
         };
       }
-      // Partial success (e.g. spatial 1/2) — keep what posted.
+      // Partial success (e.g. spatial 1/2 + notice that no 2nd new role was found today).
     } else {
       throw error;
     }
@@ -448,6 +630,7 @@ async function postChannel(channel, date, history) {
   return {
     channel: channel.slackChannel,
     posted: true,
+    emptyNoticeSent,
     postsPerDay,
     opportunities: posted,
     skippedDeadLinks,
@@ -477,16 +660,19 @@ async function main() {
   const date = easternDateKey();
   const history = loadPostedHistory(HISTORY_PATH);
   // Rebuild durable no-repeat memory from the audit log (clears stale
-  // cycleReset markers that previously allowed the same jobs to repost).
+  // cycleReset markers while preserving lastEmptyNoticeDate).
   for (const channel of CHANNELS) {
     healChannelKeysFromEntries(history, channel.id);
   }
   const results = [];
   const errors = [];
+  const sharedExcludeUrls = new Set();
 
   for (const channel of CHANNELS) {
     try {
-      results.push(await postChannel(channel, date, history));
+      results.push(
+        await postChannel(channel, date, history, { sharedExcludeUrls }),
+      );
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
       errors.push({ channel: channel.slackChannel, error: message });
@@ -500,22 +686,28 @@ async function main() {
   }
 
   const anyPosted = results.some((r) => r.posted);
-  if (anyPosted) {
-    // Always persist before exiting so the workflow commit step can run.
+  const anyEmptyNotice = results.some((r) => r.emptyNoticeSent);
+  if (anyPosted || anyEmptyNotice) {
+    // Always persist before exiting so the workflow commit step saves history.
     savePostedHistory(HISTORY_PATH, history);
   }
 
   console.log(JSON.stringify({ date, results }, null, 2));
 
   const isSoftSkip = (r) =>
+    r.emptyNoticeSent ||
     r.reason === "already_posted_today" ||
+    r.reason === "already_notified_empty_today" ||
+    r.reason === "no_new_opportunities" ||
     r.reason === "bank_exhausted" ||
     r.reason === "unused_links_dead" ||
     String(r.reason || "").startsWith("missing_secret");
 
   const missingOnly =
     errors.length === 0 &&
-    results.every((r) => !r.posted && String(r.reason).startsWith("missing_secret"));
+    results.every(
+      (r) => !r.posted && !r.emptyNoticeSent && String(r.reason).startsWith("missing_secret"),
+    );
 
   if (missingOnly) {
     throw new Error(
@@ -523,10 +715,7 @@ async function main() {
     );
   }
 
-  // Soft skips (already posted / bank empty / dead unused links) are OK.
-  // If anything posted, exit 0 even when other channels had hard errors so
-  // history can be committed (otherwise Slack posts would not be remembered).
-  if (anyPosted) {
+  if (anyPosted || anyEmptyNotice) {
     if (errors.length > 0) {
       console.error(
         JSON.stringify({
@@ -551,7 +740,9 @@ async function main() {
   throw new Error("No opportunities were posted. See results above.");
 }
 
-main().catch((error) => {
-  console.error(error instanceof Error ? error.message : error);
-  process.exit(1);
-});
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  main().catch((error) => {
+    console.error(error instanceof Error ? error.message : error);
+    process.exit(1);
+  });
+}

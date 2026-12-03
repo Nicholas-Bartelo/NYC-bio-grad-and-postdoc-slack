@@ -17,11 +17,29 @@ export function opportunityRoleKey({ company, position }) {
   return `${company.trim()}||${position.trim()}`;
 }
 
+function normalizeUrlForCompare(url) {
+  return String(url || "")
+    .trim()
+    .replace(/\/+$/, "")
+    .toLowerCase();
+}
+
 export function historyHasOpportunity(keys, { company, position, applyUrl }) {
+  if (!Array.isArray(keys) || keys.length === 0) return false;
   const full = opportunityKey({ company, position, applyUrl });
   if (keys.includes(full)) return true;
-  const role = opportunityRoleKey({ company, position });
-  return keys.some((k) => typeof k === "string" && k.startsWith(`${role}||`));
+  const role = opportunityRoleKey({ company, position }).toLowerCase();
+  const normUrl = normalizeUrlForCompare(applyUrl);
+  return keys.some((k) => {
+    if (typeof k !== "string") return false;
+    const lower = k.toLowerCase();
+    if (lower.startsWith(`${role}||`)) return true;
+    const parts = k.split("||");
+    if (parts.length >= 3 && normUrl) {
+      return normalizeUrlForCompare(parts[2]) === normUrl;
+    }
+    return false;
+  });
 }
 
 export function loadPostedHistory(path) {
@@ -47,6 +65,7 @@ export function getChannelHistory(history, channelId) {
     return {
       keys: [],
       lastPostedDate: null,
+      lastEmptyNoticeDate: null,
       entries: [],
       cycleResetAt: null,
     };
@@ -66,15 +85,16 @@ export function getChannelHistory(history, channelId) {
     ),
   ];
 
-  // Always treat the audit log as durable memory. Cycle resets used to wipe
-  // `keys` and recirculate the same roles — users do not want repeats.
-  const keys = [
-    ...new Set([...keysFromField, ...uniqueEntryKeys]),
-  ];
+  // Always treat the audit log as durable memory so previously sent roles do not repeat.
+  const keys = [...new Set([...keysFromField, ...uniqueEntryKeys])];
 
   const lastPostedDate =
     typeof entry.lastPostedDate === "string" ? entry.lastPostedDate : null;
-  return { keys, lastPostedDate, entries, cycleResetAt };
+  const lastEmptyNoticeDate =
+    typeof entry.lastEmptyNoticeDate === "string"
+      ? entry.lastEmptyNoticeDate
+      : null;
+  return { keys, lastPostedDate, lastEmptyNoticeDate, entries, cycleResetAt };
 }
 
 export function recordPosted(
@@ -98,13 +118,36 @@ export function recordPosted(
       postedAt: new Date().toISOString(),
       date,
     },
-  ].slice(-200);
+  ].slice(-400);
 
   history.channels[channelId] = {
     keys,
     lastPostedDate: date,
+    lastEmptyNoticeDate:
+      typeof stored.lastEmptyNoticeDate === "string"
+        ? stored.lastEmptyNoticeDate
+        : null,
     entries,
-    // Preserve intentional cycle-reset marker (do not drop on each post).
+    cycleResetAt:
+      typeof stored.cycleResetAt === "string" ? stored.cycleResetAt : null,
+  };
+  return history;
+}
+
+/**
+ * Record that we checked this channel on `date`, found no new postings,
+ * and sent the "nothing new found today" notice in Slack.
+ * Keeps `lastPostedDate`, `keys`, and `entries` intact so the next day
+ * retries automatically while same-day backup triggers do not double-notify.
+ */
+export function recordEmptyNotice(history, channelId, { date }) {
+  const stored = history.channels[channelId] || {};
+  const current = getChannelHistory(history, channelId);
+  history.channels[channelId] = {
+    keys: current.keys,
+    lastPostedDate: current.lastPostedDate,
+    lastEmptyNoticeDate: date,
+    entries: current.entries,
     cycleResetAt:
       typeof stored.cycleResetAt === "string" ? stored.cycleResetAt : null,
   };
@@ -116,9 +159,14 @@ export function resetChannelKeys(history, channelId) {
   const entries = Array.isArray(stored.entries) ? stored.entries : [];
   const lastPostedDate =
     typeof stored.lastPostedDate === "string" ? stored.lastPostedDate : null;
+  const lastEmptyNoticeDate =
+    typeof stored.lastEmptyNoticeDate === "string"
+      ? stored.lastEmptyNoticeDate
+      : null;
   history.channels[channelId] = {
     keys: [],
     lastPostedDate,
+    lastEmptyNoticeDate,
     entries,
     cycleResetAt: new Date().toISOString(),
   };
@@ -140,6 +188,10 @@ export function healChannelKeysFromEntries(history, channelId) {
     keys,
     lastPostedDate:
       typeof stored.lastPostedDate === "string" ? stored.lastPostedDate : null,
+    lastEmptyNoticeDate:
+      typeof stored.lastEmptyNoticeDate === "string"
+        ? stored.lastEmptyNoticeDate
+        : null,
     entries,
     cycleResetAt: null,
   };
