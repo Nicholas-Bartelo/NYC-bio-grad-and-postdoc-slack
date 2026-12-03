@@ -178,5 +178,365 @@
     "field": "single-cell biology",
     "blurb": "Single-cell RNA-seq snapshots are often arranged into trajectories that imply future fates. Those maps are powerful hypotheses, not movies—cells can jump paths, reverse, or die. Lineage tracing and perturbation are needed to turn a pretty UMAP into causal developmental truth.",
     "prompt": "When is a pseudotime trajectory strong enough to claim a real developmental path?"
+  },
+  {
+    "title": "What can spatial transcriptomics reveal that single-cell RNA-seq misses?",
+    "field": "spatial biology",
+    "blurb": "Dissociating a tissue destroys who was touching whom. Spatial assays preserve cell neighborhoods, gradients, and tissue borders—often revealing immune exclusion or local niche signals invisible in dissociated suspensions. The trade-off is usually resolution, capture efficiency, or gene panel breadth.",
+    "prompt": "In your work or favorite system, what biological question strictly requires spatial coordinates rather than dissociated single-cell data?"
+  },
+  {
+    "title": "Are foundation models actually learning biology or just memorizing assays?",
+    "field": "computational biology & AI",
+    "blurb": "Single-cell and DNA foundation models promise zero-shot transfer across tissues, species, and perturbations. Yet careful benchmarks often show simple linear or baseline models matching giant transformers on perturbation prediction and batch integration.",
+    "prompt": "What benchmark or prospective experiment would genuinely convince you a biological foundation model learned mechanism rather than dataset artifacts?"
+  },
+  {
+    "title": "Why do so many promising preclinical cancer drugs fail in Phase II?",
+    "field": "translational oncology",
+    "blurb": "Mouse xenografts, clean cell lines, and narrow genetic backgrounds routinely show dramatic tumor shrinkage that vanishes in heterogeneous human cohorts. Patient selection, tumor microenvironment differences, and dose-limiting toxicity all widen the gap.",
+    "prompt": "Which change would improve oncology translation most: better preclinical models, stricter biomarker-driven trials, or earlier human tissue validation?"
+  },
+  {
+    "title": "How much of protein function lives in intrinsically disordered regions?",
+    "field": "structural biology",
+    "blurb": "Roughly a third of human proteome residues lack a fixed 3D fold, yet disordered regions drive transcriptional hubs, signaling switches, and biomolecular condensates. They also challenge classical structure-based drug discovery.",
+    "prompt": "Should we treat disordered regions as druggable targets of the future or primarily as regulatory scaffolds best targeted indirectly?"
+  },
+  {
+    "title": "When are biomolecular condensates functional vs. biophysical side effects?",
+    "field": "cell biology & biophysics",
+    "blurb": "Phase separation became a unifying explanation for everything from transcription to stress granules. Skeptics point out that high concentrations of multivalent proteins naturally demix in vitro without proving that condensation itself drives function in vivo.",
+    "prompt": "What control experiment best separates 'condensate formation is required for function' from 'functional proteins happen to phase-separate'?"
+  },
+  {
+    "title": "Can in vivo cell engineering replace ex vivo CAR-T manufacturing?",
+    "field": "cell & gene therapy",
+    "blurb": "Autologous CAR-T therapies can cure refractory blood cancers, but individualized manufacturing is slow, expensive, and hard to scale. Targeted lipid nanoparticles and viral vectors aim to reprogram T cells directly inside the patient.",
+    "prompt": "What is the biggest hurdle for in vivo CAR-T: cell-type targeting specificity, durability of expression, or clinical safety control?"
+  },
+  {
+    "title": "Why is the blood-brain barrier still one of medicine's hardest gates?",
+    "field": "neurobiology & drug delivery",
+    "blurb": "Tight junctions and efflux transporters protect neural tissue from toxins, but they also block most antibodies, RNAs, and many small molecules. Receptor-mediated transcytosis shuttles are opening cracks in the wall, though brain distribution remains uneven.",
+    "prompt": "For CNS diseases, is it more promising to engineer BBB-crossing delivery vehicles or to design small molecules that slip through natively?"
+  },
+  {
+    "title": "How do somatic mutations accumulate in normal, healthy tissues?",
+    "field": "cancer genomics & aging",
+    "blurb": "Deep sequencing revealed that healthy skin, esophagus, blood, and colon are mosaics of clones carrying classic cancer-driver mutations like NOTCH1 and TP53. Yet most of those clones never become tumors.",
+    "prompt": "If driver mutations are already widespread in healthy tissues, what actually flips a benign clone into malignant cancer?"
+  },
+  {
+    "title": "Are organoids close enough to human organs to replace animal testing?",
+    "field": "stem cell biology & bioengineering",
+    "blurb": "Human organoids capture patient-specific genetics and local tissue architecture, and regulators increasingly accept non-animal safety data. Still, most organoids lack full vascularization, systemic immunity, and multi-organ metabolism.",
+    "prompt": "For which drug-discovery questions are organoids already better than mice, and where are whole-organism models still irreplaceable?"
+  },
+  {
+    "title": "How does the tumor microenvironment exhaust T cells—and can we reverse it?",
+    "field": "cancer immunology",
+    "blurb": "Chronic antigen stimulation, nutrient competition, hypoxia, and inhibitory receptors push tumor-infiltrating T cells into epigenetically locked exhausted states. Checkpoint blockade rescues progenitor-exhausted cells more easily than terminally exhausted ones.",
+    "prompt": "Is reversing T-cell exhaustion best approached through epigenetic reprogramming, metabolic remodeling, or preventing chronic overstimulation early?"
+  },
+  {
+    "title": "Why is de novo protein design suddenly working so well?",
+    "field": "protein engineering",
+    "blurb": "Diffusion models and inverse-folding networks can now generate picomolar binders, enzymes, and self-assembling cages that fold as designed on the first experimental round. Still, dynamic allostery and complex catalysis remain far harder than rigid binding.",
+    "prompt": "Which protein-design problem is still genuinely unsolved despite recent generative AI breakthroughs?"
+  },
+  {
+    "title": "What makes RNA therapeutics harder outside the liver?",
+    "field": "nucleic acid therapeutics",
+    "blurb": "GalNAc conjugates and liver-tropic LNPs turned hepatic siRNA and mRNA into clinical realities. Reaching muscle, lung, brain, or solid tumors with high potency and low reactogenicity remains a major delivery bottleneck.",
+    "prompt": "Will extrahepatic RNA delivery be solved mainly by chemistry (new lipids/conjugates), biology (targeted ligands/vesicles), or local administration?"
+  },
+  {
+    "title": "How reliable are polygenic risk scores across diverse ancestries?",
+    "field": "statistical genetics",
+    "blurb": "Polygenic scores can stratify risk for coronary disease, diabetes, and cancers, but models trained heavily on European cohorts lose accuracy in other populations due to differences in linkage disequilibrium and allele frequencies.",
+    "prompt": "Should clinical deployment wait for truly multi-ancestry cohorts, or should narrower scores be used where they already help patients?"
+  },
+  {
+    "title": "Can we predict cell-state responses to unseen drug combinations?",
+    "field": "systems biology",
+    "blurb": "Combinatorial perturbation space explodes far faster than any lab can screen experimentally. Perturb-seq, high-content imaging, and causal modeling aim to predict synergistic pairs before running the assay.",
+    "prompt": "What kind of training data—genetic perturbations, chemical screens, or time-resolved readouts—gives models the most leverage on drug combinations?"
+  },
+  {
+    "title": "Why do some autoimmune diseases strike women far more often than men?",
+    "field": "immunology & genetics",
+    "blurb": "Conditions like lupus, Sjögren's, and thyroid autoimmunity show striking female skew. Hypotheses span X-chromosome inactivation escape, Xist ribonucleoprotein complexes, sex hormones, and pregnancy-related immune remodeling.",
+    "prompt": "How should preclinical immunology studies change their experimental design to capture sex-dependent biology without doubling costs?"
+  },
+  {
+    "title": "How do gut microbes talk to the brain—and how much is hype?",
+    "field": "neurogastroenterology & microbiome",
+    "blurb": "Vagal signaling, microbial metabolites like short-chain fatty acids, and immune modulation clearly link gut state to brain physiology in animals. Human causal evidence for psychiatric or neurodegenerative disorders is much thinner.",
+    "prompt": "What standard of causal evidence should the microbiome-brain field require before making therapeutic claims?"
+  },
+  {
+    "title": "Are liquid biopsies ready for population-wide early cancer screening?",
+    "field": "clinical genomics & diagnostics",
+    "blurb": "Cell-free DNA methylation, fragmentomics, and mutation panels can detect cancers before symptoms appear. Yet screening low-prevalence populations magnifies false positives, overdiagnosis, and follow-up imaging burdens.",
+    "prompt": "Should multi-cancer blood tests roll out broadly now or be restricted to high-risk cohorts until mortality benefit is proven?"
+  },
+  {
+    "title": "How do cells sense and respond to mechanical stiffness?",
+    "field": "mechanobiology",
+    "blurb": "Extracellular matrix stiffness directs stem cell lineage, fibrosis progression, and tumor invasion through integrins, focal adhesions, and YAP/TAZ nuclear localization. Standard plastic culture dishes are orders of magnitude stiffer than real tissue.",
+    "prompt": "How many classic in vitro biology findings might change if more labs cultured cells on physiologically soft substrates?"
+  },
+  {
+    "title": "What really drives neurodegeneration: protein aggregates or loss of clearance?",
+    "field": "neurodegeneration",
+    "blurb": "Amyloid, tau, alpha-synuclein, and TDP-43 pathologies define major brain diseases, yet anti-aggregate antibodies yield modest clinical gains. Lysosomal failure, microglia dysfunction, and vascular aging may act upstream.",
+    "prompt": "If you could fund one non-amyloid therapeutic angle in neurodegeneration, which cellular mechanism would you bet on?"
+  },
+  {
+    "title": "Why does the same mutation cause severe disease in one person and nothing in another?",
+    "field": "human genetics",
+    "blurb": "Incomplete penetrance and variable expressivity challenge Mendelian genetics. Modifier loci, polygenic background, stochastic developmental noise, and environmental triggers can buffer or amplify the exact same pathogenic variant.",
+    "prompt": "Should genetic counseling focus more on protective resilience factors alongside pathogenic mutations?"
+  },
+  {
+    "title": "Can synthetic biology build reliable living diagnostics inside the body?",
+    "field": "synthetic biology",
+    "blurb": "Engineered probiotics and sentinel mammalian cells can sense gut inflammation, tumor hypoxia, or metabolic shifts and release therapeutics on site. Biocontainment, evolutionary drift, and regulatory clarity remain real obstacles.",
+    "prompt": "Where is the most realistic first clinical win for an engineered living therapeutic?"
+  },
+  {
+    "title": "How much information is lost when we measure mRNA instead of protein?",
+    "field": "proteomics & multi-omics",
+    "blurb": "RNA abundance is fast and cheap to sequence, but translation rates, half-life, localization, and post-translational modifications often decouple transcript levels from active protein function. Single-cell proteomics is catching up rapidly.",
+    "prompt": "When is RNA-only profiling good enough, and when is skipping direct protein measurement actively misleading?"
+  },
+  {
+    "title": "Why do some animals regenerate limbs and hearts while mammals scar?",
+    "field": "regenerative biology",
+    "blurb": "Axolotls, zebrafish, and even neonatal mice can rebuild complex structures without fibrotic scarring. Adult mammals prioritize rapid wound closure and tumor suppression, perhaps trading away regenerative plasticity.",
+    "prompt": "Is adult mammalian non-regeneration an active evolutionary trade-off against cancer, or a dormant program we can safely unlock?"
+  },
+  {
+    "title": "What makes a great scientific benchmark—and when do benchmarks backfire?",
+    "field": "metascience & computational biology",
+    "blurb": "Shared datasets like CASP transformed protein structure prediction, yet static benchmarks can encourage overfitting, data leakage, and leaderboard chasing that don't transfer to messy real-world labs.",
+    "prompt": "What biological field most urgently needs a blind, prospective CASP-style benchmark right now?"
+  },
+  {
+    "title": "How does cellular senescence switch from helpful wound repair to chronic harm?",
+    "field": "aging & cell biology",
+    "blurb": "Senescent cells halt damaged division and secrete remodeling factors that aid embryonic patterning and acute healing. When immune clearance falters with age, lingering senescent cells fuel chronic inflammation and tissue decline.",
+    "prompt": "Should therapies aim to kill senescent cells (senolytics) or quiet their inflammatory secretome (senomorphics)?"
+  },
+  {
+    "title": "Why is antimicrobial drug discovery economically broken?",
+    "field": "infectious disease & biotech",
+    "blurb": "Resistance keeps rising, yet new antibiotics are held in reserve as last-line drugs—yielding tiny sales volumes that bankrupt small biotechs even after FDA approval. Pull incentives like subscription models try to delink revenue from volume.",
+    "prompt": "Will antibiotic resistance be solved more by policy/payment reform, phage and biologics alternatives, or AI-accelerated chemistry?"
+  },
+  {
+    "title": "How do Enhancers find the right promoter across hundreds of kilobases?",
+    "field": "gene regulation & chromatin",
+    "blurb": "Loop extrusion by cohesin, CTCF insulation, and local transcriptional condensates organize the 3D genome into topologically associating domains. Yet disrupting loops sometimes causes surprisingly mild transcriptional effects.",
+    "prompt": "How deterministic is 3D chromatin architecture versus biochemical promoter-enhancer compatibility?"
+  },
+  {
+    "title": "Should PhD and postdoc training change for a world of AI-assisted research?",
+    "field": "scientific training & careers",
+    "blurb": "Literature synthesis, code generation, and routine data analysis are rapidly accelerating with AI tools. Meanwhile, experimental design taste, biological intuition, wet-lab troubleshooting, and knowing which question matters remain scarce.",
+    "prompt": "What skill should biology grad students and postdocs double down on now that coding and summarizing are getting faster?"
+  },
+  {
+    "title": "How do cancer cells rewire metabolism to survive hostile microenvironments?",
+    "field": "cancer metabolism",
+    "blurb": "Beyond the classic Warburg effect, tumors scavenge macropinocytosed proteins, swap lactate with stromal neighbors, and adapt mitochondrial pathways under hypoxia. Metabolic plasticity makes single-enzyme inhibitors easy to bypass.",
+    "prompt": "Can dietary or systemic metabolic interventions meaningfully sensitize tumors to standard therapies, or is intratumoral plasticity too strong?"
+  },
+  {
+    "title": "What can long-read sequencing uncover that short reads stay blind to?",
+    "field": "genomics & technology",
+    "blurb": "Structural variants, tandem repeats, full-length RNA isoforms, and native DNA methylation marks are routinely missed or fragmented by short-read platforms. Falling costs are bringing long reads into clinical and single-cell workflows.",
+    "prompt": "Which disease area stands to gain the most clinical diagnostic yield from routine long-read sequencing?"
+  },
+  {
+    "title": "Why do GLP-1 drugs appear to affect addiction, inflammation, and cardiovascular risk?",
+    "field": "metabolism & pharmacology",
+    "blurb": "Incretin mimetics were developed for diabetes and weight loss, yet trials and real-world data point to broad benefits across heart failure, kidney disease, sleep apnea, and reward circuits. Separating weight-loss effects from direct receptor signaling is active work.",
+    "prompt": "How much of the multi-organ benefit of GLP-1 therapies is direct receptor signaling versus downstream relief of metabolic stress?"
+  },
+  {
+    "title": "How do tissue-resident immune cells differ from their circulating cousins?",
+    "field": "tissue immunology",
+    "blurb": "Macrophages, T cells, and ILCs permanently stationed in lung, skin, gut, and brain adopt local transcriptional programs tuned to barrier defense and homeostasis. Blood-only immune profiling can completely miss local tissue dynamics.",
+    "prompt": "How can human immunology studies better sample tissue-resident immunity without overly invasive biopsies?"
+  },
+  {
+    "title": "Are molecular glues and degraders expanding the druggable proteome for real?",
+    "field": "chemical biology & drug discovery",
+    "blurb": "PROTACs and molecular glues eliminate target proteins via the ubiquitin-proteasome system rather than merely blocking an active site, enabling catalytic turnover and targeting scaffolding roles. Still, oral bioavailability and E3 ligase diversity constrain design.",
+    "prompt": "What target class benefits most from targeted protein degradation over traditional small-molecule inhibition?"
+  },
+  {
+    "title": "How does alternative splicing generate cell-type complexity without adding genes?",
+    "field": "RNA biology",
+    "blurb": "Humans have roughly 20,000 protein-coding genes—similar to a nematode—yet produce vastly more transcript isoforms, especially in brain. Mis-splicing drives numerous neuromuscular and hematologic diseases, now targeted by splice-switching ASOs.",
+    "prompt": "Are most detected alternative isoforms functionally distinct proteins, or is a large fraction noisy transcriptional byproduct?"
+  },
+  {
+    "title": "When does single-cell data have too many clusters—and what is a 'real' cell type?",
+    "field": "computational & single-cell biology",
+    "blurb": "Adjusting Leiden resolution can split any tissue into 10 or 100 clusters. Distinguishing stable developmental lineages from transient activation states or technical stress remains more art than formal theory.",
+    "prompt": "What criteria should define a genuine cell type versus a temporary cell state?"
+  },
+  {
+    "title": "Why do some pathogens evolve toward mildness while others stay deadly?",
+    "field": "evolutionary medicine",
+    "blurb": "The popular myth that viruses always evolve to become benign ignores transmission ecology. When transmission occurs before severe symptoms—or via vectors—virulence faces little evolutionary penalty.",
+    "prompt": "Which ecological factors most strongly select for lower versus higher pathogen virulence?"
+  },
+  {
+    "title": "How close are we to virtual cells that actually predict wet-lab experiments?",
+    "field": "systems & computational biology",
+    "blurb": "Multiple institutes and techbio companies are racing to build 'virtual cell' models integrating imaging, omics, and perturbations. Skeptics argue we still lack standardized kinetic, spatial, and proteomic data at sufficient scale.",
+    "prompt": "What is the minimum viable 'virtual cell' that would genuinely change how you plan Monday morning's experiment?"
+  },
+  {
+    "title": "What makes antibody-drug conjugates succeed where bare antibodies failed?",
+    "field": "biologics & oncology",
+    "blurb": "ADCs combine antibody specificity with potent cytotoxic payloads via tuned linkers, creating bystander killing in heterogeneous tumors. Payload toxicity, linker stability, and resistance via antigen loss or efflux still narrow the therapeutic window.",
+    "prompt": "Where is the next big leap in ADC design: novel non-cytotoxic payloads, bispecific targeting, or smarter conditional linkers?"
+  },
+  {
+    "title": "How do maternal-fetal interactions avoid immune rejection for nine months?",
+    "field": "reproductive immunology",
+    "blurb": "A fetus expresses paternal antigens yet thrives inside an immunocompetent host through specialized trophoblast HLA expression, local regulatory T cells, and decidual remodeling. Breakdown of this dialogue underlies preeclampsia and recurrent loss.",
+    "prompt": "What lessons from maternal-fetal tolerance could translate into transplant medicine or autoimmunity?"
+  },
+  {
+    "title": "Why do lab protocols fail to reproduce across benches even with identical reagents?",
+    "field": "experimental biology & reproducibility",
+    "blurb": "Subtle differences in pipetting speed, incubator humidity, serum lot, cell passage number, or ambient oxygen routinely flip experimental outcomes. Automation and detailed protocol sharing help, yet tacit wet-lab knowledge persists.",
+    "prompt": "What is the sneakiest hidden variable you've ever caught ruining an experiment?"
+  },
+  {
+    "title": "Can epigenetic reprogramming rejuvenate aged tissues without causing cancer?",
+    "field": "longevity & cell reprogramming",
+    "blurb": "Partial Yamanaka factor expression resets epigenetic clocks and restores function in aged mouse optic nerves and muscles, but pushing too far erases cell identity and triggers teratomas.",
+    "prompt": "Is partial cellular reprogramming a realistic human medicine path, or too close to tumorigenesis to ever reach broad clinical use?"
+  },
+  {
+    "title": "How do cells maintain organelle identity while constantly exchanging membrane?",
+    "field": "cell biology & trafficking",
+    "blurb": "Vesicles bud and fuse continuously across the ER, Golgi, endosomes, and plasma membrane, yet each compartment preserves distinct pH, lipid composition, and resident enzymes through Rab GTPases, phosphoinositides, and retrieval loops.",
+    "prompt": "What breaks first in secretory or endolysosomal trafficking during cellular stress?"
+  },
+  {
+    "title": "What can ancient DNA teach us about modern human disease?",
+    "field": "evolutionary & population genetics",
+    "blurb": "Genomes from thousands of years ago trace how plagues like the Black Death and shifts to agriculture selected immune and metabolic variants—some of which now predispose modern populations to autoimmune or cardiometabolic disease.",
+    "prompt": "Do evolutionary mismatch stories genuinely guide modern medicine, or mostly serve as post-hoc explanations?"
+  },
+  {
+    "title": "How should academia and biotech share credit when translational ideas cross over?",
+    "field": "biotech & science translation",
+    "blurb": "Academic labs de-risk fundamental biology, while startups raise capital, run GLP tox, and engineer clinical manufacturability. Tech-transfer friction, patent timelines, and authorship norms often strain that bridge.",
+    "prompt": "What makes an academic-to-biotech spinout collaboration work smoothly—and what usually derails it?"
+  },
+  {
+    "title": "Why is fibrosis so hard to reverse once scar tissue forms?",
+    "field": "tissue biology & pathology",
+    "blurb": "Myofibroblasts deposit stiff, cross-linked collagen across liver, lung, kidney, and heart after chronic injury, creating a positive mechanical feedback loop that activates even more fibroblasts. Few approved drugs reverse established scar.",
+    "prompt": "Should antifibrotic therapies target myofibroblasts directly, immune triggers upstream, or enzymatic matrix remodeling?"
+  },
+  {
+    "title": "How do glial cells actively shape learning, memory, and behavior?",
+    "field": "neuroscience",
+    "blurb": "Astrocytes regulate neurotransmitter clearance and synaptic plasticity, microglia prune synapses, and oligodendrocytes tune axon conduction speed via adaptive myelination. Neurons are no longer the whole computational story.",
+    "prompt": "How much of cognition and psychiatric illness might actually be a glial disorder rather than purely neuronal?"
+  },
+  {
+    "title": "Can self-driving labs actually accelerate biological discovery?",
+    "field": "lab automation & AI",
+    "blurb": "Closed-loop robotic platforms pair liquid handling and automated assays with active-learning algorithms to iterate experiments overnight. Biology's messy edge cases—contamination, assay drift, reagent quirks—still test full autonomy.",
+    "prompt": "Which biological workflow is best suited for closed-loop automation right now, and which still needs human hands?"
+  },
+  {
+    "title": "Why do some people resist infections that hospitalize others with the same exposure?",
+    "field": "human immunology & host genetics",
+    "blurb": "Rare innate immune defects, neutralizing anti-interferon autoantibodies, prior cross-reactive immunity, and mucosal barrier differences explain striking clinical heterogeneity from the exact same virus or bacterium.",
+    "prompt": "Will studying extreme 'resistors' or extreme 'susceptible' outliers teach us more about human immunity?"
+  },
+  {
+    "title": "How do bacteria decide when to share genes—and when to defend against them?",
+    "field": "microbial genetics",
+    "blurb": "Horizontal gene transfer spreads antibiotic resistance and metabolic innovations rapidly, yet bacteria also carry an arsenal of CRISPR, restriction-modification, and abortive-infection defenses against mobile DNA.",
+    "prompt": "How do bacteria balance the evolutionary upside of taking up useful plasmids against the lethal risk of phage invasion?"
+  },
+  {
+    "title": "Are digital pathology foundation models ready to assist clinical diagnosis?",
+    "field": "computational pathology",
+    "blurb": "Vision transformers trained on millions of H&E whole-slide images can grade tumors, infer molecular biomarkers, and predict treatment response directly from routine stains. Site-to-site stain variation and regulatory validation remain hurdles.",
+    "prompt": "Should pathology AI first aim to automate routine screening triage or predict hidden molecular signatures from H&E slides?"
+  },
+  {
+    "title": "How does the placenta act as both shield and sensor during pregnancy?",
+    "field": "developmental biology",
+    "blurb": "The placenta is a temporary organ that invades maternal tissue like a controlled tumor, negotiates nutrient allocation, produces hormones, and buffers infections—yet it remains one of the least studied human organs.",
+    "prompt": "Why has placental biology been historically understudied, and what new tools are finally opening it up?"
+  },
+  {
+    "title": "What happens to cellular quality control when autophagy slows down?",
+    "field": "cell biology & proteostasis",
+    "blurb": "Autophagy clears damaged organelles and protein aggregates to recycle nutrients and maintain homeostasis. Boosting autophagy looks protective in many aging and neurodegenerative models, yet tumors also hijack it to survive therapy.",
+    "prompt": "How can drugs modulate autophagy selectively without helping dormant tumor cells survive?"
+  },
+  {
+    "title": "Why is predicting drug toxicity still harder than predicting target binding?",
+    "field": "toxicology & pharmacology",
+    "blurb": "A molecule can bind its intended pocket cleanly yet fail due to hERG channel blockade, idiosyncratic liver injury, reactive metabolites, or unexpected immune reactions that only emerge in complex human physiology.",
+    "prompt": "Which off-target toxicity mechanism is most ripe for better early computational or in vitro prediction?"
+  },
+  {
+    "title": "How do circadian rhythms change drug efficacy and vaccine responses?",
+    "field": "chronopharmacology",
+    "blurb": "Drug-metabolizing enzymes, immune cell trafficking, and blood-brain barrier permeability all oscillate across the 24-hour cycle. Time-of-day dosing has shown measurable differences in chemotherapy toxicity and immunotherapy outcomes.",
+    "prompt": "Should clinical trials routinely record and analyze the time of day patients receive treatments?"
+  },
+  {
+    "title": "What can comparative genomics of extreme animals teach human medicine?",
+    "field": "comparative & evolutionary biology",
+    "blurb": "Naked mole rats resist cancer, whales live centuries with trillions of cells, hibernating ground squirrels survive ischemia and disuse, and bats tolerate lethal viruses without hyperinflammation.",
+    "prompt": "Which extreme-animal adaptation would be most realistic to translate into a human therapeutic mechanism?"
+  },
+  {
+    "title": "How do non-coding RNAs shape genome organization and disease?",
+    "field": "RNA biology & epigenetics",
+    "blurb": "Beyond Xist and MALAT1, thousands of long non-coding RNAs, circular RNAs, and microRNAs are expressed in cell-type-specific patterns. Distinguishing functional RNA transcripts from transcriptional noise or act-of-transcription effects requires careful genetics.",
+    "prompt": "What perturbation experiment best proves an lncRNA transcript itself—not its DNA locus—is functional?"
+  },
+  {
+    "title": "Why do clinical trials often exclude the exact patients who most need the drug?",
+    "field": "clinical research & bioethics",
+    "blurb": "Strict eligibility criteria reduce noise and maximize safety signals, but excluding older adults, comorbidities, or brain metastases means real-world patients often differ sharply from trial cohorts.",
+    "prompt": "How should trial sponsors balance clean statistical power against real-world generalizability?"
+  },
+  {
+    "title": "How does metabolic memory persist long after blood sugar or lipids normalize?",
+    "field": "metabolism & epigenetics",
+    "blurb": "Patients with transient hyperglycemia or high-fat exposure can retain elevated vascular and inflammatory risk years after metabolic control improves, driven partly by durable chromatin remodeling in endothelial and myeloid cells.",
+    "prompt": "Could trained innate immunity and epigenetic memory be therapeutically erased after metabolic disease is brought under control?"
+  },
+  {
+    "title": "Can base and prime editing make gene therapy broadly programmable?",
+    "field": "genome editing",
+    "blurb": "Unlike nuclease double-strand breaks, base and prime editors rewrite single letters or short sequences with fewer chromosomal rearrangements. Still, delivery size, bystander edits, and cell-type efficiency vary dramatically.",
+    "prompt": "Will bespoke N-of-1 gene editing ever become economically sustainable for ultra-rare genetic diseases?"
+  },
+  {
+    "title": "What makes NYC uniquely strong—and uniquely challenging—for biotech and academic science?",
+    "field": "NYC bio ecosystem",
+    "blurb": "Few places pack MSK, Rockefeller, Weill Cornell, Columbia, NYU, Mount Sinai, NYGC, Biohub NY, and major pharma/VC proximity into one metro area. Yet wet-lab space costs, clinical-academic silos, and spinout infrastructure have historically trailed Boston.",
+    "prompt": "What one change would do the most to strengthen NYC's bridge from academic biology to biotech startups?"
   }
 ]

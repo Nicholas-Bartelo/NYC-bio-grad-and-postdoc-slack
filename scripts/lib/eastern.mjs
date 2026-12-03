@@ -17,32 +17,32 @@ export function easternHour(now = new Date()) {
   })
     .formatToParts(now)
     .find((part) => part.type === "hour")?.value;
-  return Number(hour);
+  return Number(hour) % 24;
 }
 
 /**
  * Post eligibility for a run. Dedup (already-posted-today) is separate.
- * - repository_dispatch / schedule / Actions CI: always attempt
- * - workflow_dispatch: always attempt
- * - local ad-hoc: Eastern hour 8–9 unless FORCE_POST
+ * - FORCE_POST=1, repository_dispatch (external cron), workflow_dispatch: always attempt
+ * - schedule (GitHub backup cron): only attempt at/after 9am Eastern so a
+ *   severely delayed prior-day GitHub schedule tick cannot fire at 12am–7am
+ * - local ad-hoc: Eastern hour 8–10 unless FORCE_POST
  */
-export function shouldPostNow() {
+export function shouldPostNow(now = new Date()) {
   if (process.env.FORCE_POST === "1") {
     return true;
   }
   const event = process.env.GITHUB_EVENT_NAME || "";
-  if (
-    event === "workflow_dispatch" ||
-    event === "schedule" ||
-    event === "repository_dispatch"
-  ) {
+  if (event === "workflow_dispatch" || event === "repository_dispatch") {
     return true;
+  }
+  const hour = easternHour(now);
+  if (event === "schedule") {
+    return hour >= 9;
   }
   if (process.env.GITHUB_ACTIONS === "true" || process.env.CI === "true") {
-    return true;
+    return hour >= 9;
   }
-  const hour = easternHour();
-  return hour === 8 || hour === 9;
+  return hour >= 8 && hour <= 10;
 }
 
 /** Only explicit force flags may repost the same Eastern day. */
@@ -54,11 +54,18 @@ export function allowRepostToday() {
   return force === "true" || force === "1";
 }
 
+/** FNV-1a + Murmur finalizer so sequential dates do not collide mod small N. */
 export function dayIndex(dateKey, modulo, salt = "") {
   const input = `${salt}:${dateKey}`;
-  let hash = 0;
+  let hash = 2166136261;
   for (let i = 0; i < input.length; i++) {
-    hash = (hash * 33 + input.charCodeAt(i)) >>> 0;
+    hash ^= input.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
   }
-  return hash % modulo;
+  hash ^= hash >>> 16;
+  hash = Math.imul(hash, 2246822507);
+  hash ^= hash >>> 13;
+  hash = Math.imul(hash, 3266489909);
+  hash ^= hash >>> 16;
+  return (hash >>> 0) % modulo;
 }

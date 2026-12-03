@@ -3,6 +3,9 @@
  * Post today's biology Topic of the Day to Slack.
  * Designed for GitHub Actions.
  *
+ * Tracks posted titles in data/topic-last-posted.json so topics never repeat
+ * until every topic in data/topics.json has been used.
+ *
  * Auth preference:
  *   1. SLACK_USER_TOKEN (xoxp-…) — posts as you; editable in Slack UI
  *   2. SLACK_WEBHOOK_URL — Incoming Webhook (app message; not editable)
@@ -32,21 +35,27 @@ const TOPIC_HISTORY_PATH = join(ROOT, "data", "topic-last-posted.json");
 
 function loadTopicHistory() {
   if (!existsSync(TOPIC_HISTORY_PATH)) {
-    return { lastPostedDate: null, title: null };
+    return { lastPostedDate: null, title: null, postedTitles: [] };
   }
   try {
     const raw = JSON.parse(readFileSync(TOPIC_HISTORY_PATH, "utf8"));
-    return {
-      lastPostedDate:
-        typeof raw?.lastPostedDate === "string" ? raw.lastPostedDate : null,
-      title: typeof raw?.title === "string" ? raw.title : null,
-    };
+    const lastPostedDate =
+      typeof raw?.lastPostedDate === "string" ? raw.lastPostedDate : null;
+    const title = typeof raw?.title === "string" ? raw.title : null;
+    const postedTitles = Array.isArray(raw?.postedTitles)
+      ? raw.postedTitles.filter((t) => typeof t === "string" && t.trim())
+      : [];
+    if (title && !postedTitles.includes(title)) {
+      postedTitles.push(title);
+    }
+    return { lastPostedDate, title, postedTitles };
   } catch {
-    return { lastPostedDate: null, title: null };
+    return { lastPostedDate: null, title: null, postedTitles: [] };
   }
 }
 
-function saveTopicHistory(date, title) {
+function saveTopicHistory(date, title, postedTitles) {
+  const deduped = [...new Set([...postedTitles, title])];
   writeFileSync(
     TOPIC_HISTORY_PATH,
     `${JSON.stringify(
@@ -54,12 +63,39 @@ function saveTopicHistory(date, title) {
         lastPostedDate: date,
         title,
         postedAt: new Date().toISOString(),
+        postedTitles: deduped,
       },
       null,
       2,
     )}\n`,
     "utf8",
   );
+}
+
+/**
+ * Pick an unposted topic. Never repeats a title until the full bank has been
+ * exhausted, and on rollover avoids repeating the most recently posted topics.
+ */
+export function pickNextTopic(topics, history, date) {
+  const postedSet = new Set(history.postedTitles || []);
+  let pool = topics.filter((t) => !postedSet.has(t.title));
+  let nextPostedTitles = [...(history.postedTitles || [])];
+  let cycleReset = false;
+
+  if (pool.length === 0) {
+    cycleReset = true;
+    // Keep the most recent N titles out of the first picks of the new cycle.
+    const recentCount = Math.min(10, Math.max(0, topics.length - 1));
+    const recent = new Set(nextPostedTitles.slice(-recentCount));
+    pool = topics.filter((t) => !recent.has(t.title));
+    if (pool.length === 0) {
+      pool = topics;
+    }
+    nextPostedTitles = [];
+  }
+
+  const picked = pool[dayIndex(date, pool.length, "topic-of-day")];
+  return { topic: picked, nextPostedTitles, cycleReset, remainingAfter: pool.length - 1 };
 }
 
 function formatTopicMessage(topic, date) {
@@ -126,7 +162,11 @@ async function main() {
     throw new Error("data/topics.json is empty");
   }
 
-  const topic = topics[dayIndex(date, topics.length)];
+  const { topic, nextPostedTitles, cycleReset, remainingAfter } = pickNextTopic(
+    topics,
+    history,
+    date,
+  );
   const text = formatTopicMessage(topic, date);
 
   const userToken = process.env.SLACK_USER_TOKEN?.trim();
@@ -146,7 +186,7 @@ async function main() {
       channelName:
         process.env.BIO_TOPIC_OF_DAY_CHANNEL_NAME?.trim() || "topic-of-day",
     });
-    saveTopicHistory(date, topic.title);
+    saveTopicHistory(date, topic.title, nextPostedTitles);
     console.log(
       JSON.stringify({
         posted: true,
@@ -154,6 +194,8 @@ async function main() {
         date,
         title: topic.title,
         field: topic.field,
+        cycleReset,
+        remainingAfter,
         channelId: meta.channelId,
         ts: meta.ts,
       }),
@@ -163,7 +205,7 @@ async function main() {
 
   if (botToken) {
     const meta = await postViaBot(botToken, text);
-    saveTopicHistory(date, topic.title);
+    saveTopicHistory(date, topic.title, nextPostedTitles);
     console.log(
       JSON.stringify({
         posted: true,
@@ -171,6 +213,8 @@ async function main() {
         date,
         title: topic.title,
         field: topic.field,
+        cycleReset,
+        remainingAfter,
         ...meta,
       }),
     );
@@ -182,7 +226,13 @@ async function main() {
   );
 }
 
-main().catch((error) => {
-  console.error(error instanceof Error ? error.message : error);
-  process.exit(1);
-});
+const isMain =
+  process.argv[1] &&
+  fileURLToPath(import.meta.url).endsWith(process.argv[1].replace(/^\.\//, ""));
+
+if (isMain) {
+  main().catch((error) => {
+    console.error(error instanceof Error ? error.message : error);
+    process.exit(1);
+  });
+}
