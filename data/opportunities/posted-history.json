@@ -30,9 +30,10 @@
         "Memorial Sloan Kettering Cancer Center||Computational Biologist||https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Computational-Biologist_103643",
         "insitro||Lead/ Senior Machine Learning Scientist, Integrative Phenotyping||https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155",
         "Schrödinger||Machine Learning Force Field Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/7776872003",
-        "Schrödinger||Force Field Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/7786803003"
+        "Schrödinger||Force Field Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/7786803003",
+        "Recursion Pharmaceuticals||Director, Biostatistics||https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905"
       ],
-      "lastPostedDate": "2026-12-05",
+      "lastPostedDate": "2026-12-06",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -378,6 +379,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/7786803003",
           "postedAt": "2026-12-05T15:00:23.391Z",
           "date": "2026-12-05"
+        },
+        {
+          "key": "Recursion Pharmaceuticals||Director, Biostatistics||https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905",
+          "company": "Recursion Pharmaceuticals",
+          "position": "Director, Biostatistics",
+          "applyUrl": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905",
+          "postedAt": "2026-12-06T15:00:25.840Z",
+          "date": "2026-12-06"
         }
       ],
       "cycleResetAt": null
@@ -413,9 +422,10 @@
         "Flagship Pioneering (FL114)||Scientist, Genomics (FL114)||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8924757002?gh_jid=8924757002",
         "Flagship Pioneering||(Senior) Scientist, Translational Biology||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8861950002?gh_jid=8861950002",
         "Generate:Biomedicines||Senior Director, Medical Monitor (Respiratory indications)||https://generatebiomedicines.com/open-positions?gh_jid=4711075006",
-        "Sail Biomedicines||Senior Scientist I, Computational Biology||https://job-boards.greenhouse.io/sendabiosciences/jobs/8924054002"
+        "Sail Biomedicines||Senior Scientist I, Computational Biology||https://job-boards.greenhouse.io/sendabiosciences/jobs/8924054002",
+        "Sail Biomedicines||Senior Scientist I, Analytical Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8770523002"
       ],
-      "lastPostedDate": "2026-12-05",
+      "lastPostedDate": "2026-12-06",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -761,6 +771,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/sendabiosciences/jobs/8924054002",
           "postedAt": "2026-12-05T15:00:23.648Z",
           "date": "2026-12-05"
+        },
+        {
+          "key": "Sail Biomedicines||Senior Scientist I, Analytical Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8770523002",
+          "company": "Sail Biomedicines",
+          "position": "Senior Scientist I, Analytical Sciences",
+          "applyUrl": "https://job-boards.greenhouse.io/sendabiosciences/jobs/8770523002",
+          "postedAt": "2026-12-06T15:00:26.028Z",
+          "date": "2026-12-06"
         }
       ],
       "cycleResetAt": null
@@ -797,9 +815,10 @@
         "AstraZeneca||Director, Genomics & ctDNA Bioinformatics||https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Director--Genomics---ctDNA-Bioinformatics_R-263824-1",
         "Natera||Associate Director of Bioinformatics (Oncology Algorithms)||https://job-boards.greenhouse.io/natera/jobs/6268558004",
         "Natera||Manager of Bioinformatics (Oncology Product Development)||https://job-boards.greenhouse.io/natera/jobs/6229298004",
-        "Revolution Medicines||Director, External Scientific Society Engagement||https://www.revmed.com/careers-list/?gh_jid=7822533003"
+        "Revolution Medicines||Director, External Scientific Society Engagement||https://www.revmed.com/careers-list/?gh_jid=7822533003",
+        "Eikon Therapeutics||Senior Manager, Clinical Scientist||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007"
       ],
-      "lastPostedDate": "2026-12-05",
+      "lastPostedDate": "2026-12-06",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1145,6 +1164,14 @@
           "applyUrl": "https://www.revmed.com/careers-list/?gh_jid=7822533003",
           "postedAt": "2026-12-05T15:00:24.100Z",
           "date": "2026-12-05"
+        },
+        {
+          "key": "Eikon Therapeutics||Senior Manager, Clinical Scientist||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007",
+          "company": "Eikon Therapeutics",
+          "position": "Senior Manager, Clinical Scientist",
+          "applyUrl": "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007",
+          "postedAt": "2026-12-06T15:00:26.229Z",
+          "date": "2026-12-06"
         }
       ],
       "cycleResetAt": null
@@ -1180,9 +1207,10 @@
         "Biohub||Research Scientist, AI||https://job-boards.greenhouse.io/biohub/jobs/7747518",
         "Benchling||Product Manager, Study Lifecycle||https://jobs.ashbyhq.com/benchling/33c6c504-9ca4-4cae-8ebc-cfc55127b2bf",
         "Chai Discovery||Scientist, Protein Design||https://jobs.ashbyhq.com/chaidiscovery/9cc94a28-cac9-48a4-a44c-685a870b6288",
-        "LatchBio||AI Biologist - Medical Countermeasures||https://jobs.ashbyhq.com/LatchBio/b7a5fe69-ee66-4748-bf35-06a85438434e"
+        "LatchBio||AI Biologist - Medical Countermeasures||https://jobs.ashbyhq.com/LatchBio/b7a5fe69-ee66-4748-bf35-06a85438434e",
+        "Biograph||Business Development Lead||https://jobs.ashbyhq.com/biograph/559bf656-fab9-4f19-84bd-e2b32fb155b2"
       ],
-      "lastPostedDate": "2026-12-05",
+      "lastPostedDate": "2026-12-06",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1528,6 +1556,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/LatchBio/b7a5fe69-ee66-4748-bf35-06a85438434e",
           "postedAt": "2026-12-05T15:00:24.468Z",
           "date": "2026-12-05"
+        },
+        {
+          "key": "Biograph||Business Development Lead||https://jobs.ashbyhq.com/biograph/559bf656-fab9-4f19-84bd-e2b32fb155b2",
+          "company": "Biograph",
+          "position": "Business Development Lead",
+          "applyUrl": "https://jobs.ashbyhq.com/biograph/559bf656-fab9-4f19-84bd-e2b32fb155b2",
+          "postedAt": "2026-12-06T15:00:26.646Z",
+          "date": "2026-12-06"
         }
       ],
       "cycleResetAt": null
@@ -1573,9 +1609,11 @@
         "insitro||Senior/ Staff Software Engineer, Imaging||https://jobs.ashbyhq.com/insitro/ff6605ae-4961-4a06-b656-6d7dc665d990",
         "Calico Life Sciences||Intern, Parkinson's Disease Research (PhD Only)||https://www.calicolabs.com/careers/?gh_jid=8967963002",
         "Calico Life Sciences||Intern, Vascular Cell Biology (BS)||https://www.calicolabs.com/careers/?gh_jid=8967933002",
-        "Chan Zuckerberg Biohub||Post-Doctoral Fellow, High-Throughput Functional Genomics||https://job-boards.greenhouse.io/biohub/jobs/8393790"
+        "Chan Zuckerberg Biohub||Post-Doctoral Fellow, High-Throughput Functional Genomics||https://job-boards.greenhouse.io/biohub/jobs/8393790",
+        "insitro||Associate Scientist III, Cardiac Modeling||https://jobs.ashbyhq.com/insitro/f036efe2-1edf-4452-bad0-113eb584184c",
+        "Chan Zuckerberg Biohub||Postdoctoral Fellow, Multimodal Modeling||https://job-boards.greenhouse.io/biohub/jobs/8056433"
       ],
-      "lastPostedDate": "2026-12-05",
+      "lastPostedDate": "2026-12-06",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -2145,6 +2183,22 @@
           "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8393790",
           "postedAt": "2026-12-05T15:00:25.276Z",
           "date": "2026-12-05"
+        },
+        {
+          "key": "insitro||Associate Scientist III, Cardiac Modeling||https://jobs.ashbyhq.com/insitro/f036efe2-1edf-4452-bad0-113eb584184c",
+          "company": "insitro",
+          "position": "Associate Scientist III, Cardiac Modeling",
+          "applyUrl": "https://jobs.ashbyhq.com/insitro/f036efe2-1edf-4452-bad0-113eb584184c",
+          "postedAt": "2026-12-06T15:00:27.106Z",
+          "date": "2026-12-06"
+        },
+        {
+          "key": "Chan Zuckerberg Biohub||Postdoctoral Fellow, Multimodal Modeling||https://job-boards.greenhouse.io/biohub/jobs/8056433",
+          "company": "Chan Zuckerberg Biohub",
+          "position": "Postdoctoral Fellow, Multimodal Modeling",
+          "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8056433",
+          "postedAt": "2026-12-06T15:00:27.292Z",
+          "date": "2026-12-06"
         }
       ],
       "cycleResetAt": null
