@@ -31,9 +31,10 @@
         "insitro||Lead/ Senior Machine Learning Scientist, Integrative Phenotyping||https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155",
         "Schrödinger||Machine Learning Force Field Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/7776872003",
         "Schrödinger||Force Field Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/7786803003",
-        "Recursion Pharmaceuticals||Director, Biostatistics||https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905"
+        "Recursion Pharmaceuticals||Director, Biostatistics||https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905",
+        "Twist Bioscience||Bioinformatics Application Scientist, NGS - AMER||https://job-boards.greenhouse.io/twistbioscience/jobs/8282217"
       ],
-      "lastPostedDate": "2026-12-06",
+      "lastPostedDate": "2026-12-07",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -387,6 +388,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905",
           "postedAt": "2026-12-06T15:00:25.840Z",
           "date": "2026-12-06"
+        },
+        {
+          "key": "Twist Bioscience||Bioinformatics Application Scientist, NGS - AMER||https://job-boards.greenhouse.io/twistbioscience/jobs/8282217",
+          "company": "Twist Bioscience",
+          "position": "Bioinformatics Application Scientist, NGS - AMER",
+          "applyUrl": "https://job-boards.greenhouse.io/twistbioscience/jobs/8282217",
+          "postedAt": "2026-12-07T15:00:29.407Z",
+          "date": "2026-12-07"
         }
       ],
       "cycleResetAt": null
@@ -423,9 +432,10 @@
         "Flagship Pioneering||(Senior) Scientist, Translational Biology||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8861950002?gh_jid=8861950002",
         "Generate:Biomedicines||Senior Director, Medical Monitor (Respiratory indications)||https://generatebiomedicines.com/open-positions?gh_jid=4711075006",
         "Sail Biomedicines||Senior Scientist I, Computational Biology||https://job-boards.greenhouse.io/sendabiosciences/jobs/8924054002",
-        "Sail Biomedicines||Senior Scientist I, Analytical Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8770523002"
+        "Sail Biomedicines||Senior Scientist I, Analytical Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8770523002",
+        "Strand Therapeutics||Principal Associate Scientist, Analytical Development & Operations||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6226651004"
       ],
-      "lastPostedDate": "2026-12-06",
+      "lastPostedDate": "2026-12-07",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -779,6 +789,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/sendabiosciences/jobs/8770523002",
           "postedAt": "2026-12-06T15:00:26.028Z",
           "date": "2026-12-06"
+        },
+        {
+          "key": "Strand Therapeutics||Principal Associate Scientist, Analytical Development & Operations||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6226651004",
+          "company": "Strand Therapeutics",
+          "position": "Principal Associate Scientist, Analytical Development & Operations",
+          "applyUrl": "https://job-boards.greenhouse.io/strandtherapeutics/jobs/6226651004",
+          "postedAt": "2026-12-07T15:00:29.806Z",
+          "date": "2026-12-07"
         }
       ],
       "cycleResetAt": null
@@ -816,9 +834,10 @@
         "Natera||Associate Director of Bioinformatics (Oncology Algorithms)||https://job-boards.greenhouse.io/natera/jobs/6268558004",
         "Natera||Manager of Bioinformatics (Oncology Product Development)||https://job-boards.greenhouse.io/natera/jobs/6229298004",
         "Revolution Medicines||Director, External Scientific Society Engagement||https://www.revmed.com/careers-list/?gh_jid=7822533003",
-        "Eikon Therapeutics||Senior Manager, Clinical Scientist||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007"
+        "Eikon Therapeutics||Senior Manager, Clinical Scientist||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007",
+        "BridgeBio Pharma||Director/Sr. Director Clinical Pharmacology||https://job-boards.greenhouse.io/bridgebio/jobs/5114795007"
       ],
-      "lastPostedDate": "2026-12-06",
+      "lastPostedDate": "2026-12-07",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1172,6 +1191,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007",
           "postedAt": "2026-12-06T15:00:26.229Z",
           "date": "2026-12-06"
+        },
+        {
+          "key": "BridgeBio Pharma||Director/Sr. Director Clinical Pharmacology||https://job-boards.greenhouse.io/bridgebio/jobs/5114795007",
+          "company": "BridgeBio Pharma",
+          "position": "Director/Sr. Director Clinical Pharmacology",
+          "applyUrl": "https://job-boards.greenhouse.io/bridgebio/jobs/5114795007",
+          "postedAt": "2026-12-07T15:00:30.217Z",
+          "date": "2026-12-07"
         }
       ],
       "cycleResetAt": null
@@ -1208,9 +1235,10 @@
         "Benchling||Product Manager, Study Lifecycle||https://jobs.ashbyhq.com/benchling/33c6c504-9ca4-4cae-8ebc-cfc55127b2bf",
         "Chai Discovery||Scientist, Protein Design||https://jobs.ashbyhq.com/chaidiscovery/9cc94a28-cac9-48a4-a44c-685a870b6288",
         "LatchBio||AI Biologist - Medical Countermeasures||https://jobs.ashbyhq.com/LatchBio/b7a5fe69-ee66-4748-bf35-06a85438434e",
-        "Biograph||Business Development Lead||https://jobs.ashbyhq.com/biograph/559bf656-fab9-4f19-84bd-e2b32fb155b2"
+        "Biograph||Business Development Lead||https://jobs.ashbyhq.com/biograph/559bf656-fab9-4f19-84bd-e2b32fb155b2",
+        "NewLimit||Principal/Senior Scientist, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/5979490004"
       ],
-      "lastPostedDate": "2026-12-06",
+      "lastPostedDate": "2026-12-07",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1564,6 +1592,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/biograph/559bf656-fab9-4f19-84bd-e2b32fb155b2",
           "postedAt": "2026-12-06T15:00:26.646Z",
           "date": "2026-12-06"
+        },
+        {
+          "key": "NewLimit||Principal/Senior Scientist, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/5979490004",
+          "company": "NewLimit",
+          "position": "Principal/Senior Scientist, mRNA Engineering",
+          "applyUrl": "https://job-boards.greenhouse.io/newlimit/jobs/5979490004",
+          "postedAt": "2026-12-07T15:00:30.590Z",
+          "date": "2026-12-07"
         }
       ],
       "cycleResetAt": null
@@ -1611,9 +1647,11 @@
         "Calico Life Sciences||Intern, Vascular Cell Biology (BS)||https://www.calicolabs.com/careers/?gh_jid=8967933002",
         "Chan Zuckerberg Biohub||Post-Doctoral Fellow, High-Throughput Functional Genomics||https://job-boards.greenhouse.io/biohub/jobs/8393790",
         "insitro||Associate Scientist III, Cardiac Modeling||https://jobs.ashbyhq.com/insitro/f036efe2-1edf-4452-bad0-113eb584184c",
-        "Chan Zuckerberg Biohub||Postdoctoral Fellow, Multimodal Modeling||https://job-boards.greenhouse.io/biohub/jobs/8056433"
+        "Chan Zuckerberg Biohub||Postdoctoral Fellow, Multimodal Modeling||https://job-boards.greenhouse.io/biohub/jobs/8056433",
+        "Arc Institute||Director, Machine Learning, Virtual Cell Initiative||https://job-boards.greenhouse.io/arcinstitute/jobs/5982590004",
+        "PathAI||Staff Biomedical Data Manager||https://www.pathai.com/careers/8909308002?gh_jid=8909308002"
       ],
-      "lastPostedDate": "2026-12-06",
+      "lastPostedDate": "2026-12-07",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -2199,6 +2237,22 @@
           "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8056433",
           "postedAt": "2026-12-06T15:00:27.292Z",
           "date": "2026-12-06"
+        },
+        {
+          "key": "Arc Institute||Director, Machine Learning, Virtual Cell Initiative||https://job-boards.greenhouse.io/arcinstitute/jobs/5982590004",
+          "company": "Arc Institute",
+          "position": "Director, Machine Learning, Virtual Cell Initiative",
+          "applyUrl": "https://job-boards.greenhouse.io/arcinstitute/jobs/5982590004",
+          "postedAt": "2026-12-07T15:00:31.304Z",
+          "date": "2026-12-07"
+        },
+        {
+          "key": "PathAI||Staff Biomedical Data Manager||https://www.pathai.com/careers/8909308002?gh_jid=8909308002",
+          "company": "PathAI",
+          "position": "Staff Biomedical Data Manager",
+          "applyUrl": "https://www.pathai.com/careers/8909308002?gh_jid=8909308002",
+          "postedAt": "2026-12-07T15:00:32.722Z",
+          "date": "2026-12-07"
         }
       ],
       "cycleResetAt": null
