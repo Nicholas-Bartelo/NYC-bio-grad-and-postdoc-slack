@@ -32,9 +32,10 @@
         "Schrödinger||Machine Learning Force Field Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/7776872003",
         "Schrödinger||Force Field Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/7786803003",
         "Recursion Pharmaceuticals||Director, Biostatistics||https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905",
-        "Twist Bioscience||Bioinformatics Application Scientist, NGS - AMER||https://job-boards.greenhouse.io/twistbioscience/jobs/8282217"
+        "Twist Bioscience||Bioinformatics Application Scientist, NGS - AMER||https://job-boards.greenhouse.io/twistbioscience/jobs/8282217",
+        "Schrödinger||Computational Chemist, Target Druggability and Structure-Based Design||https://job-boards.greenhouse.io/schrdinger/jobs/8045314003"
       ],
-      "lastPostedDate": "2026-12-07",
+      "lastPostedDate": "2026-12-08",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -396,6 +397,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/twistbioscience/jobs/8282217",
           "postedAt": "2026-12-07T15:00:29.407Z",
           "date": "2026-12-07"
+        },
+        {
+          "key": "Schrödinger||Computational Chemist, Target Druggability and Structure-Based Design||https://job-boards.greenhouse.io/schrdinger/jobs/8045314003",
+          "company": "Schrödinger",
+          "position": "Computational Chemist, Target Druggability and Structure-Based Design",
+          "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/8045314003",
+          "postedAt": "2026-12-08T15:00:26.719Z",
+          "date": "2026-12-08"
         }
       ],
       "cycleResetAt": null
@@ -433,9 +442,10 @@
         "Generate:Biomedicines||Senior Director, Medical Monitor (Respiratory indications)||https://generatebiomedicines.com/open-positions?gh_jid=4711075006",
         "Sail Biomedicines||Senior Scientist I, Computational Biology||https://job-boards.greenhouse.io/sendabiosciences/jobs/8924054002",
         "Sail Biomedicines||Senior Scientist I, Analytical Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8770523002",
-        "Strand Therapeutics||Principal Associate Scientist, Analytical Development & Operations||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6226651004"
+        "Strand Therapeutics||Principal Associate Scientist, Analytical Development & Operations||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6226651004",
+        "Flagship Pioneering||Research Associate I/II, Cryo-EM||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002"
       ],
-      "lastPostedDate": "2026-12-07",
+      "lastPostedDate": "2026-12-08",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -797,6 +807,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/strandtherapeutics/jobs/6226651004",
           "postedAt": "2026-12-07T15:00:29.806Z",
           "date": "2026-12-07"
+        },
+        {
+          "key": "Flagship Pioneering||Research Associate I/II, Cryo-EM||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002",
+          "company": "Flagship Pioneering",
+          "position": "Research Associate I/II, Cryo-EM",
+          "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002",
+          "postedAt": "2026-12-08T15:00:27.967Z",
+          "date": "2026-12-08"
         }
       ],
       "cycleResetAt": null
@@ -835,9 +853,10 @@
         "Natera||Manager of Bioinformatics (Oncology Product Development)||https://job-boards.greenhouse.io/natera/jobs/6229298004",
         "Revolution Medicines||Director, External Scientific Society Engagement||https://www.revmed.com/careers-list/?gh_jid=7822533003",
         "Eikon Therapeutics||Senior Manager, Clinical Scientist||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007",
-        "BridgeBio Pharma||Director/Sr. Director Clinical Pharmacology||https://job-boards.greenhouse.io/bridgebio/jobs/5114795007"
+        "BridgeBio Pharma||Director/Sr. Director Clinical Pharmacology||https://job-boards.greenhouse.io/bridgebio/jobs/5114795007",
+        "Arvinas||Senior Director of Large & Small Molecules & Biologics||https://job-boards.greenhouse.io/arvinas/jobs/8207357003"
       ],
-      "lastPostedDate": "2026-12-07",
+      "lastPostedDate": "2026-12-08",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1199,6 +1218,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/bridgebio/jobs/5114795007",
           "postedAt": "2026-12-07T15:00:30.217Z",
           "date": "2026-12-07"
+        },
+        {
+          "key": "Arvinas||Senior Director of Large & Small Molecules & Biologics||https://job-boards.greenhouse.io/arvinas/jobs/8207357003",
+          "company": "Arvinas",
+          "position": "Senior Director of Large & Small Molecules & Biologics",
+          "applyUrl": "https://job-boards.greenhouse.io/arvinas/jobs/8207357003",
+          "postedAt": "2026-12-08T15:00:28.469Z",
+          "date": "2026-12-08"
         }
       ],
       "cycleResetAt": null
@@ -1236,9 +1263,10 @@
         "Chai Discovery||Scientist, Protein Design||https://jobs.ashbyhq.com/chaidiscovery/9cc94a28-cac9-48a4-a44c-685a870b6288",
         "LatchBio||AI Biologist - Medical Countermeasures||https://jobs.ashbyhq.com/LatchBio/b7a5fe69-ee66-4748-bf35-06a85438434e",
         "Biograph||Business Development Lead||https://jobs.ashbyhq.com/biograph/559bf656-fab9-4f19-84bd-e2b32fb155b2",
-        "NewLimit||Principal/Senior Scientist, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/5979490004"
+        "NewLimit||Principal/Senior Scientist, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/5979490004",
+        "LatchBio||AI Biologist - Neuroscience||https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c"
       ],
-      "lastPostedDate": "2026-12-07",
+      "lastPostedDate": "2026-12-08",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1600,6 +1628,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/newlimit/jobs/5979490004",
           "postedAt": "2026-12-07T15:00:30.590Z",
           "date": "2026-12-07"
+        },
+        {
+          "key": "LatchBio||AI Biologist - Neuroscience||https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
+          "company": "LatchBio",
+          "position": "AI Biologist - Neuroscience",
+          "applyUrl": "https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
+          "postedAt": "2026-12-08T15:00:29.125Z",
+          "date": "2026-12-08"
         }
       ],
       "cycleResetAt": null
@@ -1649,9 +1685,11 @@
         "insitro||Associate Scientist III, Cardiac Modeling||https://jobs.ashbyhq.com/insitro/f036efe2-1edf-4452-bad0-113eb584184c",
         "Chan Zuckerberg Biohub||Postdoctoral Fellow, Multimodal Modeling||https://job-boards.greenhouse.io/biohub/jobs/8056433",
         "Arc Institute||Director, Machine Learning, Virtual Cell Initiative||https://job-boards.greenhouse.io/arcinstitute/jobs/5982590004",
-        "PathAI||Staff Biomedical Data Manager||https://www.pathai.com/careers/8909308002?gh_jid=8909308002"
+        "PathAI||Staff Biomedical Data Manager||https://www.pathai.com/careers/8909308002?gh_jid=8909308002",
+        "Arc Institute||Senior Research Associate, Cell Line Screening (Fixed-Term Contract)||https://job-boards.greenhouse.io/arcinstitute/jobs/6276544004",
+        "Calico Life Sciences||Senior/Principal Associate Scientist, Mammalian Physiology||https://www.calicolabs.com/careers/?gh_jid=8904255002"
       ],
-      "lastPostedDate": "2026-12-07",
+      "lastPostedDate": "2026-12-08",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -2253,6 +2291,22 @@
           "applyUrl": "https://www.pathai.com/careers/8909308002?gh_jid=8909308002",
           "postedAt": "2026-12-07T15:00:32.722Z",
           "date": "2026-12-07"
+        },
+        {
+          "key": "Arc Institute||Senior Research Associate, Cell Line Screening (Fixed-Term Contract)||https://job-boards.greenhouse.io/arcinstitute/jobs/6276544004",
+          "company": "Arc Institute",
+          "position": "Senior Research Associate, Cell Line Screening (Fixed-Term Contract)",
+          "applyUrl": "https://job-boards.greenhouse.io/arcinstitute/jobs/6276544004",
+          "postedAt": "2026-12-08T15:00:29.643Z",
+          "date": "2026-12-08"
+        },
+        {
+          "key": "Calico Life Sciences||Senior/Principal Associate Scientist, Mammalian Physiology||https://www.calicolabs.com/careers/?gh_jid=8904255002",
+          "company": "Calico Life Sciences",
+          "position": "Senior/Principal Associate Scientist, Mammalian Physiology",
+          "applyUrl": "https://www.calicolabs.com/careers/?gh_jid=8904255002",
+          "postedAt": "2026-12-08T15:00:30.219Z",
+          "date": "2026-12-08"
         }
       ],
       "cycleResetAt": null
