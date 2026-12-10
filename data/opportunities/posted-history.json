@@ -34,9 +34,10 @@
         "Recursion Pharmaceuticals||Director, Biostatistics||https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905",
         "Twist Bioscience||Bioinformatics Application Scientist, NGS - AMER||https://job-boards.greenhouse.io/twistbioscience/jobs/8282217",
         "Schrödinger||Computational Chemist, Target Druggability and Structure-Based Design||https://job-boards.greenhouse.io/schrdinger/jobs/8045314003",
-        "Beam Therapeutics||Senior Scientist II, Clinical Bioanalytics & Biomarkers||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8960120002"
+        "Beam Therapeutics||Senior Scientist II, Clinical Bioanalytics & Biomarkers||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8960120002",
+        "Chan Zuckerberg Biohub||R&D Engineer II||https://job-boards.greenhouse.io/biohub/jobs/8221730"
       ],
-      "lastPostedDate": "2026-12-09",
+      "lastPostedDate": "2026-12-10",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -414,6 +415,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/beamtherapeutics/jobs/8960120002",
           "postedAt": "2026-12-09T15:00:35.020Z",
           "date": "2026-12-09"
+        },
+        {
+          "key": "Chan Zuckerberg Biohub||R&D Engineer II||https://job-boards.greenhouse.io/biohub/jobs/8221730",
+          "company": "Chan Zuckerberg Biohub",
+          "position": "R&D Engineer II",
+          "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8221730",
+          "postedAt": "2026-12-10T15:00:30.961Z",
+          "date": "2026-12-10"
         }
       ],
       "cycleResetAt": null
@@ -453,9 +462,10 @@
         "Sail Biomedicines||Senior Scientist I, Analytical Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8770523002",
         "Strand Therapeutics||Principal Associate Scientist, Analytical Development & Operations||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6226651004",
         "Flagship Pioneering||Research Associate I/II, Cryo-EM||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002",
-        "Strand Therapeutics||Senior Scientist, Protein Sciences||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6220335004"
+        "Strand Therapeutics||Senior Scientist, Protein Sciences||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6220335004",
+        "Cellarity||Director, Pharmacology||https://job-boards.greenhouse.io/cellarity/jobs/8742188002"
       ],
-      "lastPostedDate": "2026-12-09",
+      "lastPostedDate": "2026-12-10",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -833,6 +843,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/strandtherapeutics/jobs/6220335004",
           "postedAt": "2026-12-09T15:00:35.386Z",
           "date": "2026-12-09"
+        },
+        {
+          "key": "Cellarity||Director, Pharmacology||https://job-boards.greenhouse.io/cellarity/jobs/8742188002",
+          "company": "Cellarity",
+          "position": "Director, Pharmacology",
+          "applyUrl": "https://job-boards.greenhouse.io/cellarity/jobs/8742188002",
+          "postedAt": "2026-12-10T15:00:31.433Z",
+          "date": "2026-12-10"
         }
       ],
       "cycleResetAt": null
@@ -873,9 +891,10 @@
         "Eikon Therapeutics||Senior Manager, Clinical Scientist||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007",
         "BridgeBio Pharma||Director/Sr. Director Clinical Pharmacology||https://job-boards.greenhouse.io/bridgebio/jobs/5114795007",
         "Arvinas||Senior Director of Large & Small Molecules & Biologics||https://job-boards.greenhouse.io/arvinas/jobs/8207357003",
-        "Kymera Therapeutics||Associate Director or Director, Clinical Scientist||https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=7979935003#open-positions"
+        "Kymera Therapeutics||Associate Director or Director, Clinical Scientist||https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=7979935003#open-positions",
+        "Dyne Therapeutics||Senior Research Associate, Histology & Microscopy||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004"
       ],
-      "lastPostedDate": "2026-12-09",
+      "lastPostedDate": "2026-12-10",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1253,6 +1272,14 @@
           "applyUrl": "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=7979935003#open-positions",
           "postedAt": "2026-12-09T15:00:35.751Z",
           "date": "2026-12-09"
+        },
+        {
+          "key": "Dyne Therapeutics||Senior Research Associate, Histology & Microscopy||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004",
+          "company": "Dyne Therapeutics",
+          "position": "Senior Research Associate, Histology & Microscopy",
+          "applyUrl": "https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004",
+          "postedAt": "2026-12-10T15:00:31.843Z",
+          "date": "2026-12-10"
         }
       ],
       "cycleResetAt": null
@@ -1292,9 +1319,10 @@
         "Biograph||Business Development Lead||https://jobs.ashbyhq.com/biograph/559bf656-fab9-4f19-84bd-e2b32fb155b2",
         "NewLimit||Principal/Senior Scientist, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/5979490004",
         "LatchBio||AI Biologist - Neuroscience||https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
-        "LatchBio||AI Biologist - Aging & Longevity||https://jobs.ashbyhq.com/LatchBio/ed615702-246d-4738-aa0c-36fc8e3375d1"
+        "LatchBio||AI Biologist - Aging & Longevity||https://jobs.ashbyhq.com/LatchBio/ed615702-246d-4738-aa0c-36fc8e3375d1",
+        "Benchling||Solution Consultant - R&D||https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d"
       ],
-      "lastPostedDate": "2026-12-09",
+      "lastPostedDate": "2026-12-10",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1672,6 +1700,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/LatchBio/ed615702-246d-4738-aa0c-36fc8e3375d1",
           "postedAt": "2026-12-09T15:00:36.105Z",
           "date": "2026-12-09"
+        },
+        {
+          "key": "Benchling||Solution Consultant - R&D||https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d",
+          "company": "Benchling",
+          "position": "Solution Consultant - R&D",
+          "applyUrl": "https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d",
+          "postedAt": "2026-12-10T15:00:33.021Z",
+          "date": "2026-12-10"
         }
       ],
       "cycleResetAt": null
@@ -1725,9 +1761,11 @@
         "Arc Institute||Senior Research Associate, Cell Line Screening (Fixed-Term Contract)||https://job-boards.greenhouse.io/arcinstitute/jobs/6276544004",
         "Calico Life Sciences||Senior/Principal Associate Scientist, Mammalian Physiology||https://www.calicolabs.com/careers/?gh_jid=8904255002",
         "Owkin||Research Scientist – Foundation Models and Multimodal AI||https://jobs.ashbyhq.com/owkin/9de3763d-8987-47dc-988d-1fa6a82d52a2",
-        "LatchBio||AI Biologist - Human Physiology||https://jobs.ashbyhq.com/LatchBio/c5acb583-8dc6-4010-9b08-23e8f14b24fd"
+        "LatchBio||AI Biologist - Human Physiology||https://jobs.ashbyhq.com/LatchBio/c5acb583-8dc6-4010-9b08-23e8f14b24fd",
+        "Noetik||Histology Manager||https://job-boards.greenhouse.io/noetik/jobs/4409241009",
+        "Calico Life Sciences||Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)||https://www.calicolabs.com/careers/?gh_jid=8967959002"
       ],
-      "lastPostedDate": "2026-12-09",
+      "lastPostedDate": "2026-12-10",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -2361,6 +2399,22 @@
           "applyUrl": "https://jobs.ashbyhq.com/LatchBio/c5acb583-8dc6-4010-9b08-23e8f14b24fd",
           "postedAt": "2026-12-09T15:00:36.994Z",
           "date": "2026-12-09"
+        },
+        {
+          "key": "Noetik||Histology Manager||https://job-boards.greenhouse.io/noetik/jobs/4409241009",
+          "company": "Noetik",
+          "position": "Histology Manager",
+          "applyUrl": "https://job-boards.greenhouse.io/noetik/jobs/4409241009",
+          "postedAt": "2026-12-10T15:00:33.516Z",
+          "date": "2026-12-10"
+        },
+        {
+          "key": "Calico Life Sciences||Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)||https://www.calicolabs.com/careers/?gh_jid=8967959002",
+          "company": "Calico Life Sciences",
+          "position": "Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)",
+          "applyUrl": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
+          "postedAt": "2026-12-10T15:00:34.465Z",
+          "date": "2026-12-10"
         }
       ],
       "cycleResetAt": null
