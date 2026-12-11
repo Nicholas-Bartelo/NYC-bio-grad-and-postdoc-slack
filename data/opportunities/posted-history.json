@@ -35,9 +35,10 @@
         "Twist Bioscience||Bioinformatics Application Scientist, NGS - AMER||https://job-boards.greenhouse.io/twistbioscience/jobs/8282217",
         "Schrödinger||Computational Chemist, Target Druggability and Structure-Based Design||https://job-boards.greenhouse.io/schrdinger/jobs/8045314003",
         "Beam Therapeutics||Senior Scientist II, Clinical Bioanalytics & Biomarkers||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8960120002",
-        "Chan Zuckerberg Biohub||R&D Engineer II||https://job-boards.greenhouse.io/biohub/jobs/8221730"
+        "Chan Zuckerberg Biohub||R&D Engineer II||https://job-boards.greenhouse.io/biohub/jobs/8221730",
+        "Beam Therapeutics||Senior Manager/Associate Director, Biostatistics||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8621019002"
       ],
-      "lastPostedDate": "2026-12-10",
+      "lastPostedDate": "2026-12-11",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -423,6 +424,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8221730",
           "postedAt": "2026-12-10T15:00:30.961Z",
           "date": "2026-12-10"
+        },
+        {
+          "key": "Beam Therapeutics||Senior Manager/Associate Director, Biostatistics||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8621019002",
+          "company": "Beam Therapeutics",
+          "position": "Senior Manager/Associate Director, Biostatistics",
+          "applyUrl": "https://job-boards.greenhouse.io/beamtherapeutics/jobs/8621019002",
+          "postedAt": "2026-12-11T15:00:31.713Z",
+          "date": "2026-12-11"
         }
       ],
       "cycleResetAt": null
@@ -463,9 +472,10 @@
         "Strand Therapeutics||Principal Associate Scientist, Analytical Development & Operations||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6226651004",
         "Flagship Pioneering||Research Associate I/II, Cryo-EM||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002",
         "Strand Therapeutics||Senior Scientist, Protein Sciences||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6220335004",
-        "Cellarity||Director, Pharmacology||https://job-boards.greenhouse.io/cellarity/jobs/8742188002"
+        "Cellarity||Director, Pharmacology||https://job-boards.greenhouse.io/cellarity/jobs/8742188002",
+        "Strand Therapeutics||Senior Scientist, RNA Process Sciences and Innovation||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6018581004"
       ],
-      "lastPostedDate": "2026-12-10",
+      "lastPostedDate": "2026-12-11",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -851,6 +861,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/cellarity/jobs/8742188002",
           "postedAt": "2026-12-10T15:00:31.433Z",
           "date": "2026-12-10"
+        },
+        {
+          "key": "Strand Therapeutics||Senior Scientist, RNA Process Sciences and Innovation||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6018581004",
+          "company": "Strand Therapeutics",
+          "position": "Senior Scientist, RNA Process Sciences and Innovation",
+          "applyUrl": "https://job-boards.greenhouse.io/strandtherapeutics/jobs/6018581004",
+          "postedAt": "2026-12-11T15:00:32.196Z",
+          "date": "2026-12-11"
         }
       ],
       "cycleResetAt": null
@@ -892,9 +910,10 @@
         "BridgeBio Pharma||Director/Sr. Director Clinical Pharmacology||https://job-boards.greenhouse.io/bridgebio/jobs/5114795007",
         "Arvinas||Senior Director of Large & Small Molecules & Biologics||https://job-boards.greenhouse.io/arvinas/jobs/8207357003",
         "Kymera Therapeutics||Associate Director or Director, Clinical Scientist||https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=7979935003#open-positions",
-        "Dyne Therapeutics||Senior Research Associate, Histology & Microscopy||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004"
+        "Dyne Therapeutics||Senior Research Associate, Histology & Microscopy||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004",
+        "Arvinas||Medicinal Chemistry Project Leader||https://job-boards.greenhouse.io/arvinas/jobs/8011985003"
       ],
-      "lastPostedDate": "2026-12-10",
+      "lastPostedDate": "2026-12-11",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1280,6 +1299,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004",
           "postedAt": "2026-12-10T15:00:31.843Z",
           "date": "2026-12-10"
+        },
+        {
+          "key": "Arvinas||Medicinal Chemistry Project Leader||https://job-boards.greenhouse.io/arvinas/jobs/8011985003",
+          "company": "Arvinas",
+          "position": "Medicinal Chemistry Project Leader",
+          "applyUrl": "https://job-boards.greenhouse.io/arvinas/jobs/8011985003",
+          "postedAt": "2026-12-11T15:00:32.524Z",
+          "date": "2026-12-11"
         }
       ],
       "cycleResetAt": null
@@ -1320,9 +1347,10 @@
         "NewLimit||Principal/Senior Scientist, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/5979490004",
         "LatchBio||AI Biologist - Neuroscience||https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
         "LatchBio||AI Biologist - Aging & Longevity||https://jobs.ashbyhq.com/LatchBio/ed615702-246d-4738-aa0c-36fc8e3375d1",
-        "Benchling||Solution Consultant - R&D||https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d"
+        "Benchling||Solution Consultant - R&D||https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d",
+        "Chai Discovery||Research Scientist, Applied Research||https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9"
       ],
-      "lastPostedDate": "2026-12-10",
+      "lastPostedDate": "2026-12-11",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1708,6 +1736,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d",
           "postedAt": "2026-12-10T15:00:33.021Z",
           "date": "2026-12-10"
+        },
+        {
+          "key": "Chai Discovery||Research Scientist, Applied Research||https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9",
+          "company": "Chai Discovery",
+          "position": "Research Scientist, Applied Research",
+          "applyUrl": "https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9",
+          "postedAt": "2026-12-11T15:00:33.583Z",
+          "date": "2026-12-11"
         }
       ],
       "cycleResetAt": null
@@ -1763,9 +1799,11 @@
         "Owkin||Research Scientist – Foundation Models and Multimodal AI||https://jobs.ashbyhq.com/owkin/9de3763d-8987-47dc-988d-1fa6a82d52a2",
         "LatchBio||AI Biologist - Human Physiology||https://jobs.ashbyhq.com/LatchBio/c5acb583-8dc6-4010-9b08-23e8f14b24fd",
         "Noetik||Histology Manager||https://job-boards.greenhouse.io/noetik/jobs/4409241009",
-        "Calico Life Sciences||Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)||https://www.calicolabs.com/careers/?gh_jid=8967959002"
+        "Calico Life Sciences||Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)||https://www.calicolabs.com/careers/?gh_jid=8967959002",
+        "Natera||Associate Director of Bioinformatics (Oncology Algorithms)||https://job-boards.greenhouse.io/natera/jobs/6268558004",
+        "insitro||Lead/ Senior Machine Learning Scientist, Integrative Phenotyping||https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155"
       ],
-      "lastPostedDate": "2026-12-10",
+      "lastPostedDate": "2026-12-11",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -2415,6 +2453,22 @@
           "applyUrl": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
           "postedAt": "2026-12-10T15:00:34.465Z",
           "date": "2026-12-10"
+        },
+        {
+          "key": "Natera||Associate Director of Bioinformatics (Oncology Algorithms)||https://job-boards.greenhouse.io/natera/jobs/6268558004",
+          "company": "Natera",
+          "position": "Associate Director of Bioinformatics (Oncology Algorithms)",
+          "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6268558004",
+          "postedAt": "2026-12-11T15:00:34.721Z",
+          "date": "2026-12-11"
+        },
+        {
+          "key": "insitro||Lead/ Senior Machine Learning Scientist, Integrative Phenotyping||https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155",
+          "company": "insitro",
+          "position": "Lead/ Senior Machine Learning Scientist, Integrative Phenotyping",
+          "applyUrl": "https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155",
+          "postedAt": "2026-12-11T15:00:35.013Z",
+          "date": "2026-12-11"
         }
       ],
       "cycleResetAt": null
