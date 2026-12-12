@@ -36,9 +36,10 @@
         "Schrödinger||Computational Chemist, Target Druggability and Structure-Based Design||https://job-boards.greenhouse.io/schrdinger/jobs/8045314003",
         "Beam Therapeutics||Senior Scientist II, Clinical Bioanalytics & Biomarkers||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8960120002",
         "Chan Zuckerberg Biohub||R&D Engineer II||https://job-boards.greenhouse.io/biohub/jobs/8221730",
-        "Beam Therapeutics||Senior Manager/Associate Director, Biostatistics||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8621019002"
+        "Beam Therapeutics||Senior Manager/Associate Director, Biostatistics||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8621019002",
+        "Formation Bio||Data Scientist, Medical Imaging (Open Level)||https://jobs.ashbyhq.com/formationbio/678f566f-9527-4405-95ed-e31f840b027e"
       ],
-      "lastPostedDate": "2026-12-11",
+      "lastPostedDate": "2026-12-12",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -432,6 +433,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/beamtherapeutics/jobs/8621019002",
           "postedAt": "2026-12-11T15:00:31.713Z",
           "date": "2026-12-11"
+        },
+        {
+          "key": "Formation Bio||Data Scientist, Medical Imaging (Open Level)||https://jobs.ashbyhq.com/formationbio/678f566f-9527-4405-95ed-e31f840b027e",
+          "company": "Formation Bio",
+          "position": "Data Scientist, Medical Imaging (Open Level)",
+          "applyUrl": "https://jobs.ashbyhq.com/formationbio/678f566f-9527-4405-95ed-e31f840b027e",
+          "postedAt": "2026-12-12T15:00:24.923Z",
+          "date": "2026-12-12"
         }
       ],
       "cycleResetAt": null
@@ -473,9 +482,10 @@
         "Flagship Pioneering||Research Associate I/II, Cryo-EM||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002",
         "Strand Therapeutics||Senior Scientist, Protein Sciences||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6220335004",
         "Cellarity||Director, Pharmacology||https://job-boards.greenhouse.io/cellarity/jobs/8742188002",
-        "Strand Therapeutics||Senior Scientist, RNA Process Sciences and Innovation||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6018581004"
+        "Strand Therapeutics||Senior Scientist, RNA Process Sciences and Innovation||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6018581004",
+        "Sail Biomedicines||Scientist, Platform RNA Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8742244002"
       ],
-      "lastPostedDate": "2026-12-11",
+      "lastPostedDate": "2026-12-12",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -869,6 +879,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/strandtherapeutics/jobs/6018581004",
           "postedAt": "2026-12-11T15:00:32.196Z",
           "date": "2026-12-11"
+        },
+        {
+          "key": "Sail Biomedicines||Scientist, Platform RNA Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8742244002",
+          "company": "Sail Biomedicines",
+          "position": "Scientist, Platform RNA Sciences",
+          "applyUrl": "https://job-boards.greenhouse.io/sendabiosciences/jobs/8742244002",
+          "postedAt": "2026-12-12T15:00:25.247Z",
+          "date": "2026-12-12"
         }
       ],
       "cycleResetAt": null
@@ -911,9 +929,10 @@
         "Arvinas||Senior Director of Large & Small Molecules & Biologics||https://job-boards.greenhouse.io/arvinas/jobs/8207357003",
         "Kymera Therapeutics||Associate Director or Director, Clinical Scientist||https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=7979935003#open-positions",
         "Dyne Therapeutics||Senior Research Associate, Histology & Microscopy||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004",
-        "Arvinas||Medicinal Chemistry Project Leader||https://job-boards.greenhouse.io/arvinas/jobs/8011985003"
+        "Arvinas||Medicinal Chemistry Project Leader||https://job-boards.greenhouse.io/arvinas/jobs/8011985003",
+        "BridgeBio Pharma||Associate Director, Biostatistics & AI||https://job-boards.greenhouse.io/bridgebio/jobs/5136136007"
       ],
-      "lastPostedDate": "2026-12-11",
+      "lastPostedDate": "2026-12-12",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1307,6 +1326,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/arvinas/jobs/8011985003",
           "postedAt": "2026-12-11T15:00:32.524Z",
           "date": "2026-12-11"
+        },
+        {
+          "key": "BridgeBio Pharma||Associate Director, Biostatistics & AI||https://job-boards.greenhouse.io/bridgebio/jobs/5136136007",
+          "company": "BridgeBio Pharma",
+          "position": "Associate Director, Biostatistics & AI",
+          "applyUrl": "https://job-boards.greenhouse.io/bridgebio/jobs/5136136007",
+          "postedAt": "2026-12-12T15:00:25.536Z",
+          "date": "2026-12-12"
         }
       ],
       "cycleResetAt": null
@@ -1348,9 +1375,10 @@
         "LatchBio||AI Biologist - Neuroscience||https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
         "LatchBio||AI Biologist - Aging & Longevity||https://jobs.ashbyhq.com/LatchBio/ed615702-246d-4738-aa0c-36fc8e3375d1",
         "Benchling||Solution Consultant - R&D||https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d",
-        "Chai Discovery||Research Scientist, Applied Research||https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9"
+        "Chai Discovery||Research Scientist, Applied Research||https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9",
+        "Benchling||Product Manager, Platform||https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2"
       ],
-      "lastPostedDate": "2026-12-11",
+      "lastPostedDate": "2026-12-12",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1744,6 +1772,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9",
           "postedAt": "2026-12-11T15:00:33.583Z",
           "date": "2026-12-11"
+        },
+        {
+          "key": "Benchling||Product Manager, Platform||https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2",
+          "company": "Benchling",
+          "position": "Product Manager, Platform",
+          "applyUrl": "https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2",
+          "postedAt": "2026-12-12T15:00:26.141Z",
+          "date": "2026-12-12"
         }
       ],
       "cycleResetAt": null
@@ -1801,9 +1837,11 @@
         "Noetik||Histology Manager||https://job-boards.greenhouse.io/noetik/jobs/4409241009",
         "Calico Life Sciences||Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)||https://www.calicolabs.com/careers/?gh_jid=8967959002",
         "Natera||Associate Director of Bioinformatics (Oncology Algorithms)||https://job-boards.greenhouse.io/natera/jobs/6268558004",
-        "insitro||Lead/ Senior Machine Learning Scientist, Integrative Phenotyping||https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155"
+        "insitro||Lead/ Senior Machine Learning Scientist, Integrative Phenotyping||https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155",
+        "LatchBio||AI Biologist - Neuroscience||https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
+        "LatchBio||AI Biologist - Virology||https://jobs.ashbyhq.com/LatchBio/311da399-aebe-4cfd-a469-6943b5aef990"
       ],
-      "lastPostedDate": "2026-12-11",
+      "lastPostedDate": "2026-12-12",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -2469,6 +2507,22 @@
           "applyUrl": "https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155",
           "postedAt": "2026-12-11T15:00:35.013Z",
           "date": "2026-12-11"
+        },
+        {
+          "key": "LatchBio||AI Biologist - Neuroscience||https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
+          "company": "LatchBio",
+          "position": "AI Biologist - Neuroscience",
+          "applyUrl": "https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
+          "postedAt": "2026-12-12T15:00:26.722Z",
+          "date": "2026-12-12"
+        },
+        {
+          "key": "LatchBio||AI Biologist - Virology||https://jobs.ashbyhq.com/LatchBio/311da399-aebe-4cfd-a469-6943b5aef990",
+          "company": "LatchBio",
+          "position": "AI Biologist - Virology",
+          "applyUrl": "https://jobs.ashbyhq.com/LatchBio/311da399-aebe-4cfd-a469-6943b5aef990",
+          "postedAt": "2026-12-12T15:00:27.069Z",
+          "date": "2026-12-12"
         }
       ],
       "cycleResetAt": null
