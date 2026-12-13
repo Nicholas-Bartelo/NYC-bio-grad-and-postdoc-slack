@@ -37,9 +37,10 @@
         "Beam Therapeutics||Senior Scientist II, Clinical Bioanalytics & Biomarkers||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8960120002",
         "Chan Zuckerberg Biohub||R&D Engineer II||https://job-boards.greenhouse.io/biohub/jobs/8221730",
         "Beam Therapeutics||Senior Manager/Associate Director, Biostatistics||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8621019002",
-        "Formation Bio||Data Scientist, Medical Imaging (Open Level)||https://jobs.ashbyhq.com/formationbio/678f566f-9527-4405-95ed-e31f840b027e"
+        "Formation Bio||Data Scientist, Medical Imaging (Open Level)||https://jobs.ashbyhq.com/formationbio/678f566f-9527-4405-95ed-e31f840b027e",
+        "Chan Zuckerberg Biohub||AI Research Scientist Intern||https://job-boards.greenhouse.io/biohub/jobs/8400682"
       ],
-      "lastPostedDate": "2026-12-12",
+      "lastPostedDate": "2026-12-13",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -441,6 +442,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/formationbio/678f566f-9527-4405-95ed-e31f840b027e",
           "postedAt": "2026-12-12T15:00:24.923Z",
           "date": "2026-12-12"
+        },
+        {
+          "key": "Chan Zuckerberg Biohub||AI Research Scientist Intern||https://job-boards.greenhouse.io/biohub/jobs/8400682",
+          "company": "Chan Zuckerberg Biohub",
+          "position": "AI Research Scientist Intern",
+          "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
+          "postedAt": "2026-12-13T15:00:24.669Z",
+          "date": "2026-12-13"
         }
       ],
       "cycleResetAt": null
@@ -483,9 +492,10 @@
         "Strand Therapeutics||Senior Scientist, Protein Sciences||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6220335004",
         "Cellarity||Director, Pharmacology||https://job-boards.greenhouse.io/cellarity/jobs/8742188002",
         "Strand Therapeutics||Senior Scientist, RNA Process Sciences and Innovation||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6018581004",
-        "Sail Biomedicines||Scientist, Platform RNA Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8742244002"
+        "Sail Biomedicines||Scientist, Platform RNA Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8742244002",
+        "Flagship Pioneering||Scientist, In Vivo Pharmacology||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8920059002?gh_jid=8920059002"
       ],
-      "lastPostedDate": "2026-12-12",
+      "lastPostedDate": "2026-12-13",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -887,6 +897,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/sendabiosciences/jobs/8742244002",
           "postedAt": "2026-12-12T15:00:25.247Z",
           "date": "2026-12-12"
+        },
+        {
+          "key": "Flagship Pioneering||Scientist, In Vivo Pharmacology||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8920059002?gh_jid=8920059002",
+          "company": "Flagship Pioneering",
+          "position": "Scientist, In Vivo Pharmacology",
+          "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8920059002?gh_jid=8920059002",
+          "postedAt": "2026-12-13T15:00:24.932Z",
+          "date": "2026-12-13"
         }
       ],
       "cycleResetAt": null
@@ -930,9 +948,10 @@
         "Kymera Therapeutics||Associate Director or Director, Clinical Scientist||https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=7979935003#open-positions",
         "Dyne Therapeutics||Senior Research Associate, Histology & Microscopy||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004",
         "Arvinas||Medicinal Chemistry Project Leader||https://job-boards.greenhouse.io/arvinas/jobs/8011985003",
-        "BridgeBio Pharma||Associate Director, Biostatistics & AI||https://job-boards.greenhouse.io/bridgebio/jobs/5136136007"
+        "BridgeBio Pharma||Associate Director, Biostatistics & AI||https://job-boards.greenhouse.io/bridgebio/jobs/5136136007",
+        "Eikon Therapeutics||Senior Director, Clinical Research (Medical Director)||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5222801007"
       ],
-      "lastPostedDate": "2026-12-12",
+      "lastPostedDate": "2026-12-13",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1334,6 +1353,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/bridgebio/jobs/5136136007",
           "postedAt": "2026-12-12T15:00:25.536Z",
           "date": "2026-12-12"
+        },
+        {
+          "key": "Eikon Therapeutics||Senior Director, Clinical Research (Medical Director)||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5222801007",
+          "company": "Eikon Therapeutics",
+          "position": "Senior Director, Clinical Research (Medical Director)",
+          "applyUrl": "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5222801007",
+          "postedAt": "2026-12-13T15:00:25.159Z",
+          "date": "2026-12-13"
         }
       ],
       "cycleResetAt": null
@@ -1376,9 +1403,10 @@
         "LatchBio||AI Biologist - Aging & Longevity||https://jobs.ashbyhq.com/LatchBio/ed615702-246d-4738-aa0c-36fc8e3375d1",
         "Benchling||Solution Consultant - R&D||https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d",
         "Chai Discovery||Research Scientist, Applied Research||https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9",
-        "Benchling||Product Manager, Platform||https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2"
+        "Benchling||Product Manager, Platform||https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2",
+        "Absci||Associate Dir, Protein Sciences||https://jobs.ashbyhq.com/absci/b6d7f800-4459-4d77-8a71-b772f82410bf"
       ],
-      "lastPostedDate": "2026-12-12",
+      "lastPostedDate": "2026-12-13",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1780,6 +1808,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2",
           "postedAt": "2026-12-12T15:00:26.141Z",
           "date": "2026-12-12"
+        },
+        {
+          "key": "Absci||Associate Dir, Protein Sciences||https://jobs.ashbyhq.com/absci/b6d7f800-4459-4d77-8a71-b772f82410bf",
+          "company": "Absci",
+          "position": "Associate Dir, Protein Sciences",
+          "applyUrl": "https://jobs.ashbyhq.com/absci/b6d7f800-4459-4d77-8a71-b772f82410bf",
+          "postedAt": "2026-12-13T15:00:25.471Z",
+          "date": "2026-12-13"
         }
       ],
       "cycleResetAt": null
@@ -1839,9 +1875,11 @@
         "Natera||Associate Director of Bioinformatics (Oncology Algorithms)||https://job-boards.greenhouse.io/natera/jobs/6268558004",
         "insitro||Lead/ Senior Machine Learning Scientist, Integrative Phenotyping||https://jobs.ashbyhq.com/insitro/07f6a2ea-d889-4977-86ba-064637bdc155",
         "LatchBio||AI Biologist - Neuroscience||https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
-        "LatchBio||AI Biologist - Virology||https://jobs.ashbyhq.com/LatchBio/311da399-aebe-4cfd-a469-6943b5aef990"
+        "LatchBio||AI Biologist - Virology||https://jobs.ashbyhq.com/LatchBio/311da399-aebe-4cfd-a469-6943b5aef990",
+        "Noetik||Sr. Computational Scientist||https://job-boards.greenhouse.io/noetik/jobs/4512849009",
+        "Arc Institute||Machine Learning Research Scientist, Causal Inference & Discovery, Alzheimer's Disease Initiative||https://job-boards.greenhouse.io/arcinstitute/jobs/6282855004"
       ],
-      "lastPostedDate": "2026-12-12",
+      "lastPostedDate": "2026-12-13",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -2523,6 +2561,22 @@
           "applyUrl": "https://jobs.ashbyhq.com/LatchBio/311da399-aebe-4cfd-a469-6943b5aef990",
           "postedAt": "2026-12-12T15:00:27.069Z",
           "date": "2026-12-12"
+        },
+        {
+          "key": "Noetik||Sr. Computational Scientist||https://job-boards.greenhouse.io/noetik/jobs/4512849009",
+          "company": "Noetik",
+          "position": "Sr. Computational Scientist",
+          "applyUrl": "https://job-boards.greenhouse.io/noetik/jobs/4512849009",
+          "postedAt": "2026-12-13T15:00:26.080Z",
+          "date": "2026-12-13"
+        },
+        {
+          "key": "Arc Institute||Machine Learning Research Scientist, Causal Inference & Discovery, Alzheimer's Disease Initiative||https://job-boards.greenhouse.io/arcinstitute/jobs/6282855004",
+          "company": "Arc Institute",
+          "position": "Machine Learning Research Scientist, Causal Inference & Discovery, Alzheimer's Disease Initiative",
+          "applyUrl": "https://job-boards.greenhouse.io/arcinstitute/jobs/6282855004",
+          "postedAt": "2026-12-13T15:00:26.307Z",
+          "date": "2026-12-13"
         }
       ],
       "cycleResetAt": null
