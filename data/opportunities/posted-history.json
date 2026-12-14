@@ -38,9 +38,10 @@
         "Chan Zuckerberg Biohub||R&D Engineer II||https://job-boards.greenhouse.io/biohub/jobs/8221730",
         "Beam Therapeutics||Senior Manager/Associate Director, Biostatistics||https://job-boards.greenhouse.io/beamtherapeutics/jobs/8621019002",
         "Formation Bio||Data Scientist, Medical Imaging (Open Level)||https://jobs.ashbyhq.com/formationbio/678f566f-9527-4405-95ed-e31f840b027e",
-        "Chan Zuckerberg Biohub||AI Research Scientist Intern||https://job-boards.greenhouse.io/biohub/jobs/8400682"
+        "Chan Zuckerberg Biohub||AI Research Scientist Intern||https://job-boards.greenhouse.io/biohub/jobs/8400682",
+        "insitro||Senior Machine Learning Scientist, Imaging||https://jobs.ashbyhq.com/insitro/2cbd914b-7156-494d-8e15-772ed63d88d3"
       ],
-      "lastPostedDate": "2026-12-13",
+      "lastPostedDate": "2026-12-14",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -450,6 +451,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
           "postedAt": "2026-12-13T15:00:24.669Z",
           "date": "2026-12-13"
+        },
+        {
+          "key": "insitro||Senior Machine Learning Scientist, Imaging||https://jobs.ashbyhq.com/insitro/2cbd914b-7156-494d-8e15-772ed63d88d3",
+          "company": "insitro",
+          "position": "Senior Machine Learning Scientist, Imaging",
+          "applyUrl": "https://jobs.ashbyhq.com/insitro/2cbd914b-7156-494d-8e15-772ed63d88d3",
+          "postedAt": "2026-12-14T15:00:25.744Z",
+          "date": "2026-12-14"
         }
       ],
       "cycleResetAt": null
@@ -493,9 +502,10 @@
         "Cellarity||Director, Pharmacology||https://job-boards.greenhouse.io/cellarity/jobs/8742188002",
         "Strand Therapeutics||Senior Scientist, RNA Process Sciences and Innovation||https://job-boards.greenhouse.io/strandtherapeutics/jobs/6018581004",
         "Sail Biomedicines||Scientist, Platform RNA Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8742244002",
-        "Flagship Pioneering||Scientist, In Vivo Pharmacology||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8920059002?gh_jid=8920059002"
+        "Flagship Pioneering||Scientist, In Vivo Pharmacology||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8920059002?gh_jid=8920059002",
+        "Generate:Biomedicines||Principal Scientist, Target Binding||https://generatebiomedicines.com/open-positions?gh_jid=4722009006"
       ],
-      "lastPostedDate": "2026-12-13",
+      "lastPostedDate": "2026-12-14",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -905,6 +915,14 @@
           "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8920059002?gh_jid=8920059002",
           "postedAt": "2026-12-13T15:00:24.932Z",
           "date": "2026-12-13"
+        },
+        {
+          "key": "Generate:Biomedicines||Principal Scientist, Target Binding||https://generatebiomedicines.com/open-positions?gh_jid=4722009006",
+          "company": "Generate:Biomedicines",
+          "position": "Principal Scientist, Target Binding",
+          "applyUrl": "https://generatebiomedicines.com/open-positions?gh_jid=4722009006",
+          "postedAt": "2026-12-14T15:00:26.682Z",
+          "date": "2026-12-14"
         }
       ],
       "cycleResetAt": null
@@ -949,9 +967,10 @@
         "Dyne Therapeutics||Senior Research Associate, Histology & Microscopy||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6232016004",
         "Arvinas||Medicinal Chemistry Project Leader||https://job-boards.greenhouse.io/arvinas/jobs/8011985003",
         "BridgeBio Pharma||Associate Director, Biostatistics & AI||https://job-boards.greenhouse.io/bridgebio/jobs/5136136007",
-        "Eikon Therapeutics||Senior Director, Clinical Research (Medical Director)||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5222801007"
+        "Eikon Therapeutics||Senior Director, Clinical Research (Medical Director)||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5222801007",
+        "Natera||Senior Bioinformatics & Genomics Data System Engineer||https://job-boards.greenhouse.io/natera/jobs/6230402004"
       ],
-      "lastPostedDate": "2026-12-13",
+      "lastPostedDate": "2026-12-14",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1361,6 +1380,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5222801007",
           "postedAt": "2026-12-13T15:00:25.159Z",
           "date": "2026-12-13"
+        },
+        {
+          "key": "Natera||Senior Bioinformatics & Genomics Data System Engineer||https://job-boards.greenhouse.io/natera/jobs/6230402004",
+          "company": "Natera",
+          "position": "Senior Bioinformatics & Genomics Data System Engineer",
+          "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6230402004",
+          "postedAt": "2026-12-14T15:00:26.956Z",
+          "date": "2026-12-14"
         }
       ],
       "cycleResetAt": null
@@ -1404,9 +1431,10 @@
         "Benchling||Solution Consultant - R&D||https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d",
         "Chai Discovery||Research Scientist, Applied Research||https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9",
         "Benchling||Product Manager, Platform||https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2",
-        "Absci||Associate Dir, Protein Sciences||https://jobs.ashbyhq.com/absci/b6d7f800-4459-4d77-8a71-b772f82410bf"
+        "Absci||Associate Dir, Protein Sciences||https://jobs.ashbyhq.com/absci/b6d7f800-4459-4d77-8a71-b772f82410bf",
+        "NewLimit||Senior/Research Associate, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/6230282004"
       ],
-      "lastPostedDate": "2026-12-13",
+      "lastPostedDate": "2026-12-14",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1816,6 +1844,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/absci/b6d7f800-4459-4d77-8a71-b772f82410bf",
           "postedAt": "2026-12-13T15:00:25.471Z",
           "date": "2026-12-13"
+        },
+        {
+          "key": "NewLimit||Senior/Research Associate, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/6230282004",
+          "company": "NewLimit",
+          "position": "Senior/Research Associate, mRNA Engineering",
+          "applyUrl": "https://job-boards.greenhouse.io/newlimit/jobs/6230282004",
+          "postedAt": "2026-12-14T15:00:27.184Z",
+          "date": "2026-12-14"
         }
       ],
       "cycleResetAt": null
@@ -1877,9 +1913,11 @@
         "LatchBio||AI Biologist - Neuroscience||https://jobs.ashbyhq.com/LatchBio/08d47716-b878-4364-ba31-79ec681ec14c",
         "LatchBio||AI Biologist - Virology||https://jobs.ashbyhq.com/LatchBio/311da399-aebe-4cfd-a469-6943b5aef990",
         "Noetik||Sr. Computational Scientist||https://job-boards.greenhouse.io/noetik/jobs/4512849009",
-        "Arc Institute||Machine Learning Research Scientist, Causal Inference & Discovery, Alzheimer's Disease Initiative||https://job-boards.greenhouse.io/arcinstitute/jobs/6282855004"
+        "Arc Institute||Machine Learning Research Scientist, Causal Inference & Discovery, Alzheimer's Disease Initiative||https://job-boards.greenhouse.io/arcinstitute/jobs/6282855004",
+        "Noetik||AI Scientist||https://job-boards.greenhouse.io/noetik/jobs/4470256009",
+        "Calico Life Sciences||Intern, Proteomics (BS or MS)||https://www.calicolabs.com/careers/?gh_jid=8967952002"
       ],
-      "lastPostedDate": "2026-12-13",
+      "lastPostedDate": "2026-12-14",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -2577,6 +2615,22 @@
           "applyUrl": "https://job-boards.greenhouse.io/arcinstitute/jobs/6282855004",
           "postedAt": "2026-12-13T15:00:26.307Z",
           "date": "2026-12-13"
+        },
+        {
+          "key": "Noetik||AI Scientist||https://job-boards.greenhouse.io/noetik/jobs/4470256009",
+          "company": "Noetik",
+          "position": "AI Scientist",
+          "applyUrl": "https://job-boards.greenhouse.io/noetik/jobs/4470256009",
+          "postedAt": "2026-12-14T15:00:28.226Z",
+          "date": "2026-12-14"
+        },
+        {
+          "key": "Calico Life Sciences||Intern, Proteomics (BS or MS)||https://www.calicolabs.com/careers/?gh_jid=8967952002",
+          "company": "Calico Life Sciences",
+          "position": "Intern, Proteomics (BS or MS)",
+          "applyUrl": "https://www.calicolabs.com/careers/?gh_jid=8967952002",
+          "postedAt": "2026-12-14T15:00:28.677Z",
+          "date": "2026-12-14"
         }
       ],
       "cycleResetAt": null
