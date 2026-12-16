@@ -40,9 +40,10 @@
         "Formation Bio||Data Scientist, Medical Imaging (Open Level)||https://jobs.ashbyhq.com/formationbio/678f566f-9527-4405-95ed-e31f840b027e",
         "Chan Zuckerberg Biohub||AI Research Scientist Intern||https://job-boards.greenhouse.io/biohub/jobs/8400682",
         "insitro||Senior Machine Learning Scientist, Imaging||https://jobs.ashbyhq.com/insitro/2cbd914b-7156-494d-8e15-772ed63d88d3",
-        "Ginkgo Bioworks||Automation Scientist Graduate Intern, RAC Operations||https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007"
+        "Ginkgo Bioworks||Automation Scientist Graduate Intern, RAC Operations||https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007",
+        "Chan Zuckerberg Biohub||Research Scientist, AI||https://job-boards.greenhouse.io/biohub/jobs/7747518"
       ],
-      "lastPostedDate": "2026-12-15",
+      "lastPostedDate": "2026-12-16",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -468,6 +469,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007",
           "postedAt": "2026-12-15T15:00:33.526Z",
           "date": "2026-12-15"
+        },
+        {
+          "key": "Chan Zuckerberg Biohub||Research Scientist, AI||https://job-boards.greenhouse.io/biohub/jobs/7747518",
+          "company": "Chan Zuckerberg Biohub",
+          "position": "Research Scientist, AI",
+          "applyUrl": "https://job-boards.greenhouse.io/biohub/jobs/7747518",
+          "postedAt": "2026-12-16T15:00:29.789Z",
+          "date": "2026-12-16"
         }
       ],
       "cycleResetAt": null
@@ -513,9 +522,10 @@
         "Sail Biomedicines||Scientist, Platform RNA Sciences||https://job-boards.greenhouse.io/sendabiosciences/jobs/8742244002",
         "Flagship Pioneering||Scientist, In Vivo Pharmacology||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8920059002?gh_jid=8920059002",
         "Generate:Biomedicines||Principal Scientist, Target Binding||https://generatebiomedicines.com/open-positions?gh_jid=4722009006",
-        "Flagship Pioneering||Director, Clinical Scientist||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8976384002?gh_jid=8976384002"
+        "Flagship Pioneering||Director, Clinical Scientist||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8976384002?gh_jid=8976384002",
+        "Flagship Pioneering||Associate Director Finance||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8577784002?gh_jid=8577784002"
       ],
-      "lastPostedDate": "2026-12-15",
+      "lastPostedDate": "2026-12-16",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -941,6 +951,14 @@
           "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8976384002?gh_jid=8976384002",
           "postedAt": "2026-12-15T15:00:34.264Z",
           "date": "2026-12-15"
+        },
+        {
+          "key": "Flagship Pioneering||Associate Director Finance||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8577784002?gh_jid=8577784002",
+          "company": "Flagship Pioneering",
+          "position": "Associate Director Finance",
+          "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8577784002?gh_jid=8577784002",
+          "postedAt": "2026-12-16T15:00:30.652Z",
+          "date": "2026-12-16"
         }
       ],
       "cycleResetAt": null
@@ -987,9 +1005,10 @@
         "BridgeBio Pharma||Associate Director, Biostatistics & AI||https://job-boards.greenhouse.io/bridgebio/jobs/5136136007",
         "Eikon Therapeutics||Senior Director, Clinical Research (Medical Director)||https://job-boards.greenhouse.io/eikontherapeutics/jobs/5222801007",
         "Natera||Senior Bioinformatics & Genomics Data System Engineer||https://job-boards.greenhouse.io/natera/jobs/6230402004",
-        "BridgeBio Pharma||Medical Director, Clinical Development||https://job-boards.greenhouse.io/bridgebio/jobs/5314496007"
+        "BridgeBio Pharma||Medical Director, Clinical Development||https://job-boards.greenhouse.io/bridgebio/jobs/5314496007",
+        "Dyne Therapeutics||Director, Clinical Scientist||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6251367004"
       ],
-      "lastPostedDate": "2026-12-15",
+      "lastPostedDate": "2026-12-16",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1415,6 +1434,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/bridgebio/jobs/5314496007",
           "postedAt": "2026-12-15T15:00:34.631Z",
           "date": "2026-12-15"
+        },
+        {
+          "key": "Dyne Therapeutics||Director, Clinical Scientist||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6251367004",
+          "company": "Dyne Therapeutics",
+          "position": "Director, Clinical Scientist",
+          "applyUrl": "https://job-boards.greenhouse.io/dynetherapeutics/jobs/6251367004",
+          "postedAt": "2026-12-16T15:00:31.047Z",
+          "date": "2026-12-16"
         }
       ],
       "cycleResetAt": null
@@ -1460,9 +1487,10 @@
         "Benchling||Product Manager, Platform||https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2",
         "Absci||Associate Dir, Protein Sciences||https://jobs.ashbyhq.com/absci/b6d7f800-4459-4d77-8a71-b772f82410bf",
         "NewLimit||Senior/Research Associate, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/6230282004",
-        "NewLimit||Scientist, mRNA Downstream Purification||https://job-boards.greenhouse.io/newlimit/jobs/6230305004"
+        "NewLimit||Scientist, mRNA Downstream Purification||https://job-boards.greenhouse.io/newlimit/jobs/6230305004",
+        "Unlearn.AI||Senior Clinical Data Scientist||https://jobs.ashbyhq.com/Unlearn/1a748b69-3309-4385-b827-e3f3c2f1d423"
       ],
-      "lastPostedDate": "2026-12-15",
+      "lastPostedDate": "2026-12-16",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1888,6 +1916,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/newlimit/jobs/6230305004",
           "postedAt": "2026-12-15T15:00:34.977Z",
           "date": "2026-12-15"
+        },
+        {
+          "key": "Unlearn.AI||Senior Clinical Data Scientist||https://jobs.ashbyhq.com/Unlearn/1a748b69-3309-4385-b827-e3f3c2f1d423",
+          "company": "Unlearn.AI",
+          "position": "Senior Clinical Data Scientist",
+          "applyUrl": "https://jobs.ashbyhq.com/Unlearn/1a748b69-3309-4385-b827-e3f3c2f1d423",
+          "postedAt": "2026-12-16T15:00:32.334Z",
+          "date": "2026-12-16"
         }
       ],
       "cycleResetAt": null
@@ -1954,7 +1990,7 @@
         "Calico Life Sciences||Intern, Proteomics (BS or MS)||https://www.calicolabs.com/careers/?gh_jid=8967952002"
       ],
       "lastPostedDate": "2026-12-14",
-      "lastEmptyNoticeDate": "2026-12-15",
+      "lastEmptyNoticeDate": "2026-12-16",
       "entries": [
         {
           "key": "Tempus||Staff AI Scientist — AI Products / Life Sciences (JR202600267)||https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Staff-AI-Scientist---AI-Products---Life-Sciences_JR202600267",
