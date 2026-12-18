@@ -42,9 +42,10 @@
         "insitro||Senior Machine Learning Scientist, Imaging||https://jobs.ashbyhq.com/insitro/2cbd914b-7156-494d-8e15-772ed63d88d3",
         "Ginkgo Bioworks||Automation Scientist Graduate Intern, RAC Operations||https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007",
         "Chan Zuckerberg Biohub||Research Scientist, AI||https://job-boards.greenhouse.io/biohub/jobs/7747518",
-        "Schrödinger||Postdoctoral Fellow, Machine Learning Force Fields||https://job-boards.greenhouse.io/schrdinger/jobs/8233125003"
+        "Schrödinger||Postdoctoral Fellow, Machine Learning Force Fields||https://job-boards.greenhouse.io/schrdinger/jobs/8233125003",
+        "Schrödinger||Computational Materials Science, Formulations||https://job-boards.greenhouse.io/schrdinger/jobs/8086902003"
       ],
-      "lastPostedDate": "2026-12-17",
+      "lastPostedDate": "2026-12-18",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -486,6 +487,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/8233125003",
           "postedAt": "2026-12-17T15:00:33.148Z",
           "date": "2026-12-17"
+        },
+        {
+          "key": "Schrödinger||Computational Materials Science, Formulations||https://job-boards.greenhouse.io/schrdinger/jobs/8086902003",
+          "company": "Schrödinger",
+          "position": "Computational Materials Science, Formulations",
+          "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/8086902003",
+          "postedAt": "2026-12-18T15:00:32.158Z",
+          "date": "2026-12-18"
         }
       ],
       "cycleResetAt": null
@@ -533,9 +542,10 @@
         "Generate:Biomedicines||Principal Scientist, Target Binding||https://generatebiomedicines.com/open-positions?gh_jid=4722009006",
         "Flagship Pioneering||Director, Clinical Scientist||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8976384002?gh_jid=8976384002",
         "Flagship Pioneering||Associate Director Finance||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8577784002?gh_jid=8577784002",
-        "Flagship Pioneering||Associate Director, Program Management||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8943761002?gh_jid=8943761002"
+        "Flagship Pioneering||Associate Director, Program Management||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8943761002?gh_jid=8943761002",
+        "Flagship Pioneering||Associate Director, Translational Assay Innovation||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961953002?gh_jid=8961953002"
       ],
-      "lastPostedDate": "2026-12-17",
+      "lastPostedDate": "2026-12-18",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -977,6 +987,14 @@
           "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8943761002?gh_jid=8943761002",
           "postedAt": "2026-12-17T15:00:34.064Z",
           "date": "2026-12-17"
+        },
+        {
+          "key": "Flagship Pioneering||Associate Director, Translational Assay Innovation||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961953002?gh_jid=8961953002",
+          "company": "Flagship Pioneering",
+          "position": "Associate Director, Translational Assay Innovation",
+          "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961953002?gh_jid=8961953002",
+          "postedAt": "2026-12-18T15:00:33.260Z",
+          "date": "2026-12-18"
         }
       ],
       "cycleResetAt": null
@@ -1025,9 +1043,10 @@
         "Natera||Senior Bioinformatics & Genomics Data System Engineer||https://job-boards.greenhouse.io/natera/jobs/6230402004",
         "BridgeBio Pharma||Medical Director, Clinical Development||https://job-boards.greenhouse.io/bridgebio/jobs/5314496007",
         "Dyne Therapeutics||Director, Clinical Scientist||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6251367004",
-        "Dyne Therapeutics||Medical Director, Clinical Development||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6131091004"
+        "Dyne Therapeutics||Medical Director, Clinical Development||https://job-boards.greenhouse.io/dynetherapeutics/jobs/6131091004",
+        "Natera||Lead Bioinformatics & Machine Learning Scientist (Epigenomics)||https://job-boards.greenhouse.io/natera/jobs/6233380004"
       ],
-      "lastPostedDate": "2026-12-17",
+      "lastPostedDate": "2026-12-18",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1469,6 +1488,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/dynetherapeutics/jobs/6131091004",
           "postedAt": "2026-12-17T15:00:34.553Z",
           "date": "2026-12-17"
+        },
+        {
+          "key": "Natera||Lead Bioinformatics & Machine Learning Scientist (Epigenomics)||https://job-boards.greenhouse.io/natera/jobs/6233380004",
+          "company": "Natera",
+          "position": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
+          "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6233380004",
+          "postedAt": "2026-12-18T15:00:34.858Z",
+          "date": "2026-12-18"
         }
       ],
       "cycleResetAt": null
@@ -1516,9 +1543,10 @@
         "NewLimit||Senior/Research Associate, mRNA Engineering||https://job-boards.greenhouse.io/newlimit/jobs/6230282004",
         "NewLimit||Scientist, mRNA Downstream Purification||https://job-boards.greenhouse.io/newlimit/jobs/6230305004",
         "Unlearn.AI||Senior Clinical Data Scientist||https://jobs.ashbyhq.com/Unlearn/1a748b69-3309-4385-b827-e3f3c2f1d423",
-        "LatchBio||AI Biologist - Metagenomics||https://jobs.ashbyhq.com/LatchBio/1714598f-f274-4457-be04-861ba7cde7e4"
+        "LatchBio||AI Biologist - Metagenomics||https://jobs.ashbyhq.com/LatchBio/1714598f-f274-4457-be04-861ba7cde7e4",
+        "LatchBio||AI Biologist - Drug Development||https://jobs.ashbyhq.com/LatchBio/b45317b9-f95f-4c2d-bfea-8a88a3307ceb"
       ],
-      "lastPostedDate": "2026-12-17",
+      "lastPostedDate": "2026-12-18",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1960,6 +1988,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/LatchBio/1714598f-f274-4457-be04-861ba7cde7e4",
           "postedAt": "2026-12-17T15:00:35.903Z",
           "date": "2026-12-17"
+        },
+        {
+          "key": "LatchBio||AI Biologist - Drug Development||https://jobs.ashbyhq.com/LatchBio/b45317b9-f95f-4c2d-bfea-8a88a3307ceb",
+          "company": "LatchBio",
+          "position": "AI Biologist - Drug Development",
+          "applyUrl": "https://jobs.ashbyhq.com/LatchBio/b45317b9-f95f-4c2d-bfea-8a88a3307ceb",
+          "postedAt": "2026-12-18T15:00:36.168Z",
+          "date": "2026-12-18"
         }
       ],
       "cycleResetAt": null
@@ -2027,7 +2063,7 @@
         "Natera||Associate Director, Computational Biology - Translational Research||https://job-boards.greenhouse.io/natera/jobs/6291612004"
       ],
       "lastPostedDate": "2026-12-17",
-      "lastEmptyNoticeDate": "2026-12-17",
+      "lastEmptyNoticeDate": "2026-12-18",
       "entries": [
         {
           "key": "Tempus||Staff AI Scientist — AI Products / Life Sciences (JR202600267)||https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Staff-AI-Scientist---AI-Products---Life-Sciences_JR202600267",
