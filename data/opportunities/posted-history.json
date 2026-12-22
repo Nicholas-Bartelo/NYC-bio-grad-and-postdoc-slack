@@ -46,9 +46,10 @@
         "Schrödinger||Computational Materials Science, Formulations||https://job-boards.greenhouse.io/schrdinger/jobs/8086902003",
         "Schrödinger||Computational Chemist||https://job-boards.greenhouse.io/schrdinger/jobs/8045317003",
         "Recursion Pharmaceuticals||Director, Translational Computational Biology||https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8477840",
-        "Schrödinger||DMPK Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/8016048003"
+        "Schrödinger||DMPK Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/8016048003",
+        "Schrödinger||Materials Science Machine Learning Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/8012015003"
       ],
-      "lastPostedDate": "2026-12-21",
+      "lastPostedDate": "2026-12-22",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -522,6 +523,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/8016048003",
           "postedAt": "2026-12-21T15:00:33.424Z",
           "date": "2026-12-21"
+        },
+        {
+          "key": "Schrödinger||Materials Science Machine Learning Scientist||https://job-boards.greenhouse.io/schrdinger/jobs/8012015003",
+          "company": "Schrödinger",
+          "position": "Materials Science Machine Learning Scientist",
+          "applyUrl": "https://job-boards.greenhouse.io/schrdinger/jobs/8012015003",
+          "postedAt": "2026-12-22T15:00:36.798Z",
+          "date": "2026-12-22"
         }
       ],
       "cycleResetAt": null
@@ -573,9 +582,10 @@
         "Flagship Pioneering||Associate Director, Translational Assay Innovation||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961953002?gh_jid=8961953002",
         "Flagship Pioneering||Scientist, Structural Biology / Biochemistry||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8947917002?gh_jid=8947917002",
         "Flagship Pioneering||Associate Scientist/Scientist I, Molecular Biology||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8956846002?gh_jid=8956846002",
-        "Flagship Pioneering||Associate Director, Strategic Alliance Leadership and Management||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8985713002?gh_jid=8985713002"
+        "Flagship Pioneering||Associate Director, Strategic Alliance Leadership and Management||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8985713002?gh_jid=8985713002",
+        "Flagship Pioneering||AI Research Scientist||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002?gh_jid=8968702002"
       ],
-      "lastPostedDate": "2026-12-21",
+      "lastPostedDate": "2026-12-22",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1049,6 +1059,14 @@
           "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8985713002?gh_jid=8985713002",
           "postedAt": "2026-12-21T15:00:34.327Z",
           "date": "2026-12-21"
+        },
+        {
+          "key": "Flagship Pioneering||AI Research Scientist||https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002?gh_jid=8968702002",
+          "company": "Flagship Pioneering",
+          "position": "AI Research Scientist",
+          "applyUrl": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002?gh_jid=8968702002",
+          "postedAt": "2026-12-22T15:00:37.561Z",
+          "date": "2026-12-22"
         }
       ],
       "cycleResetAt": null
@@ -1101,9 +1119,10 @@
         "Natera||Lead Bioinformatics & Machine Learning Scientist (Epigenomics)||https://job-boards.greenhouse.io/natera/jobs/6233380004",
         "Kymera Therapeutics||Associate Director or Director, Biostatistics||https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8237398003#open-positions",
         "Natera||Senior Field Translational Scientist, Oncology||https://job-boards.greenhouse.io/natera/jobs/6289705004",
-        "Natera||Staff Scientist, Bioinformatics/RWD||https://job-boards.greenhouse.io/natera/jobs/6128396004"
+        "Natera||Staff Scientist, Bioinformatics/RWD||https://job-boards.greenhouse.io/natera/jobs/6128396004",
+        "Natera||Associate Director / Director, Strategy, Competitive Intelligence and Business Operations, Molecular Therapeutics||https://job-boards.greenhouse.io/natera/jobs/6297477004"
       ],
-      "lastPostedDate": "2026-12-21",
+      "lastPostedDate": "2026-12-22",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -1577,6 +1596,14 @@
           "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6128396004",
           "postedAt": "2026-12-21T15:00:35.459Z",
           "date": "2026-12-21"
+        },
+        {
+          "key": "Natera||Associate Director / Director, Strategy, Competitive Intelligence and Business Operations, Molecular Therapeutics||https://job-boards.greenhouse.io/natera/jobs/6297477004",
+          "company": "Natera",
+          "position": "Associate Director / Director, Strategy, Competitive Intelligence and Business Operations, Molecular Therapeutics",
+          "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6297477004",
+          "postedAt": "2026-12-22T15:00:38.417Z",
+          "date": "2026-12-22"
         }
       ],
       "cycleResetAt": null
@@ -1628,9 +1655,10 @@
         "LatchBio||AI Biologist - Drug Development||https://jobs.ashbyhq.com/LatchBio/b45317b9-f95f-4c2d-bfea-8a88a3307ceb",
         "Benchling||Head of Professional Services, EMEA||https://jobs.ashbyhq.com/benchling/7f49f7bd-b74d-4b27-8e20-71c7d9868cb4",
         "LatchBio||AI Biologist - Oligonucleotide Therapeutics||https://jobs.ashbyhq.com/LatchBio/b8a83cb7-02f7-4cc5-a66e-ef57c923b7ef",
-        "LatchBio||AI Biologist - Protein Design & Engineering||https://jobs.ashbyhq.com/LatchBio/d0a50576-fab7-488c-8250-f533a5c37bc6"
+        "LatchBio||AI Biologist - Protein Design & Engineering||https://jobs.ashbyhq.com/LatchBio/d0a50576-fab7-488c-8250-f533a5c37bc6",
+        "LatchBio||AI Imaging Specialist - Radiology||https://jobs.ashbyhq.com/LatchBio/94892560-21eb-4c16-b838-114037eb42c9"
       ],
-      "lastPostedDate": "2026-12-21",
+      "lastPostedDate": "2026-12-22",
       "lastEmptyNoticeDate": null,
       "entries": [
         {
@@ -2104,6 +2132,14 @@
           "applyUrl": "https://jobs.ashbyhq.com/LatchBio/d0a50576-fab7-488c-8250-f533a5c37bc6",
           "postedAt": "2026-12-21T15:00:37.163Z",
           "date": "2026-12-21"
+        },
+        {
+          "key": "LatchBio||AI Imaging Specialist - Radiology||https://jobs.ashbyhq.com/LatchBio/94892560-21eb-4c16-b838-114037eb42c9",
+          "company": "LatchBio",
+          "position": "AI Imaging Specialist - Radiology",
+          "applyUrl": "https://jobs.ashbyhq.com/LatchBio/94892560-21eb-4c16-b838-114037eb42c9",
+          "postedAt": "2026-12-22T15:00:39.336Z",
+          "date": "2026-12-22"
         }
       ],
       "cycleResetAt": null
@@ -2173,7 +2209,7 @@
         "Natera||Associate Director, RWD Analytics – Spatial Transcriptomics & Reverse Translation||https://job-boards.greenhouse.io/natera/jobs/6291603004"
       ],
       "lastPostedDate": "2026-12-21",
-      "lastEmptyNoticeDate": "2026-12-21",
+      "lastEmptyNoticeDate": "2026-12-22",
       "entries": [
         {
           "key": "Tempus||Staff AI Scientist — AI Products / Life Sciences (JR202600267)||https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Staff-AI-Scientist---AI-Products---Life-Sciences_JR202600267",
